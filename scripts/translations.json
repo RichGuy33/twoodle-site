@@ -131,6 +131,28 @@
    "title": "Como desenhar na tela do iPhone do seu parceiro (widgets e Tela de Bloqueio)"
   }
  },
+ "games-to-play-over-the-phone": {
+  "de": {
+   "desc": "15 Spiele am Telefon für Paare, nur mit eurer Stimme: kurze Regeln, welches passt, wenn ihr müde seid, und keine App zum Herunterladen.",
+   "slug": "spiele-am-telefon-fuer-paare",
+   "title": "Spiele am Telefon für Paare: 15 Ideen ganz ohne Bildschirm"
+  },
+  "es": {
+   "desc": "15 juegos para jugar por teléfono en pareja usando solo la voz: reglas rápidas, cuál elegir si tenéis sueño y sin descargar ninguna app.",
+   "slug": "juegos-para-jugar-por-telefono-en-pareja",
+   "title": "Juegos para jugar por teléfono en pareja: 15 solo con la voz"
+  },
+  "fr": {
+   "desc": "15 jeux à faire par téléphone en couple, juste avec la voix : règles express, lequel choisir quand vous êtes fatigués, sans appli à installer.",
+   "slug": "jeux-par-telephone-en-couple",
+   "title": "Jeux à faire par téléphone en couple : 15 idées sans écran"
+  },
+  "pt": {
+   "desc": "15 jogos para jogar por telefone a dois, só com a voz: regras rápidas, qual escolher quando bate o cansaço e nenhum app para baixar.",
+   "slug": "jogos-para-jogar-por-telefone-casal",
+   "title": "Jogos para jogar por telefone com o namorado ou namorada: 15"
+  }
+ },
  "how-often-should-long-distance-couples-talk": {
   "de": {
    "desc": "Eine magische Zahl gibt es nicht. So findet ihr einen Rhythmus, der zu beiden Terminkalendern passt, was als Kontakt zählt und wie ihr die 24/7-Falle umgeht.",

@@ -29,6 +29,8 @@ If you want a game in the next two minutes with zero setup, start with **Would Y
 4. **Pen-and-paper Pictionary.** Draw on paper, hold it up to the camera, the other person guesses. Stick figures are fully legal.
 5. **Show-and-tell.** Each of you gets a minute to show one object in your room and explain why it matters. Sounds dull, always isn't.
 
+Cameras off tonight? We have 15 voice-only [games to play over the phone](https://twoodle.app/guides/games-to-play-over-the-phone/).
+
 ## Games that need a shared screen or a link
 
 1. **Browser party games.** Some party-game packs let one person host and others join from a phone browser, which can work if one of you shares their screen. Player counts and prices vary, so check the game's own page before you buy.

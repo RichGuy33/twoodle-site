@@ -132,6 +132,7 @@ Self-check before pushing: read the intro aloud. If it could be pasted into any 
 - [x] long-distance-anniversary-ideas (published 2026-11-25; keyword source: Search Console still only 17 queries, all covered, so chose adjacent LDR gap; SERP checked: crowded with 7-30 idea lists, angle is 12 ideas by budget/effort plus a 2-week plan)
 - [x] bond-touch-alternative (published 2026-11-26; keyword source: Search Console 28-day query "apps like bond touch", 21 queries total, no dedicated page; Bond Touch facts checked on bond-touch.com + App Store 2026-11-26)
 - [x] long-distance-relationship-tools (published 2026-11-27 with es/pt/fr/de; keyword source: Search Console 28 days, "tools for long distance relationships" 23 impressions, 0 clicks, position 80, only the apps roundup ranking)
+- [x] games-to-play-over-the-phone (published 2026-11-28 with es/pt/fr/de; keyword source: Search Console 28 days, "fun games for couples to play over the phone" (1 impression) plus FR/ES phone-game queries (weak evidence, 29 queries total); SERP checked: results lean to texting/app/video games, angle is 15 voice-only games sorted by mood)
 - [ ] (backlog empty: add ideas from Search Console queries; note Chrome is always signed in to Search Console, always use it)
 
 When the backlog runs low, add new keyword ideas from Search Console queries or from real People Also Ask results.
