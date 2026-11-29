@@ -33,7 +33,7 @@ Cameras off tonight? We have 15 voice-only [games to play over the phone](https:
 
 ## Games that need a shared screen or a link
 
-1. **Browser party games.** Some party-game packs let one person host and others join from a phone browser, which can work if one of you shares their screen. Player counts and prices vary, so check the game's own page before you buy.
+1. **Browser party games.** Some party-game packs let one person host and others join from a phone browser, which can work if one of you shares their screen. Player counts and prices vary, so check the game's own page before you buy. For named picks and how to join them, see our [online games for long-distance couples](https://twoodle.app/guides/online-games-for-long-distance-couples/).
 2. **Online board games and chess.** Many board games have free online versions you can play in separate tabs while you talk. Voice call on, strategy face on.
 3. **Co-op video games.** If you both game, a co-op game beats a competitive one: you're on the same team, and nobody has to apologise for winning.
 

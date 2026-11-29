@@ -63,7 +63,7 @@ The best games to play over the phone need only your voices. Start with **This o
 - **Check your audio.** Headphones leave your hands free for Blind Drawing and letter categories.
 - **Know when it's bedtime.** One gentle round can be part of a [long-distance goodnight routine](https://twoodle.app/guides/long-distance-goodnight-routine/).
 
-Have cameras on, or can't be on a call at the same time? Our list of [long-distance relationship games](https://twoodle.app/guides/long-distance-relationship-games/) covers video calls, shared screens and play-when-you-can games.
+Have cameras on, or can't be on a call at the same time? Our list of [long-distance relationship games](https://twoodle.app/guides/long-distance-relationship-games/) covers video calls, shared screens and play-when-you-can games. Want something on a screen? Try these [online games for long-distance couples](https://twoodle.app/guides/online-games-for-long-distance-couples/).
 
 ## Where Twoodle fits (and where it doesn't)
 

@@ -61,7 +61,7 @@ Here are 20 ideas, grouped by how much energy you've got. Pick one for this week
 - **Lower the bar.** A bad date beats a skipped one.
 - **Mix big and small.** One planned date a week plus a daily tiny signal works for many couples.
 
-Want something more playful than a movie? Try these [long-distance relationship games](https://twoodle.app/guides/long-distance-relationship-games/) for video calls and phones.
+Want something more playful than a movie? Try these [long-distance relationship games](https://twoodle.app/guides/long-distance-relationship-games/) for video calls and phones. Or pick from these named [online games for long-distance couples](https://twoodle.app/guides/online-games-for-long-distance-couples/).
 
 ## Where Twoodle fits (and where it doesn't)
 
