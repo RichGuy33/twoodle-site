@@ -62,6 +62,10 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - couple-joy-alternative: scheduled 2026-11-28 2:30pm
 - noteit-loklok-alternative: scheduled 2026-11-28 5:30pm
 - days-together-lock-screen-counter: scheduled 2026-11-28 8:30pm
+(the three 11-28 posts were confirmed on the Published tab 2026-11-29)
+- widgetable-alternative: published 2026-11-29 2:33pm
+- best-long-distance-relationship-apps: scheduled 2026-11-29 5:30pm
+- things-to-doodle-for-your-partner: scheduled 2026-11-29 8:30pm
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
