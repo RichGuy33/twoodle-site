@@ -69,6 +69,8 @@ Twoodle is not a video-call app and won't run your date. It's an iPhone app (iOS
 
 For the rest of your setup, see our [long-distance relationship app kit](https://twoodle.app/guides/best-long-distance-relationship-apps/). Need doodle ideas for between dates? Try [25 things to doodle for your partner](https://twoodle.app/guides/things-to-doodle-for-your-partner/).
 
+Planning a film night? Here's [how to watch movies together long distance](https://twoodle.app/guides/how-to-watch-movies-together-long-distance/).
+
 ## FAQ
 
 ### What are good long-distance date ideas?

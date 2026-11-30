@@ -119,6 +119,8 @@ Start with three: a shared calendar, a countdown and one daily signal. Use them 
 
 Skip anything that only one of you will open. And treat location sharing as a separate conversation: it should be freely agreed by both of you, and easy to turn off without a fight.
 
+For film night, see [how to watch movies together long distance](https://twoodle.app/guides/how-to-watch-movies-together-long-distance/).
+
 ## FAQ
 
 ### What tools help a long-distance relationship?

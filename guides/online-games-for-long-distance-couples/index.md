@@ -90,6 +90,8 @@ We make Twoodle, an app for couples. It has no scoreboard and it won't replace a
 
 It's for the moments between game nights. In the iPhone app, a doodle you send lands on your partner's Home Screen widget (not the Lock Screen). So you can draw the winner a tiny trophy, or send a "rematch?" they'll see on their Home Screen. Twoodle is available for iPhone (iOS 18 or later) and Android.
 
+Prefer the couch? See [how to watch movies together long distance](https://twoodle.app/guides/how-to-watch-movies-together-long-distance/).
+
 ## FAQ
 
 ### What online games can long-distance couples play for free?
