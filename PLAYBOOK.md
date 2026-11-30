@@ -40,6 +40,7 @@ STANDING RULE (Jason, 2026-11-21): ALWAYS request indexing for every new and cat
 Already requested 2026-11-21: /guides/how-often-should-long-distance-couples-talk/ and its es/pt/fr/de translations, /es/guias/mejores-apps-widgets-para-parejas/.
 Already requested 2026-11-22 (quota hit after 11): /guides/long-distance-relationship-games/ and its es/pt/fr/de, the es/pt/fr/de noteit-loklok-alternative translations, and the es + pt days-together translations.
 Already requested 2026-11-23 (quota hit after 10): /guides/missing-your-partner-long-distance/ and its es/pt/fr/de, es/pt/fr/de widgetable-alternative, and /es/guias/mejores-apps-relacion-a-distancia/.
+2026-11-30: requested 5, all confirmed (how-to-watch-movies-together-long-distance en/es/pt/fr/de); older leftovers not attempted.
 2026-11-29: requested 5, all confirmed (online-games-for-long-distance-couples en/es/pt/fr/de); quota not reached. Checked and already on Google (drop from the queue below): goodnight pt + fr, de widget-apps roundup. Remaining older leftovers below were not checked.
 2026-11-28: requested 8, all confirmed (games-to-play-over-the-phone en/es/pt/fr/de, /pt/guias/como-manter-conexao-relacionamento-a-distancia/, /fr/guides/garder-le-lien-relation-a-distance/ (was already indexed), /de/ratgeber/einschlafritual-fernbeziehung/). Quota was NOT reached. Many old leftovers are already on Google: ALWAYS read the inspection status first and request only "URL is not on Google". Confirmed indexed 2026-11-28 (drop from the queue below): de verbunden-bleiben, the 4 language index pages, pt/fr/de best LDR apps, fr days-together counter, pt widget-apps roundup, countdown EN, es couple-joy, goodnight EN + es. NOT yet checked: goodnight pt/fr, the other older leftovers listed below.
 2026-11-27: requested 11 (long-distance-relationship-tools en/es/pt/fr/de, gift-ideas es/pt/fr/de, fr + de time-zones; quota hit on the 12th, /pt/guias/como-manter-conexao-relacionamento-a-distancia/). After the next new pages, start the leftovers below at that pt URL.
@@ -68,6 +69,10 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - best-long-distance-relationship-apps: scheduled 2026-11-29 5:30pm
 - things-to-doodle-for-your-partner: scheduled 2026-11-29 8:30pm
 (2026-11-29 later run: both pending 11-29 posts confirmed on the Scheduled tab; day's 3 already filled, nothing added)
+- how-to-add-couples-widget-iphone-home-screen: scheduled 2026-11-30 2:30pm
+- long-distance-date-ideas: scheduled 2026-11-30 5:30pm
+- how-to-stay-connected-in-a-long-distance-relationship: scheduled 2026-11-30 8:30pm
+(all three confirmed on the Scheduled tab 2026-11-30; 11-29 posts confirmed on Published. Tip: check duplicates by searching "twoodle.app/guides" on the Scheduled tab; the "Links" post-type filter there showed empty even for scheduled link posts. The spinner hung with a "trouble completing your request" line on a post that did save.)
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
