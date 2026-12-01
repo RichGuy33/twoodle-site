@@ -57,6 +57,8 @@ No. A Calendar alert does the core job for free. We built Twoodle's important da
 
 For the bigger picture, see [how to stay connected in a long-distance relationship](https://twoodle.app/guides/how-to-stay-connected-in-a-long-distance-relationship/) and [handling time zones](https://twoodle.app/guides/long-distance-relationship-time-zones/).
 
+Planning the visit itself? See our [first visit plan for the reunion and the goodbye](https://twoodle.app/guides/long-distance-first-visit-plan/).
+
 ## FAQ
 
 ### How do I count down the days until I see my partner on iPhone?

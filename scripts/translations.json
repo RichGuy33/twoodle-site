@@ -307,6 +307,28 @@
    "title": "Encontros à distância: 20 ideias que funcionam com fusos horários diferentes"
   }
  },
+ "long-distance-first-visit-plan": {
+  "de": {
+   "desc": "Du besuchst deinen Partner in der Fernbeziehung? Checks vor der Reise, ein lockerer Plan, die komische erste Stunde und ein Abschied, der weniger wehtut.",
+   "slug": "erster-besuch-fernbeziehung",
+   "title": "Erster Besuch in der Fernbeziehung: Plan für Wiedersehen und Abschied"
+  },
+  "es": {
+   "desc": "¿Vas a visitar a tu pareja a distancia? Revisiones antes de viajar, un plan flexible, la primera hora incómoda y una despedida que duela menos.",
+   "slug": "primera-visita-relacion-a-distancia",
+   "title": "Primera visita a distancia: plan para el reencuentro y la despedida"
+  },
+  "fr": {
+   "desc": "Vous allez rendre visite à votre moitié ? Vérifications avant le départ, programme souple, première heure gênante et au revoir qui fait moins mal.",
+   "slug": "premiere-visite-relation-a-distance",
+   "title": "Première visite en couple à distance : un plan pour les retrouvailles et l'au revoir"
+  },
+  "pt": {
+   "desc": "Vai visitar seu par à distância? Checagens antes da viagem, um roteiro flexível, a primeira hora esquisita e uma despedida que doa menos.",
+   "slug": "primeira-visita-relacionamento-a-distancia",
+   "title": "Primeira visita à distância: plano para o reencontro e a despedida"
+  }
+ },
  "long-distance-goodnight-routine": {
   "de": {
    "desc": "Ein gutes Gute-Nacht-Ritual in der Fernbeziehung dauert fünf Minuten, nicht zwei Stunden Telefonat. Zehn einfache Ideen, den Tag gemeinsam zu beenden, sortiert nach Restenergie.",

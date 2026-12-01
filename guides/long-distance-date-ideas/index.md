@@ -71,6 +71,8 @@ For the rest of your setup, see our [long-distance relationship app kit](https:/
 
 Planning a film night? Here's [how to watch movies together long distance](https://twoodle.app/guides/how-to-watch-movies-together-long-distance/).
 
+Meeting in person soon? Our [long-distance first visit plan](https://twoodle.app/guides/long-distance-first-visit-plan/) covers the checks, the awkward first hour and the goodbye.
+
 ## FAQ
 
 ### What are good long-distance date ideas?

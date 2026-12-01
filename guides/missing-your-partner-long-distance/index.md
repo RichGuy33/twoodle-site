@@ -57,6 +57,8 @@ Don't use missing them as a test. If you're hoping they'll "just know," tell the
 
 If the sadness feels heavy, constant or starts getting in the way of work, sleep or daily life, it's worth talking to someone you trust or a mental health professional. We're an app team, not therapists, and this guide is not medical advice.
 
+The hardest stretch is often right after a visit. Our [first visit plan](https://twoodle.app/guides/long-distance-first-visit-plan/) includes a goodbye plan that helps.
+
 ## FAQ
 
 ### Is it normal to miss your partner this much in a long-distance relationship?
