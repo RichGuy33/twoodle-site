@@ -68,6 +68,10 @@ For the moments when the distance just hurts, here are 12 small things to try wh
 - **Scorekeeping.** Who messaged last is a fun way to start a fight.
 - **Only logistics.** If every call is scheduling, add one question that isn't.
 
+## Planning the end of the distance
+
+Staying connected is easier when the distance has an end. See our [plan for closing the distance](https://twoodle.app/guides/long-distance-closing-the-distance-plan/).
+
 ## Where Twoodle fits (and where it doesn't)
 
 Twoodle is not a messaging or video app. It's an iPhone app (iOS 18 or later) that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It covers the tiny daily signal. Twoodle is also available on Android. It's free to download, and Twoodle Pro unlocks pairing: $3.99 per week with a 3-day free trial, or $39.99 per year, covering both of you. For the rest of your toolkit, see our [best apps for long-distance relationships](https://twoodle.app/guides/best-long-distance-relationship-apps/).

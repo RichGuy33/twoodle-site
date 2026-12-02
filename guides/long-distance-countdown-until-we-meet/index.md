@@ -57,6 +57,8 @@ No. A Calendar alert does the core job for free. We built Twoodle's important da
 
 For the bigger picture, see [how to stay connected in a long-distance relationship](https://twoodle.app/guides/how-to-stay-connected-in-a-long-distance-relationship/) and [handling time zones](https://twoodle.app/guides/long-distance-relationship-time-zones/).
 
+Counting down to the day you stop doing long distance at all? Our [closing-the-distance plan](https://twoodle.app/guides/long-distance-closing-the-distance-plan/) covers who moves, where and when.
+
 Planning the visit itself? See our [first visit plan for the reunion and the goodbye](https://twoodle.app/guides/long-distance-first-visit-plan/).
 
 ## FAQ
