@@ -59,6 +59,8 @@ If the sadness feels heavy, constant or starts getting in the way of work, sleep
 
 The hardest stretch is often right after a visit. Our [first visit plan](https://twoodle.app/guides/long-distance-first-visit-plan/) includes a goodbye plan that helps.
 
+Sometimes missing each other comes out as snapping. Our [guide to long-distance arguments](https://twoodle.app/guides/long-distance-relationship-arguments/) helps you pause and make up.
+
 ## FAQ
 
 ### Is it normal to miss your partner this much in a long-distance relationship?

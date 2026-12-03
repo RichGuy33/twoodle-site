@@ -373,6 +373,28 @@
    "title": "Ritual de boa noite para casais à distância: 10 ideias para terminar o dia juntos"
   }
  },
+ "long-distance-relationship-arguments": {
+  "de": {
+   "desc": "Streit per Nachricht in der Fernbeziehung? Wann ihr telefonieren solltet, wie eine Pause ohne Abtauchen geht, was ihr sagen könnt und wie ihr euch versöhnt.",
+   "slug": "streit-in-der-fernbeziehung",
+   "title": "Streit in der Fernbeziehung: fair streiten, ohne im selben Raum zu sein"
+  },
+  "es": {
+   "desc": "¿Discutís por mensaje en vuestra relación a distancia? Cuándo pasar a la llamada, cómo pausar sin desaparecer, qué decir y cómo reconciliaros.",
+   "slug": "discusiones-en-relacion-a-distancia",
+   "title": "Discusiones a distancia: cómo pelear bien sin estar en la misma habitación"
+  },
+  "fr": {
+   "desc": "Dispute par messages dans votre relation à distance ? Quand appeler, comment faire une pause sans disparaître, quoi dire et comment vous réconcilier.",
+   "slug": "disputes-relation-a-distance",
+   "title": "Disputes à distance : comment se disputer sans être dans la même pièce"
+  },
+  "pt": {
+   "desc": "Brigando por mensagem no namoro a distância? Quando ligar, como pedir um tempo sem sumir, o que dizer e como fazer as pazes de longe.",
+   "slug": "briga-no-relacionamento-a-distancia",
+   "title": "Briga no relacionamento a distância: como discutir sem estar no mesmo cômodo"
+  }
+ },
  "long-distance-relationship-games": {
   "de": {
    "desc": "Zwölf Spiele für Paare in der Fernbeziehung per Videoanruf, Nachricht und Handy, sortiert nach Aufwand und Dauer, dazu Kritzel-Spiele, die keinen Live-Anruf brauchen.",

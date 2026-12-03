@@ -78,6 +78,8 @@ Twoodle is not a messaging or video app. It's an iPhone app (iOS 18 or later) th
 
 Want the practical kit behind this? Here are 14 [tools for long-distance relationships](https://twoodle.app/guides/long-distance-relationship-tools/).
 
+Hit a rough patch? Here's [how to fight fair from far away](https://twoodle.app/guides/long-distance-relationship-arguments/).
+
 ## FAQ
 
 ### How do you stay connected in a long-distance relationship?

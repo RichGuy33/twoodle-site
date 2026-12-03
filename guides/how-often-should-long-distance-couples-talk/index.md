@@ -77,6 +77,8 @@ For ideas on what to say when you do talk, try [30 long-distance relationship qu
 
 Want a simple way to end each day? Try a [long-distance goodnight routine](https://twoodle.app/guides/long-distance-goodnight-routine/).
 
+Already mid-argument about it? See [how to handle long-distance arguments](https://twoodle.app/guides/long-distance-relationship-arguments/).
+
 ## FAQ
 
 ### How often should long-distance couples talk?
