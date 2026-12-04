@@ -73,6 +73,8 @@ Twoodle is not a shipping service, a gift shop or a messaging app. It's an iPhon
 
 Eyeing matching bracelets? Read about [Bond Touch and its alternatives](https://twoodle.app/guides/bond-touch-alternative/) before you order.
 
+Shopping for December? See how to plan a [long-distance Christmas](https://twoodle.app/guides/long-distance-christmas-ideas/), not just the present.
+
 ## FAQ
 
 ### What is a good gift for a long-distance relationship?

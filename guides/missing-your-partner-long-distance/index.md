@@ -61,6 +61,8 @@ The hardest stretch is often right after a visit. Our [first visit plan](https:/
 
 Sometimes missing each other comes out as snapping. Our [guide to long-distance arguments](https://twoodle.app/guides/long-distance-relationship-arguments/) helps you pause and make up.
 
+If December is the hard part, try our [plan for spending Christmas apart](https://twoodle.app/guides/long-distance-christmas-ideas/).
+
 ## FAQ
 
 ### Is it normal to miss your partner this much in a long-distance relationship?

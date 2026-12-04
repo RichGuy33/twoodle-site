@@ -73,6 +73,8 @@ Planning a film night? Here's [how to watch movies together long distance](https
 
 Meeting in person soon? Our [long-distance first visit plan](https://twoodle.app/guides/long-distance-first-visit-plan/) covers the checks, the awkward first hour and the goodbye.
 
+Apart for the holidays? Our [long-distance Christmas plan](https://twoodle.app/guides/long-distance-christmas-ideas/) covers the call window, rituals and New Year's.
+
 ## FAQ
 
 ### What are good long-distance date ideas?
