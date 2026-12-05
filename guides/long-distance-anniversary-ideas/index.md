@@ -54,6 +54,8 @@ We make Twoodle, an app for couples that sends doodles to your partner's Home Sc
 
 Honest limits: doodles appear on the Home Screen widget, not the Lock Screen. The iPhone app needs iOS 18 or later, and Twoodle is also available on Android (launched November 2026), so check the Google Play listing for what's included there. Twoodle is free to download; Twoodle Pro unlocks pairing at $3.99 per week (3-day trial) or $39.99 per year, and one subscription covers both partners. These are US App Store prices and may vary in your country, so check the store. Every idea above works without the app.
 
+Birthday coming up too? Try our [long-distance birthday ideas](https://twoodle.app/guides/long-distance-birthday-ideas/).
+
 ## FAQ
 
 ### How do you celebrate an anniversary in a long-distance relationship?

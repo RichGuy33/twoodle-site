@@ -85,6 +85,8 @@ That last one matters most. "I'd love a good morning message before you see anyo
 
 We make Twoodle, an app for couples. It won't replace a hug by the tree. It's good for the in-between moments: in the iPhone app, doodles go to your partner's Home Screen widget, and there are Love Note widgets, moods, nudges and a Days Together Lock Screen widget. Twoodle is available for iPhone (iOS 18 or later) and Android.
 
+A birthday in the holiday crush? See our [long-distance birthday ideas](https://twoodle.app/guides/long-distance-birthday-ideas/).
+
 ## FAQ
 
 ### How do you celebrate Christmas in a long-distance relationship?

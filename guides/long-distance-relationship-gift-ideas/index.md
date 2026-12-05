@@ -75,6 +75,8 @@ Eyeing matching bracelets? Read about [Bond Touch and its alternatives](https://
 
 Shopping for December? See how to plan a [long-distance Christmas](https://twoodle.app/guides/long-distance-christmas-ideas/), not just the present.
 
+Planning the whole day, not just the parcel? See our [long-distance birthday ideas](https://twoodle.app/guides/long-distance-birthday-ideas/).
+
 ## FAQ
 
 ### What is a good gift for a long-distance relationship?
