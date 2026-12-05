@@ -51,6 +51,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-02: requested 5, all confirmed (long-distance-closing-the-distance-plan en/es/pt/fr/de); quota not reached; older leftovers not attempted. 
 2026-12-03: requested 5, all confirmed (long-distance-relationship-arguments en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-04: requested 5, all confirmed (long-distance-christmas-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-05: requested 5, all confirmed (long-distance-birthday-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -94,6 +95,10 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - bond-touch-alternative: scheduled 2026-12-04 5:30pm
 - long-distance-relationship-tools: scheduled 2026-12-04 8:30pm
 (all three confirmed on the Scheduled tab 2026-12-04; 12-03 posts confirmed on Published with the Post type "Links" filter, since caption search returned nothing there. Queue order for next runs: games-to-play-over-the-phone, online-games-for-long-distance-couples, how-to-watch-movies-together-long-distance, long-distance-first-visit-plan, long-distance-closing-the-distance-plan, long-distance-relationship-arguments, long-distance-christmas-ideas (seasonal: Jason may want it moved up).)
+- games-to-play-over-the-phone: scheduled 2026-12-05 2:30pm
+- online-games-for-long-distance-couples: scheduled 2026-12-05 5:30pm
+- how-to-watch-movies-together-long-distance: scheduled 2026-12-05 8:30pm
+(all three confirmed on the Scheduled tab 2026-12-05; 12-04 posts confirmed on Published. Queue order for next runs: long-distance-first-visit-plan, long-distance-closing-the-distance-plan, long-distance-relationship-arguments, long-distance-christmas-ideas (seasonal: Jason may want it moved up), long-distance-birthday-ideas.)
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
