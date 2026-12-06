@@ -23,7 +23,7 @@ Nobody can hand you a universal frequency, and anyone who does is guessing. What
 2. **A few real conversations a week.** A call or video date where you both actually listen. Two or three is a common starting point, but your schedules decide.
 3. **One longer, planned moment.** A weekend date night, a movie together, or a deep-question call. See [long-distance date ideas](https://twoodle.app/guides/long-distance-date-ideas/).
 
-If you want the longer version of that structure, [how to stay connected in a long-distance relationship](https://twoodle.app/guides/how-to-stay-connected-in-a-long-distance-relationship/) goes layer by layer.
+If you want the longer version of that structure, [how to stay connected in a long-distance relationship](https://twoodle.app/guides/how-to-stay-connected-in-a-long-distance-relationship/) goes layer by layer. And if silence makes you anxious, [this guide on jealousy and trust apart](https://twoodle.app/guides/long-distance-relationship-jealousy-trust/) may help.
 
 > **Keep the daily signal effortless** Free to download for iPhone. Twoodle Pro unlocks pairing; one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

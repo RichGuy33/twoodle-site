@@ -47,7 +47,7 @@ Walking away from the phone can be smart. Disappearing is not. The difference is
 - "I care about this and I can't do it well by text. After your shift?"
 - "I need an hour. I'm not going anywhere."
 
-Then keep the appointment. A pause you honor builds trust. A pause you forget teaches the other person to keep chasing.
+Then keep the appointment. A pause you honor builds trust. A pause you forget teaches the other person to keep chasing. If the fight started with a jealous wobble, see [jealousy and trust in a long-distance relationship](https://twoodle.app/guides/long-distance-relationship-jealousy-trust/).
 
 ## The call: five rules that help
 

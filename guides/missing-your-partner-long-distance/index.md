@@ -17,7 +17,7 @@ You can't hug a screen, and "stay positive!" is not a plan. So here's something 
 
 ## Quick answer: what helps right now
 
-Send them something small and specific (a two-line message, a photo of the pastry, a doodle), then do something with your body for ten minutes. Missing someone is partly a feeling that wants to go *somewhere*. Sending it to them and moving around usually works better than sitting still and replaying it.
+Send them something small and specific (a two-line message, a photo of the pastry, a doodle), then do something with your body for ten minutes. Missing someone is partly a feeling that wants to go *somewhere*. Sending it to them and moving around usually works better than sitting still and replaying it. When missing them turns into worry, read [jealousy and trust in a long-distance relationship](https://twoodle.app/guides/long-distance-relationship-jealousy-trust/).
 
 ## When you just want a connection, fast
 
