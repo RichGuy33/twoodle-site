@@ -99,7 +99,7 @@ Paper can sit on a nightstand. Write a few envelopes for predictable moments: a 
 
 One document or a notebook that travels with whoever visits. Write when you feel like it. No streaks, no guilt. Six months in, it's the best thing you own that cost almost nothing.
 
-What about connected gadgets? Some couples like a physical object that reacts when the other person reaches out. Before buying, compare the [touch bracelet options](https://twoodle.app/guides/bond-touch-alternative/) or the [message box versus a phone widget](https://twoodle.app/guides/lovebox-alternative-app/).
+What about connected gadgets? Some couples like a physical object that reacts when the other person reaches out. Before buying, compare the [touch bracelet options](https://twoodle.app/guides/bond-touch-alternative/) or the [message box versus a phone widget](https://twoodle.app/guides/lovebox-alternative-app/). If you mainly want to send a physical-feeling signal, compare [long-distance touch apps](https://twoodle.app/guides/long-distance-touch-apps/).
 
 ## The 15-minute Sunday reset (the tool that runs the others)
 

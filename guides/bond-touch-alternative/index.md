@@ -74,6 +74,8 @@ It's free to download. Twoodle Pro unlocks pairing: $3.99 per week with a 3-day 
 3. **Count the cost for two.** Add both bracelets or both subscriptions, then compare a year.
 4. **Ask your partner.** A surprise is sweet. A surprise that has to be worn every day deserves a vote.
 
+For the wider picture, including free iMessage taps and vibrating phone apps, see [how to send a touch long distance](https://twoodle.app/guides/long-distance-touch-apps/).
+
 You can also mix them. The bracelet handles "I'm here." A doodle or one of these [short love notes](https://twoodle.app/guides/short-love-notes-for-your-partner/) handles "here's what I'm thinking."
 
 ## More ways to feel close

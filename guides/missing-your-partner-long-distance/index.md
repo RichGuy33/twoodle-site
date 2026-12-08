@@ -63,6 +63,8 @@ Sometimes missing each other comes out as snapping. Our [guide to long-distance 
 
 If December is the hard part, try our [plan for spending Christmas apart](https://twoodle.app/guides/long-distance-christmas-ideas/).
 
+If what you miss most is touch, here are [ways to send a touch from far away](https://twoodle.app/guides/long-distance-touch-apps/).
+
 When a message isn't enough, put together a [long-distance care package](https://twoodle.app/guides/long-distance-care-package-ideas/).
 
 ## FAQ
