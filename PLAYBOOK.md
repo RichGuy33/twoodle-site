@@ -53,6 +53,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-04: requested 5, all confirmed (long-distance-christmas-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-05: requested 5, all confirmed (long-distance-birthday-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-06: requested 5, all confirmed (long-distance-relationship-jealousy-trust en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-07: requested 5, all confirmed (long-distance-care-package-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -104,6 +105,10 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - long-distance-closing-the-distance-plan: scheduled 2026-12-06 5:30pm
 - long-distance-relationship-arguments: scheduled 2026-12-06 8:30pm
 (all three confirmed on the Scheduled tab 2026-12-06 via search "twoodle.app/guides"; 12-05 posts confirmed on Published with the Links filter. Queue order for next runs: long-distance-christmas-ideas (seasonal), long-distance-birthday-ideas, long-distance-relationship-jealousy-trust. Then 1 per day for each new guide.)
+- long-distance-christmas-ideas: scheduled 2026-12-07 5:30pm
+- long-distance-birthday-ideas: scheduled 2026-12-07 8:30pm
+- long-distance-relationship-jealousy-trust: scheduled 2026-12-08 2:30pm
+(all three confirmed on the Scheduled tab 2026-12-07 via search "twoodle.app/guides"; 12-06 posts confirmed on Published with the Links filter. Queue: long-distance-care-package-ideas next (12-08 5:30pm), then 1 per day for each new guide; 12-08 already has the jealousy post at 2:30pm. Tip: if the time field keeps its old value after changing the date, type the time again.)
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
