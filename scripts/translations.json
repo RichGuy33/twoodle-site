@@ -285,6 +285,28 @@
    "title": "Aniversário à distância: ideias para surpreender seu amor"
   }
  },
+ "long-distance-care-package-ideas": {
+  "de": {
+   "desc": "Was kommt ins Care-Paket für die Fernbeziehung? Eine Fünfer-Formel, Ideen für jeden Moment und jedes Budget, Versand-Checkliste und gemeinsames Auspacken.",
+   "slug": "carepaket-fernbeziehung",
+   "title": "Care-Paket in der Fernbeziehung: Was reinpacken?"
+  },
+  "es": {
+   "desc": "Qué enviar en una caja sorpresa a distancia: una fórmula de cinco cosas, ideas según el momento y el presupuesto, lista para el envío y cómo abrirla juntos.",
+   "slug": "caja-sorpresa-para-pareja-a-distancia",
+   "title": "Caja sorpresa para tu pareja a distancia: qué meter dentro"
+  },
+  "fr": {
+   "desc": "Que mettre dans un colis surprise de couple à distance : une formule en cinq objets, des idées selon le moment et le budget, la check-list d'envoi et l'ouverture à deux.",
+   "slug": "colis-surprise-relation-a-distance",
+   "title": "Colis surprise à distance : quoi mettre pour votre moitié"
+  },
+  "pt": {
+   "desc": "O que mandar numa caixa surpresa à distância: uma fórmula de cinco itens, ideias por momento e orçamento, checklist de envio e como abrir juntos.",
+   "slug": "caixa-surpresa-relacionamento-a-distancia",
+   "title": "Caixa surpresa para namoro à distância: o que colocar"
+  }
+ },
  "long-distance-christmas-ideas": {
   "de": {
    "desc": "Weihnachten ohne einander? Findet euer Zeitfenster, wählt zwei Rituale, plant Familie und Silvester und übersteht das Vermissen.",

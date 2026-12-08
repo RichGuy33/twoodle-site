@@ -87,6 +87,8 @@ We make Twoodle, an app for couples. It won't replace a hug by the tree. It's go
 
 A birthday in the holiday crush? See our [long-distance birthday ideas](https://twoodle.app/guides/long-distance-birthday-ideas/).
 
+Posting a parcel? Our [care package guide](https://twoodle.app/guides/long-distance-care-package-ideas/) has a shipping checklist.
+
 ## FAQ
 
 ### How do you celebrate Christmas in a long-distance relationship?

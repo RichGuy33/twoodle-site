@@ -103,6 +103,8 @@ Also have a date coming up that belongs to both of you? Try our [long-distance a
 
 We make Twoodle, an app for couples. In the iPhone app, a doodle goes to your partner's Home Screen widget, and there are also Love Note widgets, moods, nudges and important dates. It's a nice spot for a lopsided birthday cake. Twoodle is available for iPhone (iOS 18 or later) and Android.
 
+Sending a box? Try the five-item formula in our [care package ideas](https://twoodle.app/guides/long-distance-care-package-ideas/).
+
 ## FAQ
 
 ### How can I celebrate my partner's birthday long distance?
