@@ -55,7 +55,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-06: requested 5, all confirmed (long-distance-relationship-jealousy-trust en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-07: requested 5, all confirmed (long-distance-care-package-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-08: requested 5, all confirmed (long-distance-touch-apps en/es/pt/fr/de); quota not reached; older leftovers not attempted.
-2026-12-09: new pricing guide en/es/pt/fr/de published; indexing status in the next line.
+2026-12-09: requested 5, all confirmed (twoodle-pricing-is-it-free en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -117,6 +117,8 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 
 ## TODO for Jason / next runs (found 2026-12-09)
 - The App Store listing now says PAIRING IS FREE and doodles/notes/widgets are Pro ($39.99/yr, 7-day trial on yearly; no weekly plan mentioned). Many older pages (home, guides, es/pt/fr/de, llms.txt) still say "Twoodle Pro unlocks pairing" and "$3.99/week with a 3-day trial". The new pricing guide is correct; the older wording needs a sweep once Jason confirms the weekly plan is gone.
+- twoodle-pricing-is-it-free: scheduled 2026-12-09 5:30pm
+(confirmed on the Scheduled tab 2026-12-09 via search "Is Twoodle free"; 12-08 posts not re-checked this run. From here 1 post per day, the new guide, 5:30pm. Tip: if a day's slot has passed, use the next day.)
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
