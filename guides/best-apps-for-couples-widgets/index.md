@@ -72,7 +72,7 @@ Source: [App Store listing](https://apps.apple.com/app/6757633184) (checked Nove
 
 Twoodle is an iPhone app for couples that sends doodles to your partner's Home Screen widget. You draw on a blank canvas or a photo, hit send, and it shows up on their widget. Lock Screen widgets carry love notes and your days together, and there's a live "draw together" canvas inside the app. It also has moods, distance bubbles, nudges, a gallery and important dates.
 
-**Good at:** drawing as the main event. Doodles go to the Home Screen widget only, not the Lock Screen. It needs no sign-up, and we don't show ads, sell your data or track you across apps. One Twoodle Pro subscription covers both of you. **Less good at:** it's available for iPhone (iOS 18 or later) and Android, at $39.99 a year Pro costs more than some of the yearly plans here, and if you only want a day counter it's more than you need.
+**Good at:** drawing as the main event. Doodles go to the Home Screen widget only, not the Lock Screen. It needs no sign-up, and we don't show ads, sell your data or track you across apps. One Twoodle Pro subscription covers both of you ([what is free and what needs Pro](https://twoodle.app/guides/twoodle-pricing-is-it-free/)). **Less good at:** it's available for iPhone (iOS 18 or later) and Android, at $39.99 a year Pro costs more than some of the yearly plans here, and if you only want a day counter it's more than you need.
 
 Building a whole long-distance setup, not just a widget? See our guide to the [best apps for long-distance relationships](https://twoodle.app/guides/best-long-distance-relationship-apps/).
 

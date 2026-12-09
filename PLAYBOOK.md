@@ -55,6 +55,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-06: requested 5, all confirmed (long-distance-relationship-jealousy-trust en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-07: requested 5, all confirmed (long-distance-care-package-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-08: requested 5, all confirmed (long-distance-touch-apps en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-09: new pricing guide en/es/pt/fr/de published; indexing status in the next line.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -113,6 +114,9 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - long-distance-care-package-ideas: scheduled 2026-12-08 5:30pm
 - long-distance-touch-apps: scheduled 2026-12-08 8:30pm
 (both confirmed on the Scheduled tab 2026-12-08; 12-07 posts confirmed on Published with the Links filter and the "This week" date range. Queue is now EMPTY: from here 1 post per day, the new guide, at 5:30pm.)
+
+## TODO for Jason / next runs (found 2026-12-09)
+- The App Store listing now says PAIRING IS FREE and doodles/notes/widgets are Pro ($39.99/yr, 7-day trial on yearly; no weekly plan mentioned). Many older pages (home, guides, es/pt/fr/de, llms.txt) still say "Twoodle Pro unlocks pairing" and "$3.99/week with a 3-day trial". The new pricing guide is correct; the older wording needs a sweep once Jason confirms the weekly plan is gone.
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
@@ -201,6 +205,7 @@ Self-check before pushing: read the intro aloud. If it could be pasted into any 
 - [x] long-distance-relationship-jealousy-trust (published 2026-12-06 with es/pt/fr/de; keyword source: Search Console 28 days, 131 queries, exact topics covered, so chose an adjacent LDR gap (jealousy and trust); weak evidence, no direct query. SERP checked: generic therapist/blog tip lists; angle is information gaps, 3 wobble types table, a no-fight script, what not to do (no phone checking), when to seek help; no external product claims)
 - [x] long-distance-care-package-ideas (published 2026-12-07 with es/pt/fr/de; keyword source: Search Console 28 days, 143 queries, exact topics covered, so chose an adjacent gap next to the gift queries (care package / colis / Care-Paket); weak evidence, no direct care-package query. SERP checked: mostly idea lists; angle is a five-item formula, ideas by moment, shipping checklist, open-together; no external product claims)
 - [x] long-distance-touch-apps (published 2026-12-08 with es/pt/fr/de; keyword source: Search Console 28 days, 159 queries, "long distance touch app" (2 impressions, position 64.5) plus the Bond Touch cluster, no dedicated page; weak evidence. SERP checked: mostly single app store listings; angle is 4 ways incl. free iMessage Digital Touch, a two-minute delivery test and a tap code; Apple, Bond Touch, LoveTap and Miss Your Touch pages fetched 2026-12-08)
+- [x] twoodle-pricing-is-it-free (published 2026-12-09 with es/pt/fr/de; keyword source: Search Console 28 days, 168 queries, exact topics covered; chose brand/pricing questions ("is it free", "any free app", "only for iphone?", "is it safe"), weak evidence. Facts from App Store + Google Play listings read 2026-12-09: pairing free, Pro $39.99/yr, 7-day trial on yearly, per couple; weekly plan NOT in the listing)
 - [ ] (backlog empty: add ideas from Search Console queries; note Chrome is always signed in to Search Console, always use it)
 
 When the backlog runs low, add new keyword ideas from Search Console queries or from real People Also Ask results.

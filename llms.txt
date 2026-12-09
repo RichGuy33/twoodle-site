@@ -50,6 +50,7 @@ Each guide is available as plain Markdown (same content as the HTML page) by app
 - [Online Games for Long-Distance Couples: What to Play and How](https://twoodle.app/guides/online-games-for-long-distance-couples/index.md): Real online games for long-distance couples: free browser games, iMessage games, daily Wordle and co-op, with cost, how to join and the catches.
 - [Short Love Notes for Your Partner: 30 Ideas That Fit on a Lock Screen](https://twoodle.app/guides/short-love-notes-for-your-partner/index.md): 30 short love notes you can steal, plus how to write your own in under a minute and where to put them so your partner sees them all day.
 - [Things to Doodle for Your Partner: 25 Ideas (Even If You Can't Draw)](https://twoodle.app/guides/things-to-doodle-for-your-partner/index.md): 25 easy things to doodle for your partner, from stick-figure inside jokes to tiny daily check-ins, plus what to write in a love note widget. No drawing skill needed.
+- [Is Twoodle Free? What You Get, What Pro Costs, and the Catch](https://twoodle.app/guides/twoodle-pricing-is-it-free/index.md): Twoodle is free to download and pairing is free, but doodles, notes and widgets need Twoodle Pro ($39.99/year on the US App Store). What's free, what's not, how the trial works.
 - [Widgetable Alternative for Couples: Simpler, No Pets or Ads](https://twoodle.app/guides/widgetable-alternative/index.md): Widgetable is friend-focused, with pets, diamonds and ads. If you only want to send your partner doodles, here is how Twoodle compares, and when Widgetable wins.
 
 ## Español
@@ -89,6 +90,7 @@ Each guide is available as plain Markdown (same content as the HTML page) by app
 - [Regalos para tu pareja a distancia: 25 ideas que sí llegan al corazón](https://twoodle.app/es/guias/regalos-para-pareja-a-distancia/index.md): Ideas de regalos para parejas a distancia: cartas, paquetes sorpresa, planes compartidos y gestos diarios, más lo que revisar antes de enviar a otro país.
 - [Relación a distancia con diferencia horaria: cómo hacer que funcione](https://twoodle.app/es/guias/relacion-a-distancia-diferencia-horaria/index.md): Cómo llevar una relación a distancia con husos horarios distintos: encontrar vuestro hueco común, repartir las molestias y estar cerca entre llamadas.
 - [Rituales de buenas noches para parejas a distancia: 10 ideas para acabar el día juntos](https://twoodle.app/es/guias/rituales-buenas-noches-pareja-a-distancia/index.md): Un buen ritual de buenas noches a distancia dura cinco minutos, no dos horas de llamada. Diez ideas sencillas para cerrar el día juntos, según la energía que os quede.
+- [¿Twoodle es gratis? Qué incluye, cuánto cuesta Pro y la letra pequeña](https://twoodle.app/es/guias/twoodle-es-gratis-precio/index.md): Twoodle es gratis de descargar y emparejarse con tu pareja también, pero los doodles, las notas y los widgets requieren Twoodle Pro (39,99 USD al año en la App Store de EE. UU.).
 
 ## Português
 
@@ -127,6 +129,7 @@ Each guide is available as plain Markdown (same content as the HTML page) by app
 - [Relacionamento à distância com fuso horário diferente: como dar certo](https://twoodle.app/pt/guias/relacionamento-a-distancia-fuso-horario/index.md): Como levar um relacionamento à distância com fusos diferentes: achar a janela em comum, dividir o incômodo e ficar perto entre as ligações.
 - [Ritual de boa noite para casais à distância: 10 ideias para terminar o dia juntos](https://twoodle.app/pt/guias/ritual-de-boa-noite-casais-a-distancia/index.md): Um bom ritual de boa noite à distância leva cinco minutos, não duas horas de chamada. Dez ideias simples para terminar o dia juntos, por nível de energia.
 - [Saudade do parceiro no relacionamento à distância: 12 coisas que ajudam de verdade](https://twoodle.app/pt/guias/saudade-do-parceiro-relacionamento-a-distancia/index.md): Saudade apertou e um discurso motivacional não resolve. Doze coisas pequenas e práticas que ajudam quando você sente falta de quem ama à distância, por tipo de saudade.
+- [O Twoodle é grátis? O que está incluído, quanto custa o Pro e a pegadinha](https://twoodle.app/pt/guias/twoodle-e-gratis-preco/index.md): O Twoodle é grátis para baixar e o pareamento também, mas doodles, recados e widgets exigem o Twoodle Pro (US$ 39,99 por ano na App Store dos EUA). Veja como funciona o teste.
 
 ## Français
 
@@ -165,6 +168,7 @@ Each guide is available as plain Markdown (same content as the HTML page) by app
 - [Regarder un film ensemble à distance : 4 méthodes qui marchent](https://twoodle.app/fr/guides/regarder-un-film-ensemble-a-distance/index.md): Regarder un film ensemble à distance : SharePlay, Teleparty, Discord pour YouTube ou compte à rebours. Ce qu'il faut et les limites.
 - [Relation à distance et décalage horaire : faire que ça marche](https://twoodle.app/fr/guides/relation-a-distance-decalage-horaire/index.md): Vivre une relation à distance avec un décalage horaire : trouver votre créneau commun, partager l'inconfort et rester proches entre deux appels.
 - [Rituel du soir en relation à distance : 10 idées pour finir la journée ensemble](https://twoodle.app/fr/guides/rituel-du-soir-relation-a-distance/index.md): Un bon rituel du soir à distance dure cinq minutes, pas deux heures d'appel. Dix idées simples pour finir la journée ensemble, classées selon l'énergie qu'il vous reste.
+- [Twoodle est-il gratuit ? Ce qui est inclus, le prix de Pro et le piège](https://twoodle.app/fr/guides/twoodle-gratuit-prix/index.md): Twoodle est gratuit à télécharger et l'association avec votre partenaire aussi, mais les doodles, les mots et les widgets demandent Twoodle Pro (39,99 USD par an sur l'App Store américain).
 
 ## Deutsch
 
@@ -197,6 +201,7 @@ Each guide is available as plain Markdown (same content as the HTML page) by app
 - [Streit in der Fernbeziehung: fair streiten, ohne im selben Raum zu sein](https://twoodle.app/de/ratgeber/streit-in-der-fernbeziehung/index.md): Streit per Nachricht in der Fernbeziehung? Wann ihr telefonieren solltet, wie eine Pause ohne Abtauchen geht, was ihr sagen könnt und wie ihr euch versöhnt.
 - [Tage-zusammen-Zähler auf dem iPhone-Sperrbildschirm: so richtest du ihn ein](https://twoodle.app/de/ratgeber/tage-zusammen-zaehler-sperrbildschirm-iphone/index.md): Wie du einen Zähler für gemeinsame Tage per Widget auf den iPhone-Sperrbildschirm bringst, worauf du bei einer Beziehungszähler-App achtest und wann Twoodle passt.
 - [Tools für die Fernbeziehung: 14 Helfer gegen echte Probleme](https://twoodle.app/de/ratgeber/tools-fuer-fernbeziehung/index.md): Tools für die Fernbeziehung, sortiert nach Problem: planen, reden, gemeinsam etwas machen und Nähe spüren. Das meiste geht ohne neue App.
+- [Ist Twoodle kostenlos? Was drin ist, was Pro kostet und der Haken](https://twoodle.app/de/ratgeber/twoodle-kostenlos-preis/index.md): Twoodle ist kostenlos ladbar und das Koppeln mit deinem Partner auch, aber Doodles, Notizen und Widgets brauchen Twoodle Pro (39,99 USD pro Jahr im US-App-Store). So funktioniert die Testphase.
 - [Fernbeziehung: So bleibt ihr verbunden (ohne rund um die Uhr zu schreiben)](https://twoodle.app/de/ratgeber/verbunden-bleiben-fernbeziehung/index.md): Drei Ebenen, um euch nah zu bleiben, ohne am Handy zu kleben: ein kleines Zeichen am Tag, ein richtiges Telefonat an festem Tag und etwas, auf das ihr euch freut.
 - [Was zeichnen für Freund oder Freundin? 25 Ideen (auch ohne Talent)](https://twoodle.app/de/ratgeber/was-zeichnen-fuer-den-partner/index.md): 25 einfache Ideen, was du für deinen Partner zeichnen kannst: vom Strichmännchen mit Insider-Witz bis zum kleinen Daily Check-in, plus Ideen für Liebesnotizen im Widget.
 - [Weihnachten in der Fernbeziehung: ein Plan für getrennte Feiertage](https://twoodle.app/de/ratgeber/weihnachten-in-der-fernbeziehung/index.md): Weihnachten ohne einander? Findet euer Zeitfenster, wählt zwei Rituale, plant Familie und Silvester und übersteht das Vermissen.
