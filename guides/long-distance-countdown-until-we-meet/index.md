@@ -31,7 +31,7 @@ Short answer: pick the date you'll next be in the same room, put a countdown whe
 
 ## Don't let the countdown become a sad clock
 
-A countdown is a promise with a date on it. It can also turn every day before the visit into "not yet". Three small fixes help.
+A countdown is a promise with a date on it. It can also turn every day before the visit into "not yet". Three small fixes help. While you wait, build a shared [long-distance bucket list](https://twoodle.app/guides/long-distance-relationship-bucket-list/) so the visit has a plan.
 
 **Count up as well as down.** The [Days Together widget](https://twoodle.app/guides/days-together-lock-screen-counter/) keeps your total on the Lock Screen, so the number going up sits beside the number going down.
 

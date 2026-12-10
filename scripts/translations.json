@@ -461,6 +461,28 @@
    "title": "Briga no relacionamento a distância: como discutir sem estar no mesmo cômodo"
   }
  },
+ "long-distance-relationship-bucket-list": {
+  "de": {
+   "desc": "Erstellt in 15 Minuten eine gemeinsame Bucket List für eure Fernbeziehung: 30 Ideen in drei Spalten (auf Distanz, bei Besuchen, wenn ihr zusammenwohnt), einfache Regeln und ein monatlicher Check-in.",
+   "slug": "bucket-list-fernbeziehung",
+   "title": "Bucket List für die Fernbeziehung: 30 Ideen für die Distanz, die Besuche und die Zeit danach"
+  },
+  "es": {
+   "desc": "Crea una lista compartida de cosas por hacer en una relación a distancia en 15 minutos: 30 ideas en tres columnas (a distancia, en las visitas, ya juntos), reglas simples y un repaso mensual.",
+   "slug": "lista-de-cosas-por-hacer-en-pareja-a-distancia",
+   "title": "Lista de cosas por hacer en pareja a distancia: 30 ideas para la distancia, las visitas y el futuro"
+  },
+  "fr": {
+   "desc": "Créez une bucket list de couple à distance en 15 minutes : 30 idées en trois colonnes (à distance, pendant les visites, une fois ensemble), des règles simples et un point mensuel.",
+   "slug": "bucket-list-couple-a-distance",
+   "title": "Bucket list de couple à distance : 30 idées pour la distance, les visites et l'après"
+  },
+  "pt": {
+   "desc": "Monte uma lista compartilhada de coisas para fazer no namoro à distância em 15 minutos: 30 ideias em três colunas (à distância, nas visitas, morando juntos), regras simples e uma revisão mensal.",
+   "slug": "lista-de-coisas-para-fazer-casal-a-distancia",
+   "title": "Lista de coisas para fazer no namoro à distância: 30 ideias para a distância, as visitas e o futuro"
+  }
+ },
  "long-distance-relationship-games": {
   "de": {
    "desc": "Zwölf Spiele für Paare in der Fernbeziehung per Videoanruf, Nachricht und Handy, sortiert nach Aufwand und Dauer, dazu Kritzel-Spiele, die keinen Live-Anruf brauchen.",

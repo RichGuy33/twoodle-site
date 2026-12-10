@@ -17,7 +17,7 @@ It's normal, and it's fixable. This guide covers the three parts of a visit peop
 
 ## Quick answer: what to plan for a long-distance visit
 
-Plan **three things**: the logistics (dates, money, documents), a loose itinerary with one or two anchor activities a day, and the goodbye. Everything else can stay unplanned. Most of the stress on a visit comes from skipping the boring parts and over-scheduling the fun ones.
+Plan **three things**: the logistics (dates, money, documents), a loose itinerary with one or two anchor activities a day, and the goodbye. Everything else can stay unplanned. Most of the stress on a visit comes from skipping the boring parts and over-scheduling the fun ones. Keep the ideas that don't fit this trip on a [shared bucket list](https://twoodle.app/guides/long-distance-relationship-bucket-list/) for the next one.
 
 ## Before you go: the six checks
 
