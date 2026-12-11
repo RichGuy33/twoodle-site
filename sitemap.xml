@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://twoodle.app/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://twoodle.app/guides/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://twoodle.app/guides/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://twoodle.app/guides/draw-on-partners-lock-screen/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://twoodle.app/guides/best-apps-for-couples-widgets/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://twoodle.app/guides/lovebox-alternative-app/</loc><lastmod>2026-11-24</lastmod></url>
@@ -183,6 +183,10 @@
   <url><loc>https://twoodle.app/pt/guias/lista-de-coisas-para-fazer-casal-a-distancia/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://twoodle.app/fr/guides/bucket-list-couple-a-distance/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://twoodle.app/de/ratgeber/bucket-list-fernbeziehung/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://twoodle.app/es/guias/presupuesto-visitas-pareja-a-distancia/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://twoodle.app/pt/guias/orcamento-visitas-casal-a-distancia/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://twoodle.app/fr/guides/budget-visites-couple-a-distance/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://twoodle.app/de/ratgeber/besuchsbudget-fernbeziehung/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://twoodle.app/support/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://twoodle.app/privacy/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://twoodle.app/guides/long-distance-first-visit-plan/</loc><lastmod>2026-12-01</lastmod></url>
@@ -194,4 +198,5 @@
   <url><loc>https://twoodle.app/guides/long-distance-relationship-bucket-list/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://twoodle.app/guides/long-distance-touch-apps/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://twoodle.app/guides/twoodle-pricing-is-it-free/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://twoodle.app/guides/long-distance-relationship-visit-budget/</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>

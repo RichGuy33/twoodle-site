@@ -65,6 +65,8 @@ Delays happen: contracts, visas, family news. What matters is whether the plan m
 
 A long plan can feel abstract. Make it concrete: a shared note of milestones, a countdown, a small ritual each time you tick one off. We list nine ways in our [countdown guide](https://twoodle.app/guides/long-distance-countdown-until-we-meet/), and the daily habits that carry you in the meantime are in [how to stay connected](https://twoodle.app/guides/how-to-stay-connected-in-a-long-distance-relationship/). Planning calls across time zones? See our [time zone guide](https://twoodle.app/guides/long-distance-relationship-time-zones/).
 
+Watching the cost of travel? See our [visit budget guide](https://twoodle.app/guides/long-distance-relationship-visit-budget/) for a one-page worksheet and four fair ways to split it.
+
 ## Where Twoodle fits (and where it doesn't)
 
 We make Twoodle, an app for couples. It doesn't handle moving logistics, money or paperwork. It's for the small daily connection in between. In the iPhone app, a doodle you send lands on your partner's Home Screen widget (not the Lock Screen), and you can set up important dates and countdowns. Twoodle is available for iPhone (iOS 18 or later) and Android.

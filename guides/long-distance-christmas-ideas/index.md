@@ -81,6 +81,8 @@ If the low feeling is heavy or doesn't lift, talk to someone you trust or a doct
 
 That last one matters most. "I'd love a good morning message before you see anyone" is easy to do and impossible to guess.
 
+Watching the cost of travel? See our [visit budget guide](https://twoodle.app/guides/long-distance-relationship-visit-budget/) for a one-page worksheet and four fair ways to split it.
+
 ## Where Twoodle fits
 
 We make Twoodle, an app for couples. It won't replace a hug by the tree. It's good for the in-between moments: in the iPhone app, doodles go to your partner's Home Screen widget, and there are Love Note widgets, moods, nudges and a Days Together Lock Screen widget. Twoodle is available for iPhone (iOS 18 or later) and Android.
