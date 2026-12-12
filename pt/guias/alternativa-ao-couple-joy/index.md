@@ -49,7 +49,7 @@ Um detalhe honesto: os desenhos chegam ao widget da Tela de Início, não à Tel
 | Desenho | Aparece nas histórias e jogos, segundo as notas de versão | É o centro: desenhar e enviar, ou desenhar juntos ao vivo |
 | Widgets | Sim | Widget de desenho na Tela de Início; Recado de Amor e Dias Juntos na Tela de Bloqueio |
 | Plataformas | iPhone (iOS 16.4 ou posterior, segundo a página) | iPhone (iOS 18 ou posterior) e Android |
-| Preço | Grátis com compras dentro do app (planos Premium; veja a página da sua região) | Download gratuito; o Pro custa US$ 3,99 por semana com 3 dias de teste ou US$ 39,99 por ano, para os dois |
+| Preço | Grátis com compras dentro do app (planos Premium; veja a página da sua região) | Download e pareamento grátis; Pro US$ 39,99/ano (7 dias de teste para novos assinantes elegíveis), para os dois |
 
 Os preços do Twoodle são da App Store dos EUA e podem variar no seu país. Confira na App Store os idiomas em que o app está disponível.
 
@@ -87,7 +87,7 @@ Sim. O Twoodle chegou ao Android em novembro de 2026, junto com o app para iPhon
 
 ### Quanto custa o Twoodle?
 
-O download é gratuito. O Twoodle Pro libera o pareamento por US$ 3,99 por semana com 3 dias de teste grátis, ou US$ 39,99 por ano, e uma assinatura cobre os dois. São preços da App Store dos EUA e podem variar no seu país.
+Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois.
 
 > **Experimente a versão mais leve** Desenhe algo horrível. Eles vão amar do mesmo jeito. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

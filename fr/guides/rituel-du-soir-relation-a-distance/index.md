@@ -25,7 +25,7 @@ Un bon rituel du soir à distance est court, identique chaque soir, et n'exige p
 2. **« Le meilleur et le pire » en une ligne.** Le meilleur moment de votre journée, le pire, une phrase chacun. Vous restez dans la vraie vie de l'autre, pas seulement dans les belles photos.
 3. **Un dessin plutôt qu'un texto.** Un dessin raté de votre lampe, de votre dîner, de votre tête de sommeil. Personne n'a à répondre, personne n'a à trouver ses mots. Pas d'idée ? Notre liste de [choses à dessiner pour votre partenaire](https://twoodle.app/fr/guides/que-dessiner-pour-son-partenaire/) en regorge.
 
-> **Une bonne nuit qui arrive sur son écran d'accueil** Téléchargement gratuit sur iPhone. Twoodle Pro débloque le couplage ; un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Une bonne nuit qui arrive sur son écran d'accueil** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Quand vos fuseaux horaires ne se chevauchent pas
 
@@ -50,7 +50,7 @@ Les soirs où le manque frappe plus fort que d'habitude, lisez notre guide sur [
 
 Nous faisons Twoodle, une app iPhone pour couples qui envoie des dessins sur le widget de l'écran d'accueil de votre partenaire. Pour un rituel du soir, cela veut dire que vous dessinez un petit quelque chose et que votre partenaire le voit sur son écran d'accueil la prochaine fois qu'il regarde son téléphone, sans ouvrir d'app et sans pression pour répondre. Vous pouvez y associer le widget Mot doux pour un court message, et le widget Jours ensemble garde votre compteur sur l'écran verrouillé.
 
-Limites, en toute franchise : les dessins apparaissent sur le widget de l'écran d'accueil, pas sur l'écran verrouillé, et Twoodle est disponible sur iPhone (iOS 18 ou version ultérieure) et sur Android. Le téléchargement est gratuit ; Twoodle Pro débloque le couplage à 3,99 $ US par semaine (essai de 3 jours) ou 39,99 $ US par an, pour vous deux. Ce sont les prix de l'App Store américain, ils peuvent varier dans votre pays : vérifiez sur l'App Store. Tous les rituels ci-dessus fonctionnent aussi sans l'app : un vocal et une dernière phrase partagée sont gratuits dans n'importe quelle messagerie.
+Limites, en toute franchise : les dessins apparaissent sur le widget de l'écran d'accueil, pas sur l'écran verrouillé, et Twoodle est disponible sur iPhone (iOS 18 ou version ultérieure) et sur Android. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Tous les rituels ci-dessus fonctionnent aussi sans l'app : un vocal et une dernière phrase partagée sont gratuits dans n'importe quelle messagerie.
 
 ## Questions fréquentes
 

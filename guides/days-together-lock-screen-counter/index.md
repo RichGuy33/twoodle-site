@@ -44,7 +44,7 @@ Counting down to a visit instead? See [9 ways to count down until you meet](http
 
 Building a whole long-distance setup, not just a widget? See our guide to the [best apps for long-distance relationships](https://twoodle.app/guides/best-long-distance-relationship-apps/).
 
-> **Want the counter and the doodles?** Free to download for iPhone. Twoodle Pro unlocks pairing; one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Want the counter and the doodles?** Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## When a simpler counter is the better pick
 

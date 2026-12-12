@@ -64,7 +64,7 @@ Länder stellen die Uhren an unterschiedlichen Tagen um, manche gar nicht. Desha
 
 ## Wo Twoodle passt (und wo nicht)
 
-Twoodle ist keine Anruf-, Chat- oder Video-App. Auf dem iPhone (ab iOS 18) sendet sie Zeichnungen ins Home-Bildschirm-Widget und hat Sperrbildschirm-Widgets für Notizen und gemeinsame Tage; es gibt sie auch für Android. Sie übernimmt das kleine Zeichen, nicht den Anruf. Der Download ist kostenlos, Twoodle Pro schaltet das Koppeln frei: 3,99 US-$ pro Woche mit 3 Tagen Testphase oder 39,99 US-$ im Jahr, für beide (US-Preise, abweichend möglich). Welche Sprachen es gibt, steht im App Store. Für den Rest: [die besten Apps für Fernbeziehungen](https://twoodle.app/de/ratgeber/beste-apps-fernbeziehung/).
+Twoodle ist keine Anruf-, Chat- oder Video-App. Auf dem iPhone (ab iOS 18) sendet sie Zeichnungen ins Home-Bildschirm-Widget und hat Sperrbildschirm-Widgets für Notizen und gemeinsame Tage; es gibt sie auch für Android. Sie übernimmt das kleine Zeichen, nicht den Anruf. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Welche Sprachen es gibt, steht im App Store. Für den Rest: [die besten Apps für Fernbeziehungen](https://twoodle.app/de/ratgeber/beste-apps-fernbeziehung/).
 
 Für einen schönen Tagesabschluss: ein [Einschlafritual auf Distanz](https://twoodle.app/de/ratgeber/einschlafritual-fernbeziehung/).
 

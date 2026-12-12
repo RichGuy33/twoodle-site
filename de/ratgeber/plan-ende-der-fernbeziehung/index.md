@@ -35,7 +35,7 @@ Ein Tipp: Schreibt eure Antworten zuerst getrennt auf und tauscht dann. So seht 
 
 Ihr wisst nicht, was ihr fragen sollt? Unsere [30 Fragen für Fernbeziehungen](https://twoodle.app/de/ratgeber/fragen-fernbeziehung/) enthalten auch die Zukunftsfragen.
 
-> **Zeichne den Umzugstag** Skizziert die Kartons, das Sofa, das erste Abendessen in der gemeinsamen Wohnung. Der Download ist kostenlos; Twoodle Pro schaltet das Koppeln frei, ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Zeichne den Umzugstag** Skizziert die Kartons, das Sofa, das erste Abendessen in der gemeinsamen Wohnung. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Schritt 3: Ein Zeitplan mit Meilensteinen
 

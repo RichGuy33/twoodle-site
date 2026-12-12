@@ -39,7 +39,7 @@ Cameras off tonight? We have 15 voice-only [games to play over the phone](https:
 
 Want more for a full evening? See our [long-distance date ideas](https://twoodle.app/guides/long-distance-date-ideas/).
 
-> **Play the doodle games with no call needed** Free to download for iPhone. Twoodle Pro unlocks pairing; one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Play the doodle games with no call needed** Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Games for when you can't be on a call
 
@@ -54,7 +54,7 @@ Out of ideas for what to draw? Our list of [things to doodle for your partner](h
 
 We make Twoodle, an iPhone app that sends doodles to your partner's Home Screen widget. For games 11 and 12, that means your partner sees the drawing when they glance at their phone, with no app to open and nothing to wait for. You can also draw together live on a shared canvas inside the app, which works for a quick round of Pictionary when you're not on a video call.
 
-Honest limits: doodles land on the Home Screen widget, not the Lock Screen, and Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download; Twoodle Pro unlocks pairing at $3.99 per week (3-day trial) or $39.99 per year, covering both partners. These are US App Store prices and may vary in your country, so check the App Store. You don't need Twoodle for any other game on this list.
+Honest limits: doodles land on the Home Screen widget, not the Lock Screen, and Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. These are US App Store prices and may vary in your country, so check the App Store. You don't need Twoodle for any other game on this list.
 
 ## Make it stick
 

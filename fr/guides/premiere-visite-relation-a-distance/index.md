@@ -30,7 +30,7 @@ Préparez **trois choses** : la logistique (dates, argent, papiers), un programm
 | De la place pour être seul(e) | Si vous dormez au même endroit, convenez qu'une heure seul(e) n'est pas un rejet. |
 | Travail et corvées | Dites ce que vous devez encore faire pendant la visite, pour que personne ne se sente ignoré. |
 
-> **Envoyez un dessin « à très vite »** Dessinez votre valise, votre avion ou votre premier repas ensemble. Téléchargement gratuit ; Twoodle Pro débloque l'association et un abonnement couvre les deux. Prix de l'App Store américain, ils peuvent varier selon votre pays. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Envoyez un dessin « à très vite »** Dessinez votre valise, votre avion ou votre premier repas ensemble. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. Prix de l'App Store américain, ils peuvent varier selon votre pays. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## La première heure : aucune mission
 

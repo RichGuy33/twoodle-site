@@ -54,7 +54,7 @@ Côté confidentialité : pas de pubs, pas de revente de vos données, pas de su
 | Widget de distance | Oui | Oui, en option |
 | Publicités | La fiche mentionne de la publicité | Aucune |
 | Plateformes | iPhone uniquement, iOS 16.0 ou plus récent | iPhone (iOS 18 ou plus récent) et Android |
-| Prix | Gratuit avec achats intégrés et Premium ; voir la fiche | Gratuit au téléchargement ; Pro à 3,99 $ par semaine avec essai de 3 jours ou 39,99 $ par an, pour les deux |
+| Prix | Gratuit avec achats intégrés et Premium ; voir la fiche | Téléchargement et association gratuits ; Pro 39,99 $ US/an (7 jours d'essai pour les nouveaux abonnés éligibles), pour les deux |
 
 Les prix de Twoodle sont ceux de l'App Store américain et peuvent varier dans votre pays. Vérifiez sur l'App Store les langues dans lesquelles l'app est disponible.
 
@@ -87,7 +87,7 @@ Non. Il s'agit de dessins, de mots doux, d'humeurs, de distance et de vos jours 
 
 ### Combien coûte Twoodle ?
 
-Le téléchargement est gratuit. Twoodle Pro débloque l'association des deux comptes : 3,99 $ par semaine avec 3 jours d'essai, ou 39,99 $ par an, pour les deux. Ce sont les prix de l'App Store américain, ils peuvent varier dans votre pays ; consultez la fiche pour les prix actuels.
+Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Consultez la fiche pour les prix actuels.
 
 > **Essayez la version sans animaux** Dessinez quelque chose de moche. Il ou elle adorera quand même. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

@@ -52,7 +52,7 @@ Two honest limits: doodles land on the Home Screen widget, not the Lock Screen, 
 - **You want to include friends.** The bff and Love Drawing listings explicitly mention friends. Twoodle is built for two.
 - **Your phone is on an older iOS.** Twoodle needs iOS 18 or later; the noteit-style listings we read need iOS 13 or 15.
 - **You like streaks.** The bff widget has them. Twoodle doesn't have streaks.
-- **You want a lifetime option.** The Love Drawing listing shows one. Twoodle Pro is weekly or yearly.
+- **You want a lifetime option.** The Love Drawing listing shows one. Twoodle Pro is yearly.
 
 ## When Twoodle is the better pick
 
@@ -68,7 +68,7 @@ Two honest limits: doodles land on the Home Screen widget, not the Lock Screen, 
 | Lock Screen widgets | Not shown on the listings we read | Love Note, Days Together, optional Distance |
 | Aimed at | Friends and couples, varies by app | Couples |
 | Platforms | iPhone (the two smaller listings also name iPad); we didn't check Android | iPhone (iOS 18 or later) and Android |
-| Price | Free with in-app purchases; varies by app | Free to download; Pro $3.99/week (3-day trial) or $39.99/year, for both partners |
+| Price | Free with in-app purchases; varies by app | Free to download and pair; Pro $39.99/year (7-day trial for eligible new subscribers), for both partners |
 
 ## FAQ
 
@@ -82,7 +82,7 @@ Yes. Twoodle launched on Android in November 2026, alongside the iPhone app (whi
 
 ### How much is Twoodle Pro?
 
-$3.99 per week with a 3-day free trial, or $39.99 per year, covering both partners. Check the App Store page for current prices.
+It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Check the App Store page for current prices.
 
 Comparing more apps? See the [best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/), our [Couple Joy alternative guide](https://twoodle.app/guides/couple-joy-alternative/), or the [Lovebox alternative with no hardware](https://twoodle.app/guides/lovebox-alternative-app/).
 

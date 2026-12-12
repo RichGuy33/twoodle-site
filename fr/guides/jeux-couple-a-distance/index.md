@@ -37,7 +37,7 @@ Pour un jeu en deux minutes sans préparation, commencez par **Tu préfères ?**
 
 Envie de plus pour une soirée entière ? Voyez nos [idées de rendez-vous à distance](https://twoodle.app/fr/guides/idees-rendez-vous-a-distance/).
 
-> **Jouez aux jeux de dessin sans appel** Téléchargement gratuit sur iPhone. Twoodle Pro débloque l'association des deux téléphones ; un abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Jouez aux jeux de dessin sans appel** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Jeux pour quand vous ne pouvez pas être en appel
 
@@ -52,7 +52,7 @@ Envie de plus pour une soirée entière ? Voyez nos [idées de rendez-vous à di
 
 Nous faisons Twoodle, une app pour iPhone qui envoie des dessins sur le widget de l'écran d'accueil de votre partenaire. Pour les jeux 11 et 12, cela veut dire que la personne voit le dessin en regardant son téléphone, sans ouvrir d'app et sans rien attendre. Vous pouvez aussi dessiner ensemble en direct sur une toile partagée dans l'app, pratique pour une manche rapide de Pictionary sans appel vidéo.
 
-Limites honnêtes : les dessins arrivent sur le widget de l'écran d'accueil, pas sur l'écran verrouillé, et Twoodle est disponible sur iPhone (iOS 18 ou ultérieur) et sur Android. Le téléchargement est gratuit ; Twoodle Pro débloque l'association pour 3,99 USD par semaine (3 jours d'essai) ou 39,99 USD par an, pour vous deux. Ce sont les prix de l'App Store américain, ils peuvent varier dans votre pays : vérifiez sur l'App Store. Vous n'avez besoin de Twoodle pour aucun autre jeu de cette liste.
+Limites honnêtes : les dessins arrivent sur le widget de l'écran d'accueil, pas sur l'écran verrouillé, et Twoodle est disponible sur iPhone (iOS 18 ou ultérieur) et sur Android. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Vous n'avez besoin de Twoodle pour aucun autre jeu de cette liste.
 
 ## Pour que ça dure
 

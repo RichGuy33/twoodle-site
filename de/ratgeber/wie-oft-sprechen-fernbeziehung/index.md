@@ -25,7 +25,7 @@ Eine allgemeingültige Häufigkeit kann dir niemand nennen, und wer es tut, rät
 
 Wenn du die ausführliche Fassung dieser Struktur willst, geht [so bleibt ihr in der Fernbeziehung verbunden](https://twoodle.app/de/ratgeber/verbunden-bleiben-fernbeziehung/) Schicht für Schicht durch.
 
-> **Das tägliche Lebenszeichen ohne Aufwand** Kostenloser Download für das iPhone. Twoodle Pro schaltet das Koppeln frei; ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Das tägliche Lebenszeichen ohne Aufwand** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Euren eigenen Rhythmus in 10 Minuten finden
 
@@ -67,7 +67,7 @@ Bleibt die Lücke bestehen, geht es vielleicht um ein größeres Thema als die H
 
 ## Wo Twoodle passt (und wo nicht)
 
-Wir machen Twoodle, eine iPhone-App, die Zeichnungen auf das Home-Bildschirm-Widget deines Partners schickt, mit Sperrbildschirm-Widgets für Liebesnotizen und gemeinsame Tage. Sie ist fürs tägliche Lebenszeichen gedacht, nicht fürs lange Telefonat. Sie ersetzt das Reden nicht, und du brauchst sie für nichts davon: Eine Textnachricht tut es auch. Twoodle gibt es für das iPhone (iOS 18 oder neuer) und seit November 2026 auch für Android, und der Download ist kostenlos; Twoodle Pro schaltet das Koppeln frei, für 3,99 US-Dollar pro Woche (3 Tage Testzeit) oder 39,99 US-Dollar pro Jahr, ein Abo für euch beide. Das sind Preise aus dem US-App-Store, sie können in deinem Land abweichen; den aktuellen Preis siehst du im App Store.
+Wir machen Twoodle, eine iPhone-App, die Zeichnungen auf das Home-Bildschirm-Widget deines Partners schickt, mit Sperrbildschirm-Widgets für Liebesnotizen und gemeinsame Tage. Sie ist fürs tägliche Lebenszeichen gedacht, nicht fürs lange Telefonat. Sie ersetzt das Reden nicht, und du brauchst sie für nichts davon: Eine Textnachricht tut es auch. Twoodle gibt es für iPhone (iOS 18 oder neuer) und Android. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Den aktuellen Preis siehst du im App Store.
 
 Und für Gesprächsstoff, wenn ihr telefoniert, gibt es [30 Fragen für die Fernbeziehung](https://twoodle.app/de/ratgeber/fragen-fernbeziehung/).
 

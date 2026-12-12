@@ -61,7 +61,7 @@ La más infravalorada. Sin ocasión, una sola cosa y una frase: «La vi y era cl
 
 El envío puede costar más que el contenido, así que consulta el precio antes de comprar. Si prefieres que una tienda lo mande directamente, mira nuestras [ideas de regalos a distancia](https://twoodle.app/es/guias/regalos-para-pareja-a-distancia/).
 
-> **Manda algo mientras la caja viaja** En la app de iPhone, tu dibujo aparece en el widget de la pantalla de inicio de tu pareja. Descarga gratis; Twoodle Pro desbloquea la vinculación y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Manda algo mientras la caja viaja** En la app de iPhone, tu dibujo aparece en el widget de la pantalla de inicio de tu pareja. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Antes de cerrar la caja: lista de envío
 

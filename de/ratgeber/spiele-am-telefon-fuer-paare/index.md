@@ -47,7 +47,7 @@ Die besten Spiele am Telefon brauchen nur eure Stimmen. Müde? **Dies oder das**
 4. **Geräusche raten.** Mach ein Geräusch mit etwas in deiner Nähe: Reißverschluss, Gewürzglas, uralte Schublade. Drei Versuche, den Gegenstand zu erraten.
 5. **Die schlechteste Inhaltsangabe.** Beschreib einen Film oder eine Serie so schlecht wie möglich, ohne zu lügen. „Ein Mann weigert sich den ganzen Film lang, nach dem Weg zu fragen.“ Dein Schatz nennt den Titel.
 
-> **Eine Kleinigkeit für nach dem Auflegen** Schick eine Zeichnung auf das Home-Bildschirm-Widget deines Lieblingsmenschen. Kostenlos laden; Twoodle Pro schaltet das Koppeln frei, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Eine Kleinigkeit für nach dem Auflegen** Schick eine Zeichnung auf das Home-Bildschirm-Widget deines Lieblingsmenschen. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Spiele, die euch näherbringen
 

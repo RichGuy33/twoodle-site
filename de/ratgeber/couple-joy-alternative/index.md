@@ -49,7 +49,7 @@ Ein ehrliches Detail: Zeichnungen landen im Home-Bildschirm-Widget, nicht auf de
 | Zeichnen | Laut Versionshinweisen in Stories und Spielen erwähnt | Kernfunktion: zeichnen und senden oder live zusammen zeichnen |
 | Widgets | Ja | Zeichen-Widget auf dem Home-Bildschirm; Liebesnotiz und Gemeinsame Tage auf dem Sperrbildschirm |
 | Plattformen | iPhone (laut Eintrag iOS 16.4 oder neuer) | iPhone (iOS 18 oder neuer) und Android (seit November 2026) |
-| Preis | Kostenlos mit In-App-Käufen (Premium-Stufen; Details im Eintrag für deine Region) | Kostenloser Download; Pro kostet 3,99 $ pro Woche mit 3 Tagen Testphase oder 39,99 $ pro Jahr, für beide Partner |
+| Preis | Kostenlos mit In-App-Käufen (Premium-Stufen; Details im Eintrag für deine Region) | Download und Koppeln kostenlos; Pro 39,99 US-Dollar/Jahr (7 Tage Test für berechtigte Neuabonnenten), für beide |
 
 Die Twoodle-Preise sind US-App-Store-Preise und können in deinem Land abweichen. In welchen Sprachen die App verfügbar ist, siehst du im App Store.
 
@@ -87,7 +87,7 @@ Ja. Twoodle ist im November 2026 auch für Android erschienen, neben der iPhone-
 
 ### Was kostet Twoodle?
 
-Der Download ist kostenlos. Twoodle Pro schaltet das Koppeln frei: 3,99 $ pro Woche mit 3 Tagen kostenloser Testphase oder 39,99 $ pro Jahr, und ein Abo gilt für beide Partner. Das sind US-App-Store-Preise, die in deinem Land abweichen können.
+Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide.
 
 > **Probier die leichtere Variante** Zeichne etwas Furchtbares. Sie oder er wird es trotzdem lieben. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

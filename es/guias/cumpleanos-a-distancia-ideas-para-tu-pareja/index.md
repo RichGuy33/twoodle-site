@@ -39,7 +39,7 @@ Luego reservad la llamada en las dos horas: «las 21:00 tuyas, las 15:00 mías»
 
 ¿Sin palabras? Toma una de nuestras [notitas de amor cortas](https://twoodle.app/es/guias/frases-de-amor-cortas-para-tu-pareja/) como punto de partida y hazla tuya.
 
-> **Dibújale una tarta** En la app de iPhone, tu doodle aparece en el widget de la pantalla de inicio de tu pareja. Descarga gratis; Twoodle Pro desbloquea el emparejamiento y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Dibújale una tarta** En la app de iPhone, tu doodle aparece en el widget de la pantalla de inicio de tu pareja. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Momento 2: la llamada (elige un solo ritual)
 

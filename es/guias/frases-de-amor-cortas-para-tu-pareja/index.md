@@ -90,7 +90,7 @@ Si estáis lejos, combina las notas con [una rutina para seguir conectados](http
 
 ## Dónde encaja Twoodle (y dónde no)
 
-Twoodle es una app para parejas, en iPhone (iOS 18 o posterior) y también en Android. En iPhone envía dibujos al widget de la pantalla de inicio y tiene widgets de pantalla bloqueada para notas y días juntos. No es una app de mensajería y los dibujos no van a la pantalla bloqueada. Es gratis de descargar; Twoodle Pro desbloquea el emparejamiento por 3,99 US$ a la semana con 3 días de prueba, o 39,99 US$ al año, para los dos (precios de EE. UU., pueden variar). En la App Store puedes ver los idiomas disponibles. Compara en [las mejores apps de widgets para parejas](https://twoodle.app/es/guias/mejores-apps-widgets-para-parejas/).
+Twoodle es una app para parejas, en iPhone (iOS 18 o posterior) y también en Android. En iPhone envía dibujos al widget de la pantalla de inicio y tiene widgets de pantalla bloqueada para notas y días juntos. No es una app de mensajería y los dibujos no van a la pantalla bloqueada. La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. En la App Store puedes ver los idiomas disponibles. Compara en [las mejores apps de widgets para parejas](https://twoodle.app/es/guias/mejores-apps-widgets-para-parejas/).
 
 ## Preguntas frecuentes
 
@@ -108,7 +108,7 @@ Con Twoodle, el widget Love Note puede estar en la pantalla bloqueada o de inici
 
 ### ¿Twoodle es de pago?
 
-La descarga es gratis. Twoodle Pro desbloquea el emparejamiento: 3,99 US$ a la semana con 3 días de prueba o 39,99 US$ al año (precios de EE. UU.), y vale para los dos.
+La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos.
 
 > **Envía una esta noche** Descarga gratis. Una suscripción Twoodle Pro vale para los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

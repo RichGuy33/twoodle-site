@@ -90,7 +90,7 @@ Si vous êtes loin, associez ces mots à [une routine pour garder le lien](https
 
 ## Où Twoodle a sa place (et où non)
 
-Twoodle est une application pour couples, sur iPhone (iOS 18 ou ultérieur) et aussi sur Android. Sur iPhone, elle envoie des dessins dans le widget d'écran d'accueil et propose des widgets d'écran verrouillé pour les mots et les jours ensemble. Ce n'est pas une messagerie, et les dessins ne vont pas sur l'écran verrouillé. Gratuite à télécharger ; Twoodle Pro débloque l'association pour 3,99 $ US par semaine avec 3 jours d'essai ou 39,99 $ US par an, pour deux (tarifs US, variables). L'App Store indique les langues disponibles. Comparez avec [les meilleures apps de widgets pour couples](https://twoodle.app/fr/guides/meilleures-apps-widgets-pour-couples/).
+Twoodle est une application pour couples, sur iPhone (iOS 18 ou ultérieur) et aussi sur Android. Sur iPhone, elle envoie des dessins dans le widget d'écran d'accueil et propose des widgets d'écran verrouillé pour les mots et les jours ensemble. Ce n'est pas une messagerie, et les dessins ne vont pas sur l'écran verrouillé. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. L'App Store indique les langues disponibles. Comparez avec [les meilleures apps de widgets pour couples](https://twoodle.app/fr/guides/meilleures-apps-widgets-pour-couples/).
 
 ## Questions fréquentes
 
@@ -108,7 +108,7 @@ Avec Twoodle, le widget Love Note peut être placé sur l'écran verrouillé ou 
 
 ### Twoodle est-il payant ?
 
-Le téléchargement est gratuit. Twoodle Pro débloque l'association : 3,99 $ US par semaine avec 3 jours d'essai ou 39,99 $ US par an (tarifs US), pour les deux.
+Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux.
 
 > **Envoyez-en un ce soir** Gratuit à télécharger. Un abonnement Twoodle Pro suffit pour deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

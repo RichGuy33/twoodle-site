@@ -50,7 +50,7 @@ Fíjate en la duda que dejan esas descripciones: ¿lo nota tu pareja si lleva el
 
 Antes de instalar, lee el apartado de privacidad y las reseñas recientes, y comprueba que existe para los móviles de los dos.
 
-> **Un toque no es la única forma de decirlo** Twoodle no puede mandar un abrazo en forma de vibración. En la app de iPhone sí puede poner tu dibujo de un abrazo en el widget de la pantalla de inicio de tu pareja. Descarga gratis; Twoodle Pro desbloquea el emparejamiento y una suscripción vale para los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Un toque no es la única forma de decirlo** Twoodle no puede mandar un abrazo en forma de vibración. En la app de iPhone sí puede poner tu dibujo de un abrazo en el widget de la pantalla de inicio de tu pareja. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Opción 3: una pulsera, si la muñeca importa
 

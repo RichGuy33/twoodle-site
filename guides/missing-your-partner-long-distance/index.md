@@ -25,7 +25,7 @@ Send them something small and specific (a two-line message, a photo of the pastr
 2. **Send a doodle.** A bad drawing says "I thought about you" without any pressure to reply. Our list of [things to doodle for your partner](https://twoodle.app/guides/things-to-doodle-for-your-partner/) has ideas for when your mind is blank.
 3. **Send a voice note.** Ten seconds of your actual voice does more than a paragraph. They can play it twice.
 
-> **A tiny signal that lands on their Home Screen** Free to download for iPhone. Twoodle Pro unlocks pairing; one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **A tiny signal that lands on their Home Screen** Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## When it hits at night
 
@@ -49,7 +49,7 @@ Send them something small and specific (a two-line message, a photo of the pastr
 
 We make Twoodle, an iPhone app for couples that sends doodles to your partner's Home Screen widget. For the "fast connection" ideas above, that means you draw something in a few seconds and your partner sees it the next time they glance at their phone, with no app to open. You can also use the Love Note widget for a short message and the Days Together widget on the Lock Screen to keep the countdown in sight. There is a Mood feature too, for the days you can't find the words.
 
-Honest limits: doodles appear on the Home Screen widget, not the Lock Screen, and Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download; Twoodle Pro unlocks pairing at $3.99 per week (3-day trial) or $39.99 per year, covering both partners. These are US App Store prices and may vary in your country, so check the App Store. You don't need any app to do the other ideas on this list, and for a longer call, any video app will do.
+Honest limits: doodles appear on the Home Screen widget, not the Lock Screen, and Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. These are US App Store prices and may vary in your country, so check the App Store. You don't need any app to do the other ideas on this list, and for a longer call, any video app will do.
 
 ## One thing not to do
 

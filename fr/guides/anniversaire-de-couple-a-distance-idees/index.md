@@ -26,7 +26,7 @@ Le meilleur anniversaire à distance a deux volets : quelque chose que vous fait
 3. **Une playlist de votre année.** Un morceau par mois ensemble, avec une phrase pour dire pourquoi. Échangez-les et écoutez pendant l'appel.
 4. **Un doodle d'anniversaire.** Dessinez le premier endroit où vous vous êtes vus, le pire rendez-vous que vous avez survécu, ou une version minuscule de vous deux. Pas besoin de savoir dessiner : les dessins ratés font partie du charme. Plus d'idées dans [quoi dessiner pour votre partenaire](https://twoodle.app/fr/guides/que-dessiner-pour-son-partenaire/).
 
-> **Une carte d'anniversaire sur son écran d'accueil** Téléchargement gratuit. Twoodle Pro débloque l'association ; un abonnement couvre les deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Une carte d'anniversaire sur son écran d'accueil** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Un peu d'organisation, un peu de budget
 
@@ -52,7 +52,7 @@ Si vos horaires se croisent à peine, rappelez-vous que la journée dure 24 heur
 
 Nous faisons Twoodle, une app pour couples qui envoie des doodles sur le widget de l'écran d'accueil de votre partenaire. Pour un anniversaire, cela veut dire que vous dessinez un petit quelque chose le matin et qu'il ou elle le voit à la prochaine consultation du téléphone, sans ouvrir d'app. Le widget Jours ensemble garde votre compteur sur l'écran verrouillé de l'iPhone, un petit plaisir à regarder un jour important, et vous pouvez aussi envoyer un message avec le widget Mot doux.
 
-Limites honnêtes : les doodles s'affichent sur le widget de l'écran d'accueil, pas sur l'écran verrouillé. L'app iPhone demande iOS 18 ou version ultérieure et Twoodle existe aussi sur Android (depuis novembre 2026) ; consultez la fiche Google Play pour ce qui y est inclus. Twoodle se télécharge gratuitement ; Twoodle Pro débloque l'association à 3,99 $ US par semaine (essai de 3 jours) ou 39,99 $ US par an, et un seul abonnement couvre les deux partenaires. Ce sont des prix de l'App Store américain, qui peuvent varier dans votre pays : vérifiez sur le store. Toutes les idées ci-dessus fonctionnent sans l'app. Consultez l'App Store pour savoir dans quelles langues l'app est disponible.
+Limites honnêtes : les doodles s'affichent sur le widget de l'écran d'accueil, pas sur l'écran verrouillé. L'app iPhone demande iOS 18 ou version ultérieure et Twoodle existe aussi sur Android (depuis novembre 2026) ; consultez la fiche Google Play pour ce qui y est inclus. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Ce sont des prix de l'App Store américain, qui peuvent varier dans votre pays : vérifiez sur le store. Toutes les idées ci-dessus fonctionnent sans l'app. Consultez l'App Store pour savoir dans quelles langues l'app est disponible.
 
 ## Questions fréquentes
 

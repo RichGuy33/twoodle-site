@@ -27,7 +27,7 @@ Respuesta corta: elige la fecha en la que volveréis a estar en la misma habitac
 8. **Un final para ver juntos.** Empezad una serie y acordad guardar el último capítulo para la visita.
 9. **Una cuenta atrás de maleta.** La semana anterior, quien viaja manda cada día una foto de su lista de equipaje. Es raro, pero muy romántico.
 
-> **Pon el número donde lo veas** Descarga gratuita para iPhone. Twoodle Pro habilita el emparejamiento; una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Pon el número donde lo veas** Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Que la cuenta atrás no se convierta en un reloj triste
 
@@ -51,7 +51,7 @@ Una buena cuenta atrás termina en algo concreto. Apuntad tres cosas: lo que má
 
 ## ¿Necesitas Twoodle para esto?
 
-No. Un aviso de Calendario hace lo esencial gratis. Creamos las fechas importantes y los widgets de Twoodle para que la cuenta atrás viva junto a los garabatos, estados de ánimo y notas que ya os mandáis. Twoodle se descarga gratis; Twoodle Pro habilita el emparejamiento, con 3,99 USD por semana (3 días de prueba) o 39,99 USD al año, con una sola suscripción para los dos. Son precios de la App Store de EE. UU. y pueden variar en tu país; consulta la App Store para ver el precio actual. Mira también en la App Store los idiomas en los que está disponible la app.
+No. Un aviso de Calendario hace lo esencial gratis. Creamos las fechas importantes y los widgets de Twoodle para que la cuenta atrás viva junto a los garabatos, estados de ánimo y notas que ya os mandáis. La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. Consulta la App Store para ver el precio actual. Mira también en la App Store los idiomas en los que está disponible la app.
 
 Para ver el panorama completo, lee [cómo mantenerse conectados en una relación a distancia](https://twoodle.app/es/guias/como-mantener-la-conexion-relacion-a-distancia/) y [cómo manejar los husos horarios](https://twoodle.app/es/guias/relacion-a-distancia-diferencia-horaria/).
 

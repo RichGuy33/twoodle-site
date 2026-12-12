@@ -43,7 +43,7 @@ C'est tout. Pas de câble, pas de colis à attendre, pas de « tu as essayé d'�
 
 Téléchargez [Twoodle sur l'App Store](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881). Pas de formulaire d'inscription : l'app crée automatiquement un compte pour vous. L'un de vous crée un couple et partage le code d'invitation, l'autre le saisit.
 
-L'appairage fait partie de Twoodle Pro, et un seul abonnement couvre vous deux. Vous ne payez qu'une fois pour les deux.
+Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. Vous ne payez qu'une fois pour les deux.
 
 ### 2. Placer le widget sur l'écran d'accueil
 
@@ -73,7 +73,7 @@ Quand vous avez fini, enregistrez le résultat dans votre galerie ou envoyez-le 
 
 Le widget Mot doux (Love Note) peut se placer sur l'écran verrouillé ou sur l'écran d'accueil. Le widget Jours ensemble (Days Together) se place sur l'écran verrouillé et compte vos jours de couple, une façon discrète et tendre de se rappeler depuis quand ça dure. Voici [comment mettre un compteur de jours ensemble sur votre écran verrouillé](https://twoodle.app/fr/guides/compteur-jours-ensemble-ecran-verrouille-iphone/).
 
-> **Allez envoyer à votre moitié un chien pomme de terre** Téléchargement gratuit. Twoodle Pro active l'appairage pour vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Allez envoyer à votre moitié un chien pomme de terre** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Ce qui s'affiche où
 
@@ -91,7 +91,7 @@ C'est ce qui embrouille tout le monde. Les dessins vont sur l'écran d'accueil. 
 
 - **Ce n'est pas instantané.** iOS décide du moment où un widget se redessine, donc un court délai est possible après l'envoi. Ce n'est pas un bug, juste les iPhone qui font leur vie.
 - **iPhone et Android.** L'app iPhone demande iOS 18 ou version ultérieure, et Twoodle est maintenant aussi sur Android. Si l'un de vous est sur Android, vérifiez sur les fiches des stores que l'association entre un iPhone et un Android est prise en charge avant de payer à deux.
-- **L'appairage nécessite Twoodle Pro.** 3,99 $ US par semaine avec 3 jours d'essai gratuit, ou 39,99 $ US par an, pour vous deux (tarifs de l'App Store américain ; ils peuvent varier selon votre pays). Vérifiez dans l'App Store les langues dans lesquelles l'app est disponible.
+- **Les dessins demandent Twoodle Pro.** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays).
 
 ## D'autres apps qui font à peu près pareil
 

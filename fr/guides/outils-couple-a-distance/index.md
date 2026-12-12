@@ -89,7 +89,7 @@ Un morceau par semaine avec une ligne d'explication. À côté, une liste d'idé
 
 Twoodle est une application pour couples disponible sur iPhone (iOS 18 ou ultérieur) et Android. Dans l'appli iPhone, vous dessinez sur une toile blanche ou une photo, et le dessin apparaît dans le widget de l'écran d'accueil de votre partenaire. Des widgets d'écran verrouillé affichent les mots doux et les jours ensemble, et un widget de distance est en option. Vérifiez sur l'App Store les langues disponibles.
 
-Les limites : les dessins arrivent dans le widget de l'écran d'accueil, pas sur l'écran verrouillé. Ça ne remplace pas un appel. L'association des deux comptes nécessite Twoodle Pro, un seul abonnement couvrant les deux ; vérifiez le prix actuel sur le store. Si l'un a un iPhone et l'autre un Android, confirmez sur les stores que l'association fonctionne avant de vous décider. Les fonctions Android peuvent différer de celles de l'iPhone.
+Les limites : les dessins arrivent dans le widget de l'écran d'accueil, pas sur l'écran verrouillé. Ça ne remplace pas un appel. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. Si l'un a un iPhone et l'autre un Android, confirmez sur les stores que l'association fonctionne avant de vous décider. Les fonctions Android peuvent différer de celles de l'iPhone.
 
 ### 13. Du vrai courrier et des lettres « à ouvrir quand… »
 
@@ -135,7 +135,7 @@ Non. Un agenda et la messagerie que vous utilisez déjà couvrent l'essentiel. U
 
 ### Combien coûte Twoodle ?
 
-Le téléchargement de Twoodle est gratuit. Twoodle Pro débloque l'association et un seul abonnement couvre les deux. Consultez les prix actuels sur l'App Store ou Google Play.
+Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. Consultez les prix actuels sur l'App Store ou Google Play.
 
 > **Ajoutez un petit signe quotidien** Téléchargement gratuit. Un abonnement Twoodle Pro couvre les deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

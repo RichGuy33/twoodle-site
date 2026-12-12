@@ -35,7 +35,7 @@ Uma dica: cada um escreve as suas respostas separadamente e depois vocês trocam
 
 Sem saber o que perguntar? Nossas [30 perguntas para casais à distância](https://twoodle.app/pt/guias/perguntas-relacionamento-a-distancia/) incluem as sobre o futuro.
 
-> **Desenhe o dia da mudança** Rabisque as caixas, o sofá, o primeiro jantar na casa de vocês. Baixar é grátis; o Twoodle Pro libera o pareamento e uma assinatura cobre os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Desenhe o dia da mudança** Rabisque as caixas, o sofá, o primeiro jantar na casa de vocês. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Passo 3: um cronograma com pontos de checagem
 

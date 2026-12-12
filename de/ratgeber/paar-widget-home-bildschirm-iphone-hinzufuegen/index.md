@@ -56,7 +56,7 @@ Zeichnungen gibt es nur auf dem Home-Bildschirm. Wenn du auf eine Zeichnung auf 
 
 ## Dein Partner muss es auch tun
 
-Schick ihm diese Seite, oder lies ihm die Schritte per FaceTime vor wie ein sehr romantischer Flugbegleiter. Ihr braucht beide die App, die Kopplung und jeweils euer eigenes Widget. In Twoodle erstellt einer von euch ein Paar und der andere gibt den Einladungscode ein. Die Kopplung gehört zu Twoodle Pro, und ein Abo gilt für euch beide.
+Schick ihm diese Seite, oder lies ihm die Schritte per FaceTime vor wie ein sehr romantischer Flugbegleiter. Ihr braucht beide die App, die Kopplung und jeweils euer eigenes Widget. In Twoodle erstellt einer von euch ein Paar und der andere gibt den Einladungscode ein. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide.
 
 ## Widget fehlt, ist leer oder veraltet?
 
@@ -70,7 +70,7 @@ Wenn es trotzdem zickt, [schreib dem Support](https://twoodle.app/support/). Ein
 
 ## Was du vor dem Start wissen solltest
 
-Twoodle gibt es für das iPhone (iOS 18 oder neuer) und seit November 2026 auch für Android; diese Anleitung beschreibt die iPhone-App. Der Download ist kostenlos, und Twoodle Pro schaltet das Koppeln frei: 3,99 USD pro Woche mit 3 Tagen kostenloser Testphase oder 39,99 USD pro Jahr, für euch beide. Preise aus dem US-App-Store, in deinem Land können sie abweichen. In welchen Sprachen die App verfügbar ist, siehst du im App Store. Willst du erst vergleichen? Lies unseren [Überblick über Paar-Widget-Apps](https://twoodle.app/de/ratgeber/beste-paar-apps-mit-widgets-iphone/). Brauchst du etwas, das du schicken kannst, wenn alles läuft? Probier [25 Dinge, die du für deinen Partner zeichnen kannst](https://twoodle.app/de/ratgeber/was-zeichnen-fuer-den-partner/).
+Twoodle gibt es für das iPhone (iOS 18 oder neuer) und seit November 2026 auch für Android; diese Anleitung beschreibt die iPhone-App. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. In welchen Sprachen die App verfügbar ist, siehst du im App Store. Willst du erst vergleichen? Lies unseren [Überblick über Paar-Widget-Apps](https://twoodle.app/de/ratgeber/beste-paar-apps-mit-widgets-iphone/). Brauchst du etwas, das du schicken kannst, wenn alles läuft? Probier [25 Dinge, die du für deinen Partner zeichnen kannst](https://twoodle.app/de/ratgeber/was-zeichnen-fuer-den-partner/).
 
 ## Häufige Fragen
 

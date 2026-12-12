@@ -45,7 +45,7 @@ Du zeichnest auf ein Foto oder eine leere Fläche, tippst auf Senden, und auf de
 
 Dazu gibt es Liebesnotizen auf Sperr- oder Home-Bildschirm, einen Zähler für eure gemeinsamen Tage auf dem Sperrbildschirm, Stimmungen, virtuelle Anstupser in der App und eine gemeinsame Zeichenfläche. Zeichnungen gehen nur ins Home-Bildschirm-Widget, nicht auf den Sperrbildschirm. Die iPhone-App braucht iOS 18 oder neuer, Twoodle gibt es auch für Android; prüft vor dem Koppeln zweier verschiedener Systeme die Store-Einträge. Welche Sprachen verfügbar sind, steht im App Store.
 
-Der Download ist kostenlos. Twoodle Pro schaltet das Koppeln frei: 3,99 US-$ pro Woche mit 3 Tagen Testphase oder 39,99 US-$ im Jahr, ein Abo gilt für euch beide (Preise im US-App-Store, in deinem Land evtl. anders).
+Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide.
 
 > **Ohne Armband, ohne Versand** Schick eine Zeichnung ins Home-Bildschirm-Widget deines Lieblingsmenschen. Kostenlos laden. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
@@ -56,7 +56,7 @@ Der Download ist kostenlos. Twoodle Pro schaltet das Koppeln frei: 3,99 US-$ pro
 | Ihr braucht | Je ein Armband und Handy | Apple Watch | Je ein Handy |
 | Was ankommt | Licht und Vibration | Tipper auf der Uhr | Zeichnungen, Notizen, Stimmungen, Anstupser |
 | Hardware | 89 US-$ Listenpreis pro Armband | Nichts, wenn ihr die Uhren habt | Nichts |
-| Abo | Auf der Armband-Seite nicht erwähnt | Ja, nach der Testphase | Pro zum Koppeln; eines für beide |
+| Abo | Auf der Armband-Seite nicht erwähnt | Ja, nach der Testphase | Download und Koppeln kostenlos; Pro 39,99 US-Dollar/Jahr (7 Tage Test für berechtigte Neuabonnenten), für beide |
 
 ## Wann das Bond-Touch-Armband besser ist
 

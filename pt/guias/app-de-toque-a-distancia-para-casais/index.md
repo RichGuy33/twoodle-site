@@ -50,7 +50,7 @@ Repare na dúvida que essas descrições deixam: a pessoa sente se o celular est
 
 Antes de instalar, leia a parte de privacidade e as avaliações recentes, e confira se o app existe para o celular dos dois.
 
-> **Toque não é o único jeito de dizer** O Twoodle não transforma abraço em vibração. No app para iPhone, ele coloca o seu desenho de um abraço no widget da Tela de Início de quem você ama. Grátis para baixar; o Twoodle Pro libera o pareamento e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Toque não é o único jeito de dizer** O Twoodle não transforma abraço em vibração. No app para iPhone, ele coloca o seu desenho de um abraço no widget da Tela de Início de quem você ama. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Opção 3: uma pulseira, se o pulso faz diferença
 

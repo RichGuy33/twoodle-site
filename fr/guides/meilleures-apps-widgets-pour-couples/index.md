@@ -26,7 +26,7 @@ Voici donc la réponse courte. Si vous voulez un compteur, prenez une app de com
 | [CoupleLink](https://apps.apple.com/us/app/id1606367028) | Journal, agenda, humeur et un animal partagé | Écran d'accueil | Gratuit avec 7 jours d'essai ; Premium à partir de 2,99 USD/mois |
 | [Loveya](https://apps.apple.com/us/app/id6758742897) | Six types de widgets sur l'écran d'accueil et l'écran verrouillé | Écran d'accueil et écran verrouillé | Gratuit ; Premium 9,99 USD/mois ou 29,99 USD/an |
 | [iFeely](https://apps.apple.com/app/6757633184) | Humeur, distance et défis de pas | Écran d'accueil et écran verrouillé | Gratuit ; Premium 4,99 USD/mois ou 39,99 USD/an |
-| Twoodle | Des doodles sur le widget d'écran d'accueil de votre partenaire | Doodles sur l'écran d'accueil ; mots doux et compteurs sur l'écran verrouillé | Gratuit ; Pro 3,99 USD/semaine (3 jours d'essai) ou 39,99 USD/an |
+| Twoodle | Des doodles sur le widget d'écran d'accueil de votre partenaire | Doodles sur l'écran d'accueil ; mots doux et compteurs sur l'écran verrouillé | Téléchargement et association gratuits ; Pro 39,99 $ US/an (7 jours d'essai pour les nouveaux abonnés éligibles), pour les deux |
 
 Prix de l'App Store américain, susceptibles de varier dans votre pays.
 

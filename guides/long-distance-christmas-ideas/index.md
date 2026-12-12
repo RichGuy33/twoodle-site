@@ -39,7 +39,7 @@ Each of you writes down the fixed stuff: work shifts, family meals, travel, reli
 
 Pick the ones you'd happily repeat next year, from the same sofa.
 
-> **Leave a doodle under their digital tree** Draw something small and it shows up on your partner's Home Screen widget in the iPhone app. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Leave a doodle under their digital tree** Draw something small and it shows up on your partner's Home Screen widget in the iPhone app. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Gifts: check the calendar first
 

@@ -43,7 +43,7 @@ You can also send short notes to their Lock Screen or Home Screen, share a mood,
 | How messages arrive | On the box's screen, with a spinning heart | On a Home Screen or Lock Screen widget |
 | What you can send | Text, photos, drawings, stickers | Doodles, photos on a canvas, notes, moods, nudges |
 | Platforms | App for iOS and Android | iPhone (iOS 18 or later) and Android |
-| Cost | Device bought separately; the app is free with optional in-app purchases | Free to download; Twoodle Pro unlocks pairing, $3.99/week with a 3-day free trial or $39.99/year, one subscription for both of you |
+| Cost | Device bought separately; the app is free with optional in-app purchases | Free to download and pair; Pro $39.99/year (7-day trial for eligible new subscribers), for both partners |
 
 Wondering exactly what Twoodle costs and what is free? We break it down in [is Twoodle free](https://twoodle.app/guides/twoodle-pricing-is-it-free/).
 

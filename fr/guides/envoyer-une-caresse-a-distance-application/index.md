@@ -50,7 +50,7 @@ Remarquez la question que ces descriptions laissent ouverte : l'autre le sent-il
 
 Avant d'installer, lisez la section confidentialité et les avis récents, et vérifiez que l'appli existe pour vos deux téléphones.
 
-> **Le toucher n'est pas la seule façon de le dire** Twoodle ne peut pas faire vibrer un câlin. Sur iPhone, il peut poser votre dessin d'un câlin dans le widget de l'écran d'accueil de l'autre. Téléchargement gratuit ; Twoodle Pro débloque l'association et un abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Le toucher n'est pas la seule façon de le dire** Twoodle ne peut pas faire vibrer un câlin. Sur iPhone, il peut poser votre dessin d'un câlin dans le widget de l'écran d'accueil de l'autre. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Option 3 : un bracelet, si le poignet compte
 

@@ -56,7 +56,7 @@ Les dessins n'arrivent que sur l'écran d'accueil. Si vous espériez un dessin s
 
 ## Votre partenaire doit le faire aussi
 
-Envoyez-lui cette page, ou lisez-lui les étapes en visio comme une hôtesse de l'air très romantique. Chacun a besoin de l'app, de l'association et de son propre widget. Dans Twoodle, l'un crée le duo et l'autre saisit le code d'invitation. L'association fait partie de Twoodle Pro, et un seul abonnement couvre vous deux.
+Envoyez-lui cette page, ou lisez-lui les étapes en visio comme une hôtesse de l'air très romantique. Chacun a besoin de l'app, de l'association et de son propre widget. Dans Twoodle, l'un crée le duo et l'autre saisit le code d'invitation. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux.
 
 ## Widget absent, vide ou pas à jour ?
 
@@ -70,7 +70,7 @@ Si ça fait encore des siennes, [contactez le support](https://twoodle.app/suppo
 
 ## À savoir avant de commencer
 
-Twoodle est disponible sur iPhone (iOS 18 ou ultérieur) et sur Android ; ce guide décrit l'app iPhone. Le téléchargement est gratuit, et Twoodle Pro débloque l'association : 3,99 USD par semaine avec 3 jours d'essai gratuit, ou 39,99 USD par an, pour vous deux. Prix de l'App Store américain, susceptibles de varier dans votre pays. Consultez l'App Store pour connaître les langues dans lesquelles l'app est disponible. Envie de comparer d'abord ? Lisez notre [comparatif des apps de widgets pour couples](https://twoodle.app/fr/guides/meilleures-apps-widgets-pour-couples/). Besoin d'idées à envoyer une fois tout installé ? Essayez [25 choses à dessiner pour votre partenaire](https://twoodle.app/fr/guides/que-dessiner-pour-son-partenaire/).
+Twoodle est disponible sur iPhone (iOS 18 ou ultérieur) et sur Android ; ce guide décrit l'app iPhone. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Prix de l'App Store américain, susceptibles de varier dans votre pays. Consultez l'App Store pour connaître les langues dans lesquelles l'app est disponible. Envie de comparer d'abord ? Lisez notre [comparatif des apps de widgets pour couples](https://twoodle.app/fr/guides/meilleures-apps-widgets-pour-couples/). Besoin d'idées à envoyer une fois tout installé ? Essayez [25 choses à dessiner pour votre partenaire](https://twoodle.app/fr/guides/que-dessiner-pour-son-partenaire/).
 
 ## Questions fréquentes
 

@@ -26,7 +26,7 @@ Vamos con la respuesta corta. Si quieres un contador, elige una app de contador.
 | [CoupleLink](https://apps.apple.com/us/app/id1606367028) | Diario, calendario, estado de ánimo y una mascota compartida | Pantalla de inicio | Gratis con 7 días de prueba; Premium desde 2,99 USD/mes |
 | [Loveya](https://apps.apple.com/us/app/id6758742897) | Seis tipos de widget en pantalla de inicio y de bloqueo | Pantalla de inicio y de bloqueo | Gratis; Premium 9,99 USD/mes o 29,99 USD/año |
 | [iFeely](https://apps.apple.com/app/6757633184) | Estado de ánimo, distancia y duelos de pasos | Pantalla de inicio y de bloqueo | Gratis; Premium 4,99 USD/mes o 39,99 USD/año |
-| Twoodle | Garabatos en el widget de la pantalla de inicio de tu pareja | Garabatos en la pantalla de inicio; notas y contadores en la pantalla de bloqueo | Gratis; Pro 3,99 USD/semana (3 días de prueba) o 39,99 USD/año |
+| Twoodle | Garabatos en el widget de la pantalla de inicio de tu pareja | Garabatos en la pantalla de inicio; notas y contadores en la pantalla de bloqueo | Descarga y emparejamiento gratis; Pro 39,99 USD/año (7 días de prueba para nuevos suscriptores elegibles), para los dos |
 
 Son precios de la App Store de EE. UU. y pueden variar en tu país.
 

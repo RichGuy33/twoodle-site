@@ -65,7 +65,7 @@ Querem algo mais divertido do que um filme? Experimentem estes [jogos para casai
 
 ## Onde o Twoodle entra (e onde não entra)
 
-O Twoodle não é um app de videochamada e não vai conduzir o seu encontro. O app para iPhone (iOS 18 ou posterior) envia desenhos para o widget da Tela de Início do seu parceiro, com widgets de Tela Bloqueada para recadinhos e dias juntos. Ajuda nos momentos entre um encontro e outro. O Twoodle também está disponível no Android. O download é gratuito e o Twoodle Pro libera o pareamento: US$ 3,99 por semana com 3 dias de teste, ou US$ 39,99 por ano, valendo para os dois (preços da App Store dos EUA, podem variar no seu país).
+O Twoodle não é um app de videochamada e não vai conduzir o seu encontro. O app para iPhone (iOS 18 ou posterior) envia desenhos para o widget da Tela de Início do seu parceiro, com widgets de Tela Bloqueada para recadinhos e dias juntos. Ajuda nos momentos entre um encontro e outro. O Twoodle também está disponível no Android. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois.
 
 Para o resto do seu kit, veja nosso [kit de apps para relacionamento à distância](https://twoodle.app/pt/guias/melhores-apps-relacionamento-a-distancia/). Precisa de ideias de desenho para os intervalos? Experimente [25 coisas para desenhar para o seu parceiro](https://twoodle.app/pt/guias/o-que-desenhar-para-o-parceiro/).
 

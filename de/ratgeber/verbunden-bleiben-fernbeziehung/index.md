@@ -70,7 +70,7 @@ Für die Momente, in denen die Distanz einfach wehtut, findest du hier 12 kleine
 
 ## Wo Twoodle passt (und wo nicht)
 
-Twoodle ist keine Messenger- oder Video-App. Die iPhone-Version (iOS 18 oder neuer) schickt Zeichnungen an das Widget auf dem Home-Bildschirm deines Partners, dazu gibt es Sperrbildschirm-Widgets für Liebesnotizen und gemeinsame Tage. Sie deckt das winzige tägliche Zeichen ab. Twoodle gibt es auch für Android. Der Download ist kostenlos, und Twoodle Pro schaltet das Koppeln frei: 3,99 $ pro Woche mit 3 Tagen kostenlosem Test oder 39,99 $ pro Jahr, für euch beide. Das sind Preise aus dem US-App-Store und können in deinem Land abweichen. Für den Rest deines Werkzeugkastens siehe unsere [besten Apps für die Fernbeziehung](https://twoodle.app/de/ratgeber/beste-apps-fernbeziehung/). Schau im App Store nach, in welchen Sprachen die App verfügbar ist.
+Twoodle ist keine Messenger- oder Video-App. Die iPhone-Version (iOS 18 oder neuer) schickt Zeichnungen an das Widget auf dem Home-Bildschirm deines Partners, dazu gibt es Sperrbildschirm-Widgets für Liebesnotizen und gemeinsame Tage. Sie deckt das winzige tägliche Zeichen ab. Twoodle gibt es auch für Android. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Für den Rest deines Werkzeugkastens siehe unsere [besten Apps für die Fernbeziehung](https://twoodle.app/de/ratgeber/beste-apps-fernbeziehung/). Schau im App Store nach, in welchen Sprachen die App verfügbar ist.
 
 ## Häufige Fragen
 

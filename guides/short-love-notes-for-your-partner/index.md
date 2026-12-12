@@ -90,7 +90,7 @@ If you're apart, notes pair well with a plan for the week; see [how to stay conn
 
 ## Where Twoodle fits (and where it doesn't)
 
-Twoodle is an iPhone app (iOS 18 or later) for couples. It sends doodles to your partner's Home Screen widget, and has Lock Screen widgets for love notes and days together. It is not a messaging app, and doodles don't go to the Lock Screen. Twoodle is also available on Android. It's free to download; Twoodle Pro unlocks pairing at $3.99 per week with a 3-day free trial, or $39.99 per year, covering both of you. Comparing options? See the [best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/).
+Twoodle is an iPhone app (iOS 18 or later) for couples. It sends doodles to your partner's Home Screen widget, and has Lock Screen widgets for love notes and days together. It is not a messaging app, and doodles don't go to the Lock Screen. Twoodle is also available on Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Comparing options? See the [best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/).
 
 ## FAQ
 
@@ -110,7 +110,7 @@ With Twoodle, the Love Note widget can sit on your Lock Screen or Home Screen. T
 
 ### Does Twoodle cost money?
 
-Twoodle is free to download. Twoodle Pro unlocks pairing: $3.99 per week with a 3-day free trial, or $39.99 per year, and one subscription covers both partners.
+It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you.
 
 > **Send one tonight** Free to download. One Twoodle Pro subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

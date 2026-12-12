@@ -27,7 +27,7 @@ Short answer: pick the date you'll next be in the same room, put a countdown whe
 8. **A watch-together finale.** Start a series and agree to save the last episode for the visit.
 9. **A packing countdown.** The week before, the person traveling sends one packing-list photo a day. It's oddly romantic.
 
-> **Put the number where you'll see it** Free to download for iPhone. Twoodle Pro unlocks pairing; one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Put the number where you'll see it** Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Don't let the countdown become a sad clock
 
@@ -53,7 +53,7 @@ Counting down is one way to handle the ache. For the rest of the bad evenings, t
 
 ## Do you need Twoodle for this?
 
-No. A Calendar alert does the core job for free. We built Twoodle's important dates and widgets so the countdown lives next to the doodles, moods and notes you already send. Twoodle is free to download; Twoodle Pro unlocks pairing, with $3.99 per week (3-day trial) or $39.99 per year, one subscription covering both partners. Check the App Store for current pricing.
+No. A Calendar alert does the core job for free. We built Twoodle's important dates and widgets so the countdown lives next to the doodles, moods and notes you already send. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Check the App Store for current pricing.
 
 For the bigger picture, see [how to stay connected in a long-distance relationship](https://twoodle.app/guides/how-to-stay-connected-in-a-long-distance-relationship/) and [handling time zones](https://twoodle.app/guides/long-distance-relationship-time-zones/).
 

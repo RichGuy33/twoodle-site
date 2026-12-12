@@ -37,7 +37,7 @@ Si quieres un juego en dos minutos y sin preparar nada, empieza con **¿Qué pre
 
 ¿Quieres más para una noche entera? Mira nuestras [ideas de citas a distancia](https://twoodle.app/es/guias/citas-a-distancia-ideas/).
 
-> **Juega a los garabatos sin llamada** Descarga gratis para iPhone. Twoodle Pro activa el emparejamiento; una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Juega a los garabatos sin llamada** Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Juegos para cuando no podéis estar en llamada
 
@@ -52,7 +52,7 @@ Si quieres un juego en dos minutos y sin preparar nada, empieza con **¿Qué pre
 
 Hacemos Twoodle, una app para iPhone que envía garabatos al widget de la pantalla de inicio de tu pareja. En los juegos 11 y 12 eso significa que tu pareja ve el dibujo al mirar el móvil, sin abrir ninguna app y sin esperar nada. También podéis dibujar juntos en directo en un lienzo compartido dentro de la app, útil para una ronda rápida de Pictionary sin videollamada.
 
-Límites sinceros: los garabatos llegan al widget de la pantalla de inicio, no a la pantalla de bloqueo, y Twoodle está disponible para iPhone (iOS 18 o posterior) y Android (esto describe la app para iPhone). Es gratis de descargar; Twoodle Pro activa el emparejamiento por 3,99 USD a la semana (3 días de prueba) o 39,99 USD al año, para los dos. Son precios de la App Store de EE. UU. y pueden variar en tu país, así que míralo en la App Store. No necesitas Twoodle para ningún otro juego de esta lista.
+Límites sinceros: los garabatos llegan al widget de la pantalla de inicio, no a la pantalla de bloqueo, y Twoodle está disponible para iPhone (iOS 18 o posterior) y Android (esto describe la app para iPhone). La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. No necesitas Twoodle para ningún otro juego de esta lista.
 
 ## Para que funcione
 

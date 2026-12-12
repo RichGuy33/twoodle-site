@@ -35,7 +35,7 @@ Un conseil : notez chacun vos réponses de votre côté, puis comparez. Vous ver
 
 Besoin d'idées de questions ? Nos [30 questions pour couples à distance](https://twoodle.app/fr/guides/questions-relation-a-distance/) incluent celles sur l'avenir.
 
-> **Dessinez le jour du déménagement** Croquez les cartons, le canapé, le premier dîner chez vous. Le téléchargement est gratuit ; Twoodle Pro débloque l'association des comptes et un abonnement couvre les deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Dessinez le jour du déménagement** Croquez les cartons, le canapé, le premier dîner chez vous. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Étape 3 : un calendrier avec des points d'étape
 

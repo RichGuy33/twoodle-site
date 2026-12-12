@@ -57,7 +57,7 @@ Und dann halte den Termin. Eine eingehaltene Pause schafft Vertrauen; eine verge
 4. **Bitte um etwas Konkretes.** „Zwei Worte, wenn es später wird“ schlägt „Kümmer dich mehr“.
 5. **Beendet es bewusst.** „Sind wir okay? Ist noch was offen?“ Dann sagt, was als Nächstes passiert.
 
-> **Schick die weiße Fahne als krakelige Zeichnung** Ein schiefes Herz oder eine reumütige Katze auf dem Home-Bildschirm-Widget. Kostenlos laden; Twoodle Pro schaltet das Verbinden frei, ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Schick die weiße Fahne als krakelige Zeichnung** Ein schiefes Herz oder eine reumütige Katze auf dem Home-Bildschirm-Widget. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Zeitverschiebung: wenn „lass uns jetzt reden“ 3 Uhr nachts ist
 

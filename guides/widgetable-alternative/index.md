@@ -54,7 +54,7 @@ On privacy: no ads, no selling your data, no cross-app tracking. Location is use
 | Distance widget | Yes | Yes, optional |
 | Ads | Listing mentions advertising | None |
 | Platforms | iPhone only, iOS 16.0 or later | iPhone (iOS 18 or later) and Android |
-| Price | Free with in-app purchases and Premium; see listing | Free to download; Pro is $3.99/week with a 3-day trial or $39.99/year, for both partners |
+| Price | Free with in-app purchases and Premium; see listing | Free to download and pair; Pro $39.99/year (7-day trial for eligible new subscribers), for both partners |
 
 ## When Widgetable is the better pick
 
@@ -81,7 +81,7 @@ No. It's about doodles, notes, moods, distance and your days together.
 
 ### How much does Twoodle cost?
 
-Free to download. Twoodle Pro unlocks pairing: $3.99 per week with a 3-day trial, or $39.99 per year, covering both partners. Check the App Store page for current prices.
+It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Check the App Store page for current prices.
 
 Comparing more than two apps? See our [roundup of the best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/). If you're weighing another all-in-one app, read our [Couple Joy alternative guide](https://twoodle.app/guides/couple-joy-alternative/), or the [noteit and LokLok alternatives](https://twoodle.app/guides/noteit-loklok-alternative/).
 

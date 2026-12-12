@@ -54,7 +54,7 @@ Calls are events. Messages are conversations. What's often missing is the in-bet
 
 That's the gap Twoodle is built for. It's an iPhone app for couples: you draw on a blank canvas or a photo, and the doodle shows up on your partner's Home Screen widget. Lock Screen widgets cover love notes and a days-together counter, and there's an optional distance widget. You can also share moods, send nudges and draw together live inside the app.
 
-The honest limits: doodles land on the Home Screen widget, not the Lock Screen. It's available for iPhone (iOS 18 or later) and Android. If one of you is on iPhone and the other on Android, check the store listings to confirm pairing between the two is supported before you both commit. Pairing needs Twoodle Pro ($3.99 per week with a 3-day trial, or $39.99 per year, one subscription for both of you), so check the App Store page for current prices. And it won't replace a real conversation. It just makes the gaps between them feel shorter.
+The honest limits: doodles land on the Home Screen widget, not the Lock Screen. It's available for iPhone (iOS 18 or later) and Android. If one of you is on iPhone and the other on Android, check the store listings to confirm pairing between the two is supported before you both commit. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. And it won't replace a real conversation. It just makes the gaps between them feel shorter.
 
 If you want to see how it stacks up against other widget apps, our [roundup of couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/) compares six honestly. Curious how the drawing part works? Read [how to draw on your partner's iPhone widgets](https://twoodle.app/guides/draw-on-partners-lock-screen/), or add a counter with our [days together Lock Screen guide](https://twoodle.app/guides/days-together-lock-screen-counter/).
 
@@ -82,7 +82,7 @@ Yes. Twoodle launched on Android in November 2026, alongside the iPhone app (whi
 
 ### How much does Twoodle cost?
 
-Free to download. Twoodle Pro unlocks pairing: $3.99 per week with a 3-day trial, or $39.99 per year, covering both partners.
+It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you.
 
 > **Close the distance by about one doodle** Draw something terrible. They'll love it anyway. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

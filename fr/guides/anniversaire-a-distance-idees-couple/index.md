@@ -39,7 +39,7 @@ Puis réservez l'appel dans les deux heures : « 21 h chez toi, 15 h chez moi »
 
 En panne de mots ? Partez d'un de nos [petits mots d’amour](https://twoodle.app/fr/guides/petits-mots-damour-courts/) et rendez-le vôtre.
 
-> **Dessinez-lui un gâteau** Dans l'app iPhone, votre doodle apparaît sur le widget de l'écran d'accueil de votre moitié. Téléchargement gratuit ; Twoodle Pro débloque l'appairage et un abonnement couvre les deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Dessinez-lui un gâteau** Dans l'app iPhone, votre doodle apparaît sur le widget de l'écran d'accueil de votre moitié. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Temps 2 : l'appel (un seul rituel)
 

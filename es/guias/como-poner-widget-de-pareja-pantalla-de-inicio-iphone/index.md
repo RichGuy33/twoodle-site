@@ -56,7 +56,7 @@ Los garabatos son solo para la pantalla de inicio. Si esperabas un dibujo en la 
 
 ## Tu pareja también tiene que hacerlo
 
-Mándale esta página, o léele los pasos por FaceTime como una auxiliar de vuelo muy romántica. Cada uno necesita la app, el emparejamiento y su propio widget. En Twoodle uno crea la pareja y el otro introduce el código de invitación. El emparejamiento forma parte de Twoodle Pro, y una suscripción cubre a los dos.
+Mándale esta página, o léele los pasos por FaceTime como una auxiliar de vuelo muy romántica. Cada uno necesita la app, el emparejamiento y su propio widget. En Twoodle uno crea la pareja y el otro introduce el código de invitación. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos.
 
 ## ¿El widget no aparece, está en blanco o desactualizado?
 
@@ -70,7 +70,7 @@ Si sigue dando guerra, [escribe a soporte](https://twoodle.app/support/). Te lee
 
 ## Qué conviene saber antes de empezar
 
-Twoodle está disponible para iPhone (iOS 18 o posterior) y Android; esta guía describe la app para iPhone. Es gratis de descargar, y Twoodle Pro desbloquea el emparejamiento: 3,99 USD por semana con 3 días de prueba gratis, o 39,99 USD al año, para los dos. Precios de la App Store de EE. UU.; pueden variar en tu país. Consulta la App Store para ver los idiomas en los que está disponible la app. ¿Quieres comparar opciones antes? Lee nuestro [resumen de apps de widgets para parejas](https://twoodle.app/es/guias/mejores-apps-widgets-para-parejas/). ¿Necesitas algo que mandar cuando esté todo listo? Prueba [25 cosas para dibujarle a tu pareja](https://twoodle.app/es/guias/que-dibujar-para-tu-pareja/).
+Twoodle está disponible para iPhone (iOS 18 o posterior) y Android; esta guía describe la app para iPhone. La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. Precios de la App Store de EE. UU.; pueden variar en tu país. Consulta la App Store para ver los idiomas en los que está disponible la app. ¿Quieres comparar opciones antes? Lee nuestro [resumen de apps de widgets para parejas](https://twoodle.app/es/guias/mejores-apps-widgets-para-parejas/). ¿Necesitas algo que mandar cuando esté todo listo? Prueba [25 cosas para dibujarle a tu pareja](https://twoodle.app/es/guias/que-dibujar-para-tu-pareja/).
 
 ## Preguntas frecuentes
 

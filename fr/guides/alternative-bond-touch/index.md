@@ -45,7 +45,7 @@ Vous dessinez sur une photo ou une page blanche, vous envoyez et, sur iPhone, le
 
 S'ajoutent des mots doux sur l'écran verrouillé ou d'accueil, un compteur de jours ensemble sur l'écran verrouillé, des humeurs, des petits signes virtuels dans l'app et une toile partagée pour dessiner à deux. Les dessins vont uniquement dans le widget de l'écran d'accueil, pas sur l'écran verrouillé. L'app iPhone demande iOS 18 ou version ultérieure et Twoodle existe aussi sur Android ; vérifiez les boutiques avant d'associer deux systèmes différents. L'App Store indique les langues disponibles.
 
-Le téléchargement est gratuit. Twoodle Pro débloque l'association : 3,99 $ US par semaine avec 3 jours d'essai, ou 39,99 $ US par an, et un abonnement suffit pour deux (tarifs de l'App Store américain, variables selon le pays).
+Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux.
 
 > **Sans bracelet, sans colis** Envoyez un dessin dans le widget d'écran d'accueil de votre partenaire. Téléchargement gratuit. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
@@ -56,7 +56,7 @@ Le téléchargement est gratuit. Twoodle Pro débloque l'association : 3,99 $ US
 | Il vous faut | Un bracelet et un téléphone chacun | Apple Watch | Un téléphone chacun |
 | Ce qui arrive | Lumière et vibration | Tapes sur la montre | Dessins, mots, humeurs, petits signes |
 | Matériel | 89 $ US affichés par bracelet | Rien si vous avez les montres | Rien |
-| Abonnement | Non mentionné sur la page du bracelet | Oui, après l'essai | Pro pour l'association ; un pour deux |
+| Abonnement | Non mentionné sur la page du bracelet | Oui, après l'essai | Téléchargement et association gratuits ; Pro 39,99 $ US/an (7 jours d'essai pour les nouveaux abonnés éligibles), pour les deux |
 
 ## Quand le bracelet Bond Touch est le meilleur choix
 

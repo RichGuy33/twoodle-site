@@ -89,7 +89,7 @@ Uma música por semana com uma linha explicando por quê. Do lado, uma lista de 
 
 O Twoodle é um app para casais disponível para iPhone (iOS 18 ou posterior) e Android. No app de iPhone, você desenha numa tela em branco ou numa foto e o desenho aparece no widget da Tela de Início do seu amor. Há widgets de Tela de Bloqueio para bilhetes e dias juntos, e um widget de distância opcional. Veja na App Store em quais idiomas o app está disponível.
 
-Os limites: os desenhos vão para o widget da Tela de Início, não para a de Bloqueio. Não substitui ligação. Para parear é preciso o Twoodle Pro, e uma assinatura vale para os dois; confira o preço atual na loja. Se um usa iPhone e o outro Android, confirmem nas lojas se o pareamento entre os dois funciona antes de decidir. Os recursos no Android podem ser diferentes dos do iPhone.
+Os limites: os desenhos vão para o widget da Tela de Início, não para a de Bloqueio. Não substitui ligação. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. Se um usa iPhone e o outro Android, confirmem nas lojas se o pareamento entre os dois funciona antes de decidir. Os recursos no Android podem ser diferentes dos do iPhone.
 
 ### 13. Carta de verdade e “abra quando…”
 
@@ -135,7 +135,7 @@ Não. Uma agenda e o app de mensagens que vocês já usam cobrem o básico. Um a
 
 ### Quanto custa o Twoodle?
 
-O Twoodle é grátis para baixar. O Twoodle Pro libera o pareamento e uma assinatura vale para os dois. Confira os preços atuais na App Store ou no Google Play.
+Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. Confira os preços atuais na App Store ou no Google Play.
 
 > **Adicionem um pequeno sinal diário** Grátis para baixar. Uma assinatura do Twoodle Pro vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

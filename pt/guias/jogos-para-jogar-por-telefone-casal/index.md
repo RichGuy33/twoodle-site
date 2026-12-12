@@ -47,7 +47,7 @@ Os melhores jogos para jogar por telefone só precisam da voz de vocês. Com son
 4. **Som misterioso.** Faça um barulho com algo por perto: um zíper, um pote de tempero, uma gaveta bem velha. São três chances para adivinhar o objeto.
 5. **A pior sinopse.** Descreva um filme ou série do pior jeito possível, sem mentir. "Um homem se recusa a pedir informação o filme inteiro." O outro diz o título.
 
-> **Um mimo para depois de desligar** Mande um desenho para o widget da tela de início do seu amor. Download grátis; o Twoodle Pro libera o pareamento, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Um mimo para depois de desligar** Mande um desenho para o widget da tela de início do seu amor. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Jogos para ficar mais perto
 

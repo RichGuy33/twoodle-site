@@ -45,7 +45,7 @@ Derselbe Eintrag nennt als Premium-Extras Videochat, die iOS-App, Funktionen wie
 
 **Der Haken:** Ein Store-Eintrag kann dem Produkt hinterherhinken und verspricht nicht, dass eure Serie, euer Tarif und euer Gerät mitspielen. Plant ein, dass sich jede Person mit dem eigenen Streaming-Konto anmeldet, und macht vorher einen Zwei-Minuten-Test. In der Gratisversion: separat anrufen, wenn ihr euch sehen wollt.
 
-> **Schick die Einladung als Zeichnung** Ein winziger Popcorn-Eimer und eine Uhrzeit. Kostenlos laden; Twoodle Pro schaltet die Verbindung frei, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Schick die Einladung als Zeichnung** Ein winziger Popcorn-Eimer und eine Uhrzeit. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## 3. Discord Watch Together: für YouTube-Abende
 

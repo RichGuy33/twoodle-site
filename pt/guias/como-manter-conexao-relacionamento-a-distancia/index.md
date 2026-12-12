@@ -70,7 +70,7 @@ Para os momentos em que a distância simplesmente dói, aqui vão 12 coisas pequ
 
 ## Onde o Twoodle entra (e onde não)
 
-O Twoodle não é um app de mensagens nem de vídeo. A versão para iPhone (iOS 18 ou superior) envia desenhos para o widget da tela inicial do seu par, com widgets de tela de bloqueio para bilhetes de amor e dias juntos. Ele cobre o sinal diário pequeno. O Twoodle também está disponível no Android. É gratuito para baixar e o Twoodle Pro libera o pareamento: US$ 3,99 por semana com 3 dias de teste grátis, ou US$ 39,99 por ano, para os dois. São preços da App Store dos EUA e podem variar no seu país. Para o resto do seu kit, veja nossos [melhores apps para relacionamento à distância](https://twoodle.app/pt/guias/melhores-apps-relacionamento-a-distancia/). Confira na App Store em quais idiomas o app está disponível.
+O Twoodle não é um app de mensagens nem de vídeo. A versão para iPhone (iOS 18 ou superior) envia desenhos para o widget da tela inicial do seu par, com widgets de tela de bloqueio para bilhetes de amor e dias juntos. Ele cobre o sinal diário pequeno. O Twoodle também está disponível no Android. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois. Para o resto do seu kit, veja nossos [melhores apps para relacionamento à distância](https://twoodle.app/pt/guias/melhores-apps-relacionamento-a-distancia/). Confira na App Store em quais idiomas o app está disponível.
 
 ## Perguntas frequentes
 

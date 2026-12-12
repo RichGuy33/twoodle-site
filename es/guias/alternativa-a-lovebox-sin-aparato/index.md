@@ -43,7 +43,7 @@ También puedes mandar notas cortas a su pantalla de bloqueo o de inicio, compar
 | Cómo llegan los mensajes | En la pantalla de la caja, con un corazón que gira | En un widget de la pantalla de inicio o de bloqueo |
 | Qué puedes enviar | Texto, fotos, dibujos, pegatinas | Garabatos, fotos en un lienzo, notas, estados de ánimo, toques |
 | Plataformas | App para iOS y Android | iPhone (iOS 18 o posterior) y Android |
-| Coste | El aparato se compra aparte; la app es gratuita con compras opcionales dentro de la app | Descarga gratuita; Twoodle Pro habilita el emparejamiento, 3,99 USD por semana con 3 días de prueba gratis o 39,99 USD al año, una suscripción para los dos |
+| Coste | El aparato se compra aparte; la app es gratuita con compras opcionales dentro de la app | Descarga y emparejamiento gratis; Pro 39,99 USD/año (7 días de prueba para nuevos suscriptores elegibles), para los dos |
 
 Los precios de Twoodle son de la App Store de EE. UU. y pueden variar en tu país. Revisa en la App Store los idiomas en los que está disponible la app.
 
@@ -81,7 +81,7 @@ Si quieres un objeto físico, si tu pareja usa Android y no estáis seguros de q
 
 ### ¿Cuánto cuesta Twoodle?
 
-Se descarga gratis. Twoodle Pro habilita el emparejamiento: 3,99 USD por semana con 3 días de prueba, o 39,99 USD al año, con una suscripción que cubre a los dos. Son precios de la App Store de EE. UU. y pueden variar en tu país.
+La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos.
 
 ### ¿Los garabatos de Twoodle llegan a la pantalla de bloqueo?
 

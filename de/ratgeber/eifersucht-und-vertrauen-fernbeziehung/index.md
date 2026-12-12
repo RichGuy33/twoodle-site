@@ -53,7 +53,7 @@ Wenn es trotzdem zum Streit kommt, hilft unser [Ratgeber zum Streit per Nachrich
 
 Unsicher, wie viel Kontakt genug ist? Lies, [wie oft Paare in Fernbeziehungen sprechen](https://twoodle.app/de/ratgeber/wie-oft-sprechen-fernbeziehung/).
 
-> **Schick ein kleines „ich denk an dich“** In der iPhone-App erscheint deine Zeichnung im Home-Bildschirm-Widget deines Partners. Kostenlos laden; Twoodle Pro schaltet das Koppeln frei, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Schick ein kleines „ich denk an dich“** In der iPhone-App erscheint deine Zeichnung im Home-Bildschirm-Widget deines Partners. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Was ihr lassen solltet
 

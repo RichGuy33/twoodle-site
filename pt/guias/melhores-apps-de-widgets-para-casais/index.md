@@ -26,7 +26,7 @@ Então vamos à resposta curta. Se você quer um contador, escolha um app de con
 | [CoupleLink](https://apps.apple.com/us/app/id1606367028) | Diário, calendário, humor e um bichinho compartilhado | Tela de Início | Grátis com teste de 7 dias; Premium a partir de US$ 2,99/mês |
 | [Loveya](https://apps.apple.com/us/app/id6758742897) | Seis tipos de widget na Tela de Início e na Tela de Bloqueio | Tela de Início e de Bloqueio | Grátis; Premium US$ 9,99/mês ou US$ 29,99/ano |
 | [iFeely](https://apps.apple.com/app/6757633184) | Humor, distância e disputas de passos | Tela de Início e de Bloqueio | Grátis; Premium US$ 4,99/mês ou US$ 39,99/ano |
-| Twoodle | Rabiscos no widget da Tela de Início do parceiro | Rabiscos na Tela de Início; notas e contadores na Tela de Bloqueio | Grátis; Pro US$ 3,99/semana (teste de 3 dias) ou US$ 39,99/ano |
+| Twoodle | Rabiscos no widget da Tela de Início do parceiro | Rabiscos na Tela de Início; notas e contadores na Tela de Bloqueio | Download e pareamento grátis; Pro US$ 39,99/ano (7 dias de teste para novos assinantes elegíveis), para os dois |
 
 São preços da App Store dos EUA e podem variar no seu país.
 

@@ -25,7 +25,7 @@ Schick etwas Kleines und Konkretes (zwei Zeilen, ein Foto vom Gebäck, eine Zeic
 2. **Schick eine Zeichnung.** Ein schlechtes Bild sagt „Ich hab an dich gedacht“, ohne dass sofort eine Antwort fällig ist. Wenn dir nichts einfällt, hilft unsere Liste mit [Ideen zum Zeichnen für deinen Partner](https://twoodle.app/de/ratgeber/was-zeichnen-fuer-den-partner/).
 3. **Schick eine Sprachnachricht.** Zehn Sekunden deiner echten Stimme wirken mehr als ein Absatz. Und man kann sie zweimal anhören.
 
-> **Ein kleines Signal direkt auf den Home-Bildschirm** Kostenlos fürs iPhone. Twoodle Pro schaltet das Koppeln frei; ein Abo deckt euch beide ab. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Ein kleines Signal direkt auf den Home-Bildschirm** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Wenn es nachts zuschlägt
 
@@ -49,7 +49,7 @@ Schick etwas Kleines und Konkretes (zwei Zeilen, ein Foto vom Gebäck, eine Zeic
 
 Wir machen Twoodle, eine iPhone-App für Paare, die Zeichnungen auf das Home-Bildschirm-Widget deines Partners schickt. Für die schnellen Verbindungs-Ideen oben heißt das: Du zeichnest in ein paar Sekunden etwas, und dein Partner sieht es, sobald er das nächste Mal aufs Handy schaut, ohne eine App zu öffnen. Außerdem gibt es das Love-Note-Widget für eine kurze Nachricht und das Days-Together-Widget auf dem Sperrbildschirm, damit der Zähler im Blick bleibt. Und eine Stimmungsfunktion für Tage, an denen dir die Worte fehlen.
 
-Ehrlich gesagt: Zeichnungen erscheinen im Widget auf dem Home-Bildschirm, nicht auf dem Sperrbildschirm, und die iPhone-App braucht iOS 18 oder neuer (seit November 2026 gibt es Twoodle auch für Android). Der Download ist kostenlos; Twoodle Pro schaltet das Koppeln frei, für 3,99 $ pro Woche (3 Tage Test) oder 39,99 $ pro Jahr, für beide Partner. Das sind US-App-Store-Preise und können in deinem Land abweichen, schau also im App Store nach. Für die anderen Ideen in dieser Liste brauchst du keine App, und für einen längeren Anruf reicht jede Video-App.
+Ehrlich gesagt: Zeichnungen erscheinen im Widget auf dem Home-Bildschirm, nicht auf dem Sperrbildschirm, und die iPhone-App braucht iOS 18 oder neuer (seit November 2026 gibt es Twoodle auch für Android). Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Schau im App Store nach. Für die anderen Ideen in dieser Liste brauchst du keine App, und für einen längeren Anruf reicht jede Video-App.
 
 ## Eine Sache, die du lassen solltest
 

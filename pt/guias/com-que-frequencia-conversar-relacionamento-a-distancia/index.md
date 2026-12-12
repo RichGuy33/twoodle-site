@@ -25,7 +25,7 @@ Ninguém consegue te dar uma frequência universal, e quem dá está chutando. O
 
 Se quiser a versão estendida dessa estrutura, [como se manter conectado num relacionamento à distância](https://twoodle.app/pt/guias/como-manter-conexao-relacionamento-a-distancia/) vai camada por camada.
 
-> **Deixe o sinal diário sem esforço** Download gratuito para iPhone. O Twoodle Pro libera o pareamento; uma assinatura cobre vocês dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Deixe o sinal diário sem esforço** Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Descubra o seu número em 10 minutos
 
@@ -67,7 +67,7 @@ Se a diferença continuar, talvez a conversa seja maior que a frequência, e val
 
 ## Onde o Twoodle entra (e onde não entra)
 
-Nós fazemos o Twoodle, um app para iPhone que envia desenhos para o widget da Tela de Início do seu parceiro, com widgets de Tela de Bloqueio para recados de amor e dias juntos. Ele foi feito para o sinal diário, não para a ligação longa. Não substitui conversar, e você não precisa dele para nada disso: uma mensagem resolve. O Twoodle é só para iPhone (iOS 18 ou posterior) e o download é gratuito; o Twoodle Pro libera o pareamento por US$ 3,99 por semana (3 dias de teste) ou US$ 39,99 por ano, com uma assinatura cobrindo os dois. São preços da App Store dos EUA e podem variar no seu país; confira o preço atual na App Store.
+Nós fazemos o Twoodle, um app para iPhone que envia desenhos para o widget da Tela de Início do seu parceiro, com widgets de Tela de Bloqueio para recados de amor e dias juntos. Ele foi feito para o sinal diário, não para a ligação longa. Não substitui conversar, e você não precisa dele para nada disso: uma mensagem resolve. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois. Confira o preço atual na App Store.
 
 Para ter o que dizer quando vocês conversarem, experimente as [30 perguntas para relacionamento à distância](https://twoodle.app/pt/guias/perguntas-relacionamento-a-distancia/).
 

@@ -65,7 +65,7 @@ Aquí tienes 20 ideas, agrupadas según la energía que tengáis. Elige una para
 
 ## Dónde encaja Twoodle (y dónde no)
 
-Twoodle no es una app de videollamadas y no organiza vuestra cita. La app de iPhone (iOS 18 o posterior) envía dibujos al widget de la pantalla de inicio de tu pareja, con widgets de pantalla de bloqueo para notas de amor y días juntos. Es útil para los momentos intermedios. Twoodle también está disponible en Android. Se descarga gratis y Twoodle Pro desbloquea el emparejamiento: 3,99 $ por semana con 3 días de prueba, o 39,99 $ al año, para los dos (precios de la App Store de EE. UU., pueden variar en tu país).
+Twoodle no es una app de videollamadas y no organiza vuestra cita. La app de iPhone (iOS 18 o posterior) envía dibujos al widget de la pantalla de inicio de tu pareja, con widgets de pantalla de bloqueo para notas de amor y días juntos. Es útil para los momentos intermedios. Twoodle también está disponible en Android. La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos.
 
 Para el resto de vuestro equipo, mira nuestro [kit de apps para relaciones a distancia](https://twoodle.app/es/guias/mejores-apps-relacion-a-distancia/). ¿Ideas de dibujos para entre citas? Prueba [25 cosas para dibujarle a tu pareja](https://twoodle.app/es/guias/que-dibujar-para-tu-pareja/).
 

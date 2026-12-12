@@ -70,7 +70,7 @@ Para los momentos en que la distancia simplemente duele, aquí tienes 12 cosas p
 
 ## Dónde encaja Twoodle (y dónde no)
 
-Twoodle no es una app de mensajes ni de videollamadas. La versión de iPhone (iOS 18 o posterior) envía doodles al widget de la pantalla de inicio de tu pareja, con widgets para la pantalla de bloqueo con notas de amor y días juntos. Cubre la señal diaria diminuta. Twoodle también está disponible en Android. Es gratis de descargar y Twoodle Pro desbloquea el emparejamiento: 3,99 $ por semana con 3 días de prueba gratis, o 39,99 $ al año, para los dos. Son precios de la App Store de EE. UU. y pueden variar en tu país. Para el resto de tu kit, mira nuestras [mejores apps para relaciones a distancia](https://twoodle.app/es/guias/mejores-apps-relacion-a-distancia/). Consulta la App Store para ver en qué idiomas está disponible la app.
+Twoodle no es una app de mensajes ni de videollamadas. La versión de iPhone (iOS 18 o posterior) envía doodles al widget de la pantalla de inicio de tu pareja, con widgets para la pantalla de bloqueo con notas de amor y días juntos. Cubre la señal diaria diminuta. Twoodle también está disponible en Android. La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. Para el resto de tu kit, mira nuestras [mejores apps para relaciones a distancia](https://twoodle.app/es/guias/mejores-apps-relacion-a-distancia/). Consulta la App Store para ver en qué idiomas está disponible la app.
 
 ## Preguntas frecuentes
 

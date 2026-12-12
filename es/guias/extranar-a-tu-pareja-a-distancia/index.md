@@ -25,7 +25,7 @@ Mándale algo pequeño y concreto (dos líneas, una foto del pastel, un garabato
 2. **Manda un garabato.** Un dibujo malo dice «pensé en ti» sin presión de responder. Nuestra lista de [cosas para dibujarle a tu pareja](https://twoodle.app/es/guias/que-dibujar-para-tu-pareja/) te salva cuando te quedas en blanco.
 3. **Manda una nota de voz.** Diez segundos de tu voz de verdad valen más que un párrafo. Y se puede escuchar dos veces.
 
-> **Una señal pequeña que llega a su pantalla de inicio** Gratis para descargar en iPhone. Twoodle Pro desbloquea la conexión de pareja; una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Una señal pequeña que llega a su pantalla de inicio** Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Cuando llega de noche
 
@@ -49,7 +49,7 @@ Mándale algo pequeño y concreto (dos líneas, una foto del pastel, un garabato
 
 Hacemos Twoodle, una app para iPhone para parejas que envía garabatos al widget de la pantalla de inicio de tu pareja. Para las ideas de «conexión rápida», significa que dibujas algo en unos segundos y tu pareja lo ve la próxima vez que mire el móvil, sin abrir ninguna app. También puedes usar el widget de Nota de amor para un mensaje corto y el widget de Días juntos en la pantalla de bloqueo para tener a la vista la cuenta atrás. Hay además una función de Ánimo para los días en que no encuentras palabras.
 
-Límites, con sinceridad: los garabatos aparecen en el widget de la pantalla de inicio de la app para iPhone, no en la de bloqueo, y Twoodle está disponible para iPhone (iOS 18 o posterior) y Android (esto describe la app para iPhone). Es gratis para descargar; Twoodle Pro desbloquea la conexión de pareja por 3,99 USD a la semana (con 3 días de prueba) o 39,99 USD al año, y cubre a los dos. Son precios de la App Store de EE. UU. y pueden variar en tu país, así que míralo en la App Store. Para el resto de ideas de esta lista no necesitas ninguna app, y para una llamada larga sirve cualquier app de videollamada.
+Límites, con sinceridad: los garabatos aparecen en el widget de la pantalla de inicio de la app para iPhone, no en la de bloqueo, y Twoodle está disponible para iPhone (iOS 18 o posterior) y Android (esto describe la app para iPhone). La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. Para el resto de ideas de esta lista no necesitas ninguna app, y para una llamada larga sirve cualquier app de videollamada.
 
 ## Una cosa que no conviene hacer
 

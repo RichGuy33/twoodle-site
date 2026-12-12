@@ -57,7 +57,7 @@ E cumpra. Pausa respeitada cria confiança; pausa esquecida ensina a outra pesso
 4. **Peça uma coisa concreta.** “Um aviso rapidinho se for atrasar” ganha de “se importe mais”.
 5. **Encerre de propósito.** “A gente tá bem? Ficou algo?” E combinem o próximo passo.
 
-> **Mande a bandeira branca num desenho torto** Um coração tortinho ou um gato arrependido no widget da tela de início. Grátis para baixar; o Twoodle Pro libera o pareamento e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Mande a bandeira branca num desenho torto** Um coração tortinho ou um gato arrependido no widget da tela de início. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Fuso horário: quando “vamos conversar agora” é às 3 da manhã
 

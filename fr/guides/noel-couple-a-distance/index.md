@@ -39,7 +39,7 @@ Chacun note ce qui est fixe : travail, réveillon, déjeuner du 25, trajets, mes
 
 Choisissez ceux que vous referiez l'an prochain, sur le même canapé.
 
-> **Glissez un gribouillage sous son sapin numérique** Dans l'app iPhone, votre dessin apparaît dans le widget de l'écran d'accueil de votre moitié. Téléchargement gratuit ; Twoodle Pro débloque le jumelage et un seul abonnement couvre les deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Glissez un gribouillage sous son sapin numérique** Dans l'app iPhone, votre dessin apparaît dans le widget de l'écran d'accueil de votre moitié. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Cadeaux : regardez d'abord le calendrier
 

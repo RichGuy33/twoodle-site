@@ -43,7 +43,7 @@ Eso es todo. Sin cables, sin cajas por correo, sin «¿has probado a apagar y en
 
 Descarga [Twoodle desde la App Store](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881). No hay formulario de registro: la app te crea una cuenta automáticamente. Uno de los dos crea la pareja y comparte el código de invitación, y el otro lo introduce.
 
-El emparejamiento forma parte de Twoodle Pro, y una suscripción cubre a los dos. Se paga una sola vez por ambos.
+Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. Se paga una sola vez por ambos.
 
 ### 2. Pon el widget en la pantalla de inicio
 
@@ -73,7 +73,7 @@ Al terminar, guárdalo en tu galería o envíalo a su widget. Cuenta con al meno
 
 El widget Nota de amor puede estar en la pantalla de bloqueo o en la de inicio. El widget Días Juntos va en la pantalla de bloqueo y cuenta vuestros días como pareja, una forma discreta y dulce de recordar cuánto llevan. Aquí tienes [cómo poner un contador de días juntos en tu pantalla de bloqueo](https://twoodle.app/es/guias/poner-dias-de-relacion-pantalla-bloqueo-iphone/).
 
-> **Ve a mandarle a tu persona un perro-patata** Descarga gratuita. Twoodle Pro habilita el emparejamiento para los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Ve a mandarle a tu persona un perro-patata** Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Qué aparece dónde
 
@@ -91,7 +91,7 @@ Esta es la parte que confunde a la gente. Los garabatos van a la pantalla de ini
 
 - **No es instantáneo.** iOS decide cuándo se redibuja un widget, así que puede haber un pequeño retraso después de que tu pareja envíe algo. No es un fallo, son cosas de iPhone.
 - **Los pasos describen la app para iPhone.** Twoodle llegó también a Android en noviembre de 2026; si uno de los dos usa Android, comprobad en las fichas de las tiendas que el emparejamiento entre un iPhone y un Android esté soportado antes de que paguéis.
-- **Emparejar requiere Twoodle Pro.** Cuesta 3,99 USD por semana con 3 días de prueba gratis, o 39,99 USD al año, y cubre a los dos. Son precios de la App Store de EE. UU. y pueden variar en tu país. Revisa en la App Store los idiomas en los que está disponible la app.
+- **Los dibujos requieren Twoodle Pro.** La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país).
 
 ## Otras apps que hacen algo parecido
 

@@ -25,7 +25,7 @@ Personne ne peut vous donner une fréquence universelle, et ceux qui le font imp
 
 Pour la version longue de cette structure, [comment rester connectés en relation à distance](https://twoodle.app/fr/guides/garder-le-lien-relation-a-distance/) la reprend couche par couche.
 
-> **Un signe quotidien sans effort** Téléchargement gratuit sur iPhone. Twoodle Pro débloque le couplage ; un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Un signe quotidien sans effort** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Trouvez votre propre chiffre en 10 minutes
 
@@ -67,7 +67,7 @@ Si l'écart persiste, la vraie conversation porte peut-être sur autre chose que
 
 ## Où Twoodle trouve sa place (et où il n'en a pas)
 
-Nous faisons Twoodle, une app qui envoie des dessins sur le widget de l'écran d'accueil de votre partenaire, avec des widgets d'écran verrouillé pour les mots doux et les jours ensemble. Elle est pensée pour le signe quotidien, pas pour le long appel. Elle ne remplace pas la conversation, et vous n'en avez pas besoin pour tout ça : un SMS fait très bien l'affaire. Twoodle est disponible sur iPhone (iOS 18 ou version ultérieure) et sur Android, et le téléchargement est gratuit ; Twoodle Pro débloque le couplage pour 3,99 $ US par semaine (3 jours d'essai) ou 39,99 $ US par an, un seul abonnement pour les deux. Ce sont les prix de l'App Store américain, ils peuvent varier dans votre pays ; vérifiez le prix actuel sur l'App Store.
+Nous faisons Twoodle, une app qui envoie des dessins sur le widget de l'écran d'accueil de votre partenaire, avec des widgets d'écran verrouillé pour les mots doux et les jours ensemble. Elle est pensée pour le signe quotidien, pas pour le long appel. Elle ne remplace pas la conversation, et vous n'en avez pas besoin pour tout ça : un SMS fait très bien l'affaire. Twoodle est disponible sur iPhone (iOS 18 ou version ultérieure) et sur Android. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Vérifiez le prix actuel sur l'App Store.
 
 Pour savoir quoi se dire quand vous vous parlez, essayez ces [30 questions pour une relation à distance](https://twoodle.app/fr/guides/questions-relation-a-distance/).
 

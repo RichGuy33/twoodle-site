@@ -30,7 +30,7 @@ Plan **three things**: the logistics (dates, money, documents), a loose itinerar
 | Space to be alone | If you're staying together, agree that an hour alone isn't a rejection. |
 | Work and chores | Say what you must still do during the visit, so nobody feels ignored. |
 
-> **Send a "see you soon" doodle** Draw your suitcase, your plane or your first meal together. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Send a "see you soon" doodle** Draw your suitcase, your plane or your first meal together. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## The first hour: give it no job
 

@@ -41,7 +41,7 @@ Mehr nicht. Keine Kabel, keine Pakete mit der Post, kein „Hast du schon versuc
 
 Lade [Twoodle aus dem App Store](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881). Ein Anmeldeformular gibt es nicht, denn die App legt automatisch ein Konto für dich an. Einer von euch erstellt ein Paar und teilt den Einladungscode, der andere gibt ihn ein.
 
-Das Koppeln gehört zu Twoodle Pro, und ein Abo deckt euch beide ab. Ihr zahlt also nur einmal für zwei.
+Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. Ihr zahlt also nur einmal für zwei.
 
 ### 2. Das Widget auf den Home-Bildschirm legen
 
@@ -71,7 +71,7 @@ Wenn ihr fertig seid, speichere das Bild in der Galerie oder schick es an sein o
 
 Das Liebesnotiz-Widget kann auf dem Sperrbildschirm oder dem Home-Bildschirm stehen. Das Widget „Gemeinsame Tage“ sitzt auf dem Sperrbildschirm und zählt eure Tage als Paar, eine heimlich süße Art, sich zu erinnern, wie lange es schon gut läuft. Hier steht, [wie du einen Zähler für gemeinsame Tage auf dem Sperrbildschirm einrichtest](https://twoodle.app/de/ratgeber/tage-zusammen-zaehler-sperrbildschirm-iphone/).
 
-> **Schick deiner Person einen Kartoffelhund** Kostenloser Download. Twoodle Pro schaltet das Koppeln für euch beide frei. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Schick deiner Person einen Kartoffelhund** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Was wo erscheint
 
@@ -89,7 +89,7 @@ Hier stolpern die meisten. Zeichnungen gehen auf den Home-Bildschirm. Der Sperrb
 
 - **Es ist nicht sofort da.** iOS entscheidet, wann ein Widget neu zeichnet, deshalb kann es nach dem Senden eine kurze Verzögerung geben. Kein Fehler, das ist einfach das iPhone.
 - **Android ist neu dabei.** Twoodle gibt es jetzt auch für Android. Bevor ihr beide zahlt, prüft in den Store-Einträgen, ob das Koppeln zwischen iPhone und Android unterstützt wird. Diese Schritte beschreiben die iPhone-App.
-- **Fürs Koppeln braucht ihr Twoodle Pro.** Es kostet 3,99 US-Dollar pro Woche mit 3 Tagen kostenloser Testzeit oder 39,99 US-Dollar pro Jahr und deckt euch beide ab (Preise aus dem US-App-Store; in deinem Land können sie abweichen).
+- **Für Zeichnungen braucht ihr Twoodle Pro.** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders).
 
 ## Andere Apps, die Ähnliches können
 

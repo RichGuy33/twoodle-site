@@ -26,7 +26,7 @@ Der beste Jahrestag in der Fernbeziehung hat zwei Teile: etwas, das ihr gleichze
 3. **Eine Playlist eures Jahres.** Ein Song pro gemeinsamem Monat, mit einem Satz, warum. Tauscht sie aus und hört sie beim Anruf.
 4. **Ein Jahrestags-Doodle.** Zeichne den Ort, an dem ihr euch zum ersten Mal gesehen habt, das schlimmste Date, das ihr überlebt habt, oder eine winzige Version von euch beiden. Zeichentalent ist nicht nötig; schiefe Strichmännchen gehören zum Charme. Mehr Ideen: [was du für deinen Partner zeichnen kannst](https://twoodle.app/de/ratgeber/was-zeichnen-fuer-den-partner/).
 
-> **Eine Jahrestagskarte auf dem Home-Bildschirm** Kostenlos laden. Twoodle Pro schaltet das Verbinden frei; ein Abo deckt euch beide ab. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Eine Jahrestagskarte auf dem Home-Bildschirm** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Etwas Planung, etwas Geld
 
@@ -52,7 +52,7 @@ Wenn eure Zeiten kaum überlappen, denkt daran, dass der Tag 24 Stunden hat: mor
 
 Wir machen Twoodle, eine App für Paare, die Doodles auf das Home-Bildschirm-Widget deines Partners schickt. Für einen Jahrestag heißt das: Du zeichnest morgens etwas Kleines, und dein Partner sieht es beim nächsten Blick aufs Handy, ohne eine App zu öffnen. Das Widget "Tage zusammen" zeigt euren Zähler auf dem iPhone-Sperrbildschirm, ein nettes Detail für einen besonderen Tag, und mit dem Widget "Liebesnotiz" kannst du eine kurze Nachricht schicken.
 
-Ehrliche Grenzen: Doodles erscheinen im Widget auf dem Home-Bildschirm, nicht auf dem Sperrbildschirm. Die iPhone-App braucht iOS 18 oder neuer, und Twoodle gibt es auch für Android (seit November 2026); was dort enthalten ist, zeigt die Google-Play-Seite. Twoodle ist kostenlos zu laden; Twoodle Pro schaltet das Verbinden frei, für 3,99 US-Dollar pro Woche (3 Tage Test) oder 39,99 US-Dollar pro Jahr, und ein Abo deckt euch beide ab. Das sind Preise aus dem US-App-Store und können in deinem Land abweichen, also schau im Store nach. Alle Ideen oben funktionieren auch ohne App. Welche Sprachen die App anbietet, siehst du im App Store.
+Ehrliche Grenzen: Doodles erscheinen im Widget auf dem Home-Bildschirm, nicht auf dem Sperrbildschirm. Die iPhone-App braucht iOS 18 oder neuer, und Twoodle gibt es auch für Android (seit November 2026); was dort enthalten ist, zeigt die Google-Play-Seite. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Alle Ideen oben funktionieren auch ohne App. Welche Sprachen die App anbietet, siehst du im App Store.
 
 ## Häufige Fragen
 

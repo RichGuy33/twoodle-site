@@ -27,7 +27,7 @@ En bref : choisissez la date où vous serez enfin dans la même pièce, mettez u
 8. **Un grand final à regarder ensemble.** Commencez une série et gardez le dernier épisode pour les retrouvailles.
 9. **Un compte à rebours de valise.** La semaine d'avant, celui ou celle qui voyage envoie chaque jour une photo de sa liste de bagages. C'est étrangement romantique.
 
-> **Mettez le chiffre là où vous le verrez** Téléchargement gratuit sur iPhone. Twoodle Pro active l'appairage ; un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Mettez le chiffre là où vous le verrez** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Ne laissez pas le compte à rebours devenir une horloge triste
 
@@ -51,7 +51,7 @@ Un bon compte à rebours débouche sur du concret. Notez trois choses : ce que c
 
 ## Faut-il Twoodle pour ça ?
 
-Non. Une alerte Calendrier remplit l'essentiel du travail gratuitement. Nous avons conçu les dates importantes et les widgets de Twoodle pour que le compte à rebours vive à côté des dessins, des humeurs et des mots que vous échangez déjà. Le téléchargement de Twoodle est gratuit ; Twoodle Pro active l'appairage : 3,99 $ US par semaine (3 jours d'essai) ou 39,99 $ US par an, un seul abonnement pour vous deux (tarifs de l'App Store américain ; ils peuvent varier selon votre pays). Vérifiez dans l'App Store les tarifs actuels et les langues dans lesquelles l'app est disponible.
+Non. Une alerte Calendrier remplit l'essentiel du travail gratuitement. Nous avons conçu les dates importantes et les widgets de Twoodle pour que le compte à rebours vive à côté des dessins, des humeurs et des mots que vous échangez déjà. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Vérifiez dans l'App Store les tarifs actuels et les langues dans lesquelles l'app est disponible.
 
 Pour la vue d'ensemble, voyez [comment rester connectés quand on est en couple à distance](https://twoodle.app/fr/guides/garder-le-lien-relation-a-distance/) et [comment gérer les fuseaux horaires](https://twoodle.app/fr/guides/relation-a-distance-decalage-horaire/).
 

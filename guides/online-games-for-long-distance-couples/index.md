@@ -48,7 +48,7 @@ The online version at codenames.game sets up the table and lets friends join thr
 
 [GamePigeon](https://apps.apple.com/us/app/gamepigeon/id1124197642) is a collection of games for iMessage, including 8-Ball, Mini Golf, Cup Pong, Sea Battle, Four in a Row, 20 Questions and Word Hunt. Its US App Store listing shows it as free with in-app purchases. Because it lives in iMessage, don't plan on it if one of you is on Android.
 
-> **Between rounds, send a doodle** Draw something that lands on your partner's Home Screen widget. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Between rounds, send a doodle** Draw something that lands on your partner's Home Screen widget. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## The best one for time zones: share a daily puzzle
 

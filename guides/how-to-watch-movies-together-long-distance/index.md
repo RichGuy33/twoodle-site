@@ -45,7 +45,7 @@ The same listing says premium adds video chat, the iOS app, extras like custom r
 
 **The catch:** a store listing can lag behind the product, and it isn't a promise that your show, your plan and your device will cooperate. Plan for each of you to sign in to your own streaming account, and do a two-minute test before the real night. On the free tier, keep a separate call open if you want to see each other.
 
-> **Send the movie night invite as a doodle** Draw a tiny popcorn bucket and a start time. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Send the movie night invite as a doodle** Draw a tiny popcorn bucket and a start time. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## 3. Discord Watch Together: for YouTube nights
 

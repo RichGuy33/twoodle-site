@@ -56,7 +56,7 @@ Doodles are Home Screen only. If you were hoping for a drawing on the Lock Scree
 
 ## Your partner has to do it too
 
-Send them this page, or read the steps over FaceTime like a very romantic flight attendant. Each of you needs the app, the pairing, and your own widget. In Twoodle one of you creates a pair and the other enters the invite code. Pairing is part of Twoodle Pro, and one subscription covers both of you.
+Send them this page, or read the steps over FaceTime like a very romantic flight attendant. Each of you needs the app, the pairing, and your own widget. In Twoodle one of you creates a pair and the other enters the invite code. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you.
 
 ## Widget missing, blank or stale?
 
@@ -70,7 +70,7 @@ If it still misbehaves, [contact support](https://twoodle.app/support/). A real 
 
 ## What to know before you start
 
-Twoodle is available for iPhone (iOS 18 or later) and Android. The steps here are for the iPhone app. It's free to download, and Twoodle Pro unlocks pairing: $3.99 per week with a 3-day free trial, or $39.99 per year, covering both of you. Not sure what you get for free? Read [is Twoodle free](https://twoodle.app/guides/twoodle-pricing-is-it-free/). Want to compare options first? Read our [roundup of couples widget apps](https://twoodle.app/guides/best-apps-for-couples-widgets/). Need something to send once it's set up? Try [25 things to doodle for your partner](https://twoodle.app/guides/things-to-doodle-for-your-partner/).
+Twoodle is available for iPhone (iOS 18 or later) and Android. The steps here are for the iPhone app. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Not sure what you get for free? Read [is Twoodle free](https://twoodle.app/guides/twoodle-pricing-is-it-free/). Want to compare options first? Read our [roundup of couples widget apps](https://twoodle.app/guides/best-apps-for-couples-widgets/). Need something to send once it's set up? Try [25 things to doodle for your partner](https://twoodle.app/guides/things-to-doodle-for-your-partner/).
 
 ## FAQ
 

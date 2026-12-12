@@ -27,7 +27,7 @@ Resposta curta: escolha o dia em que vocês vão estar de novo no mesmo lugar, c
 8. **Um final para ver juntos.** Comecem uma série e combinem de guardar o último episódio para a visita.
 9. **Uma contagem da mala.** Na semana anterior, quem vai viajar manda uma foto por dia da lista de coisas para levar. Estranhamente romântico.
 
-> **Coloque o número onde você vai ver** Download gratuito para iPhone. O Twoodle Pro libera o pareamento; uma assinatura cobre os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Coloque o número onde você vai ver** Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Não deixe a contagem virar um relógio triste
 
@@ -51,7 +51,7 @@ Uma boa contagem termina em algo concreto. Anote três coisas: o que cada um mai
 
 ## Você precisa do Twoodle para isso?
 
-Não. Um alerta no Calendário faz o essencial de graça. Criamos as datas importantes e os widgets do Twoodle para a contagem ficar ao lado dos desenhos, humores e recados que vocês já trocam. O download do Twoodle é gratuito; o Twoodle Pro libera o pareamento, por US$ 3,99 por semana (3 dias de teste) ou US$ 39,99 por ano, com uma assinatura valendo para os dois (preços da App Store dos EUA; no seu país podem variar). Confira os valores atuais na App Store.
+Não. Um alerta no Calendário faz o essencial de graça. Criamos as datas importantes e os widgets do Twoodle para a contagem ficar ao lado dos desenhos, humores e recados que vocês já trocam. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois. Confira os valores atuais na App Store.
 
 Para ver o quadro geral, leia [como manter a conexão num relacionamento à distância](https://twoodle.app/pt/guias/como-manter-conexao-relacionamento-a-distancia/) e [como lidar com fusos horários](https://twoodle.app/pt/guias/relacionamento-a-distancia-fuso-horario/).
 

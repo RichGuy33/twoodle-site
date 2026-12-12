@@ -48,7 +48,7 @@ La version en ligne sur codenames.game prépare la table et laisse entrer les pe
 
 [GamePigeon](https://apps.apple.com/us/app/gamepigeon/id1124197642) est une collection de jeux pour iMessage, dont 8-Ball, Mini Golf, Cup Pong, Sea Battle, Four in a Row, 20 Questions et Word Hunt. L’App Store américain l’affiche gratuit avec achats intégrés (cela peut varier selon votre pays). Comme il vit dans iMessage, ne comptez pas dessus si l’un de vous est sur Android.
 
-> **Entre deux manches, un petit dessin** Dessinez quelque chose qui arrive sur le widget de l’écran d’accueil de votre moitié. Téléchargement gratuit ; Twoodle Pro débloque la connexion à deux, et un seul abonnement vaut pour vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Entre deux manches, un petit dessin** Dessinez quelque chose qui arrive sur le widget de l’écran d’accueil de votre moitié. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Le meilleur avec un décalage horaire : un défi quotidien
 

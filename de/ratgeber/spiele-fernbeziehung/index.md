@@ -37,7 +37,7 @@ Wenn du in zwei Minuten und ohne Vorbereitung spielen willst, starte im Videoanr
 
 Mehr für einen ganzen Abend? Schau in unsere [Date-Ideen für die Fernbeziehung](https://twoodle.app/de/ratgeber/date-ideen-fernbeziehung/).
 
-> **Kritzel-Spiele ohne Anruf** Kostenlos fürs iPhone laden. Twoodle Pro schaltet das Koppeln frei; ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Kritzel-Spiele ohne Anruf** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Spiele für Zeiten, in denen ihr nicht telefonieren könnt
 
@@ -52,7 +52,7 @@ Keine Idee, was du zeichnen sollst? Unsere Liste mit [Dingen, die du für deinen
 
 Wir machen Twoodle, eine iPhone-App, die Kritzeleien auf das Home-Bildschirm-Widget deines Partners schickt. Bei Spiel 11 und 12 heißt das: Dein Schatz sieht die Zeichnung beim Blick aufs Handy, ohne eine App zu öffnen und ohne zu warten. Ihr könnt auch live auf einer gemeinsamen Zeichenfläche in der App zusammen zeichnen, praktisch für eine schnelle Runde Montagsmaler ohne Videoanruf.
 
-Ehrliche Grenzen: Die Kritzeleien landen auf dem Widget im Home-Bildschirm, nicht auf dem Sperrbildschirm, und die iPhone-App braucht iOS 18 oder neuer (seit November 2026 gibt es Twoodle auch für Android). Der Download ist kostenlos; Twoodle Pro schaltet das Koppeln frei für 3,99 USD pro Woche (3 Tage Test) oder 39,99 USD pro Jahr, für euch beide. Das sind Preise aus dem US-App-Store, in deinem Land können sie abweichen, schau also im App Store nach. Für alle anderen Spiele auf dieser Liste brauchst du Twoodle nicht.
+Ehrliche Grenzen: Die Kritzeleien landen auf dem Widget im Home-Bildschirm, nicht auf dem Sperrbildschirm, und die iPhone-App braucht iOS 18 oder neuer (seit November 2026 gibt es Twoodle auch für Android). Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Schau im App Store nach. Für alle anderen Spiele auf dieser Liste brauchst du Twoodle nicht.
 
 ## Damit es hängen bleibt
 

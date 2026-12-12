@@ -30,7 +30,7 @@ Planeje **três coisas**: a logística (datas, dinheiro, documentos), um roteiro
 | Espaço para ficar sozinho | Se vão ficar juntos no mesmo lugar, combinem que uma hora sozinho não é rejeição. |
 | Trabalho e tarefas | Diga o que ainda precisa fazer durante a visita, para ninguém se sentir ignorado. |
 
-> **Mande um desenho de "já já a gente se vê"** Desenhe sua mala, seu avião ou a primeira refeição juntos. Download gratuito; o Twoodle Pro libera o pareamento e uma assinatura cobre os dois. Preços da App Store dos EUA, podem variar no seu país. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Mande um desenho de "já já a gente se vê"** Desenhe sua mala, seu avião ou a primeira refeição juntos. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. Preços da App Store dos EUA, podem variar no seu país. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## A primeira hora: sem nenhuma missão
 

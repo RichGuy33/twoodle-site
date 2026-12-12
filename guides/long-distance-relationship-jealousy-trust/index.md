@@ -53,7 +53,7 @@ If it turns into an argument anyway, our [guide to arguments over text](https://
 
 Not sure how often is enough? See [how often long-distance couples talk](https://twoodle.app/guides/how-often-should-long-distance-couples-talk/).
 
-> **Send a small 'thinking of you'** In the iPhone app, your doodle shows up on your partner's Home Screen widget. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Send a small 'thinking of you'** In the iPhone app, your doodle shows up on your partner's Home Screen widget. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## What not to do
 

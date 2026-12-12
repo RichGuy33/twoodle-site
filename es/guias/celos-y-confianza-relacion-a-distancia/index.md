@@ -53,7 +53,7 @@ Si acaba en discusión de todos modos, nuestra [guía sobre discusiones por mens
 
 ¿No sabes cuánto contacto es suficiente? Mira [con qué frecuencia hablan las parejas a distancia](https://twoodle.app/es/guias/cada-cuanto-hablar-relacion-a-distancia/).
 
-> **Envía un pequeño «pienso en ti»** En la app para iPhone, tu dibujo aparece en el widget de la pantalla de inicio de tu pareja. Descarga gratis; Twoodle Pro desbloquea el emparejamiento y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Envía un pequeño «pienso en ti»** En la app para iPhone, tu dibujo aparece en el widget de la pantalla de inicio de tu pareja. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Qué no hacer
 

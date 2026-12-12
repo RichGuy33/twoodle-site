@@ -89,7 +89,7 @@ Add one song a week with a one-line reason. Next to it, keep a list of date idea
 
 Twoodle is an app for couples, available for iPhone (iOS 18 or later) and Android. In the iPhone app, you draw on a blank canvas or a photo and it shows up on your partner's Home Screen widget. Lock Screen widgets cover love notes and days together, and a distance widget is optional.
 
-The limits: doodles go to the Home Screen widget, not the Lock Screen. It doesn't replace a call. Pairing needs Twoodle Pro, and one subscription covers both of you, so check the store listing for the current price. If one of you has an iPhone and the other an Android phone, check the store listings to confirm pairing between the two before you commit. Android features may differ from the iPhone app.
+The limits: doodles go to the Home Screen widget, not the Lock Screen. It doesn't replace a call. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. If one of you has an iPhone and the other an Android phone, check the store listings to confirm pairing between the two before you commit. Android features may differ from the iPhone app.
 
 ### 13. Real mail and "open when" letters
 
@@ -137,7 +137,7 @@ No. A calendar and a messaging app you already use cover the basics. A couples a
 
 ### How much does Twoodle cost?
 
-Twoodle is free to download. Twoodle Pro unlocks pairing and one subscription covers both partners. Check the App Store or Google Play listing for current prices.
+Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. Check the App Store or Google Play listing for current prices.
 
 > **Add one tiny daily signal** Free to download. One Twoodle Pro subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

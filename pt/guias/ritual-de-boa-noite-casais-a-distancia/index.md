@@ -25,7 +25,7 @@ Um bom ritual de boa noite à distância é curto, igual todas as noites e não 
 2. **"O melhor e o pior" em uma linha.** A melhor parte do seu dia e a pior, uma frase cada. Isso mantém vocês na vida real um do outro, não só nos melhores momentos.
 3. **Um desenho no lugar do texto.** Um desenho horrível da sua luminária, do seu jantar, da sua cara de sono. Ninguém precisa responder, ninguém precisa achar as palavras. Sem ideias? Nossa lista de [coisas para desenhar para o parceiro](https://twoodle.app/pt/guias/o-que-desenhar-para-o-parceiro/) tem de sobra.
 
-> **Uma boa noite que chega na Tela de Início dele(a)** Download gratuito para iPhone. O Twoodle Pro libera o pareamento; uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Uma boa noite que chega na Tela de Início dele(a)** Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Quando os fusos horários não combinam
 
@@ -50,7 +50,7 @@ Nas noites em que a saudade bate mais forte que o normal, veja nosso guia sobre 
 
 Nós fazemos o Twoodle, um app de iPhone para casais que envia desenhos para o widget da Tela de Início do parceiro. Num ritual de boa noite, isso significa que você desenha algo pequeno e seu parceiro vê na Tela de Início na próxima vez que olhar o celular, sem abrir app nenhum e sem pressão para responder. Dá para combinar com o widget de Recado de Amor para uma mensagem curta, e o widget de Dias Juntos mantém a contagem de vocês na Tela de Bloqueio.
 
-Limites, com sinceridade: os desenhos aparecem no widget da Tela de Início, não na Tela de Bloqueio, e o Twoodle está disponível para iPhone (iOS 18 ou posterior) e Android. O download é gratuito; o Twoodle Pro libera o pareamento por US$ 3,99 por semana (teste de 3 dias) ou US$ 39,99 por ano, valendo para os dois. São preços da App Store dos EUA e podem variar no seu país, então confira na App Store. Todos os rituais acima funcionam sem o app também: um áudio e uma última frase combinada são de graça em qualquer app de mensagens.
+Limites, com sinceridade: os desenhos aparecem no widget da Tela de Início, não na Tela de Bloqueio, e o Twoodle está disponível para iPhone (iOS 18 ou posterior) e Android. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois. Todos os rituais acima funcionam sem o app também: um áudio e uma última frase combinada são de graça em qualquer app de mensagens.
 
 ## Perguntas frequentes
 

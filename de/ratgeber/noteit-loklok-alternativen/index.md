@@ -52,7 +52,7 @@ Zwei ehrliche Grenzen: Die Kritzeleien landen auf dem Home-Bildschirm-Widget, ni
 - **Du willst Freunde einbeziehen.** Die Einträge von bff und Love Drawing nennen Freunde ausdrücklich. Twoodle ist für zwei gebaut.
 - **Dein Handy hat ein älteres iOS.** Twoodle braucht iOS 18 oder neuer; die noteit-ähnlichen Einträge, die wir lasen, verlangen iOS 13 oder 15.
 - **Du magst Streaks.** bff widget hat sie. Twoodle hat keine Streaks.
-- **Du willst eine Lifetime-Option.** Der Eintrag von Love Drawing zeigt eine. Twoodle Pro gibt es wöchentlich oder jährlich.
+- **Du willst eine Lifetime-Option.** Der Eintrag von Love Drawing zeigt eine. Twoodle Pro gibt es als Jahresabo.
 
 ## Wann Twoodle die bessere Wahl ist
 
@@ -68,7 +68,7 @@ Zwei ehrliche Grenzen: Die Kritzeleien landen auf dem Home-Bildschirm-Widget, ni
 | Sperrbildschirm-Widgets | In den gelesenen Einträgen nicht genannt | Liebesnotiz, Tage zusammen, optional Entfernung |
 | Zielgruppe | Freunde und Paare, je nach App | Paare |
 | Plattformen | iPhone (die beiden kleineren Einträge nennen auch das iPad); Android haben wir nicht geprüft | iPhone (iOS 18 oder neuer) und Android (seit November 2026) |
-| Preis | Kostenlos mit In-App-Käufen; je nach App verschieden | Kostenloser Download; Pro 3,99 USD/Woche (3 Tage Test) oder 39,99 USD/Jahr, für beide (US-App-Store-Preise, können in deinem Land abweichen) |
+| Preis | Kostenlos mit In-App-Käufen; je nach App verschieden | Download und Koppeln kostenlos; Pro 39,99 US-Dollar/Jahr (7 Tage Test für berechtigte Neuabonnenten), für beide |
 
 Du vergleichst weitere Apps? Lies die [besten Paar-Widget-Apps fürs iPhone](https://twoodle.app/de/ratgeber/beste-paar-apps-mit-widgets-iphone/), unseren Ratgeber zu [Couple-Joy-Alternativen](https://twoodle.app/de/ratgeber/couple-joy-alternative/) oder die [Lovebox-Alternative ohne Hardware](https://twoodle.app/de/ratgeber/lovebox-alternative/).
 
@@ -86,7 +86,7 @@ Ja. Twoodle ist im November 2026 auch für Android erschienen, neben der iPhone-
 
 ### Was kostet Twoodle Pro?
 
-3,99 USD pro Woche mit 3 Tagen kostenlosem Test oder 39,99 USD pro Jahr, für euch beide. Das sind US-App-Store-Preise, sie können in deinem Land abweichen; schau auf der App-Store-Seite nach.
+Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Schau auf der App-Store-Seite nach.
 
 > **Schick deine erste Kritzelei** Strichmännchen werden uneingeschränkt akzeptiert. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

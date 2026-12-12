@@ -44,7 +44,7 @@ Es una pieza de un conjunto mayor: la misma app tiene un widget de Nota de amor 
 
 ¿Montando todo un sistema a distancia y no solo un widget? Mira nuestra guía de las [mejores apps para relaciones a distancia](https://twoodle.app/es/guias/mejores-apps-relacion-a-distancia/).
 
-> **¿Quieres el contador y los garabatos?** Descarga gratis para iPhone. Twoodle Pro activa el emparejamiento; una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **¿Quieres el contador y los garabatos?** Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Cuándo es mejor un contador más simple
 

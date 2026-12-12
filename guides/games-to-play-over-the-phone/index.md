@@ -47,7 +47,7 @@ The best games to play over the phone need only your voices. Start with **This o
 4. **Mystery Sound.** Make a noise with something near you: a zipper, a spice jar, a very old drawer. Your partner guesses the object. Three guesses.
 5. **Bad Plot Summaries.** Describe a film or show as badly as you can while staying technically true. "A man refuses to ask for directions for the whole movie." They name it.
 
-> **A little something for after you hang up** Send a doodle to your partner's Home Screen widget. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **A little something for after you hang up** Send a doodle to your partner's Home Screen widget. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Games that make you feel closer
 

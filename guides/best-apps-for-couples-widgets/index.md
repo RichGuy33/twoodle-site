@@ -26,7 +26,7 @@ So here's the short answer first. If you want a counter, pick a counter app. If 
 | [CoupleLink](https://apps.apple.com/us/app/id1606367028) | Diary, calendar, mood and a shared pet | Home Screen | Free with a 7-day trial; Premium from $2.99/month |
 | [Loveya](https://apps.apple.com/us/app/id6758742897) | Six widget types on Home and Lock Screen | Home and Lock Screen | Free; Premium $9.99/month or $29.99/year |
 | [iFeely](https://apps.apple.com/app/6757633184) | Mood, distance and step battles | Home and Lock Screen | Free; Premium $4.99/month or $39.99/year |
-| Twoodle | Doodles on a partner's Home Screen widget | Home Screen doodles; Lock Screen notes and counters | Free; Pro $3.99/week (3-day trial) or $39.99/year |
+| Twoodle | Doodles on a partner's Home Screen widget | Home Screen doodles; Lock Screen notes and counters | Free to download and pair; Pro $39.99/year (7-day trial for eligible new subscribers), for both partners |
 
 ## Lovebox
 

@@ -25,7 +25,7 @@ Ein gutes Einschlafritual in der Fernbeziehung ist kurz, jeden Abend gleich und 
 2. **„Bestes und Schlechtestes“ in einer Zeile.** Das Beste und das Schlechteste deines Tages, je ein Satz. So bleibt ihr im echten Leben des anderen und nicht nur bei den Highlights.
 3. **Eine Zeichnung statt einer Nachricht.** Ein miserables Bild von deiner Lampe, deinem Abendessen, deinem müden Gesicht. Niemand muss antworten, niemand muss Worte finden. Keine Ideen? In unserer Liste mit [Ideen zum Zeichnen für deinen Partner](https://twoodle.app/de/ratgeber/was-zeichnen-fuer-den-partner/) findest du genug.
 
-> **Ein Gute Nacht direkt auf seinem oder ihrem Home-Bildschirm** Kostenlos fürs iPhone. Twoodle Pro schaltet das Koppeln frei; ein Abo deckt euch beide ab. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Ein Gute Nacht direkt auf seinem oder ihrem Home-Bildschirm** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Wenn eure Zeitzonen nicht zusammenpassen
 
@@ -50,7 +50,7 @@ An Abenden, an denen das Vermissen stärker zuschlägt als sonst, hilft unser Ra
 
 Wir machen Twoodle, eine iPhone-App für Paare, die Zeichnungen auf das Home-Bildschirm-Widget deines Partners schickt. Für ein Gute-Nacht-Ritual heißt das: Du zeichnest etwas Kleines, und dein Partner sieht es auf dem Home-Bildschirm, sobald er das nächste Mal aufs Handy schaut, ohne eine App zu öffnen und ohne Antwortdruck. Dazu passt das Liebesnotiz-Widget für eine kurze Nachricht, und das Widget „Tage zusammen“ zeigt euren Zähler auf dem Sperrbildschirm.
 
-Ehrliche Grenzen: Zeichnungen erscheinen auf dem Home-Bildschirm-Widget, nicht auf dem Sperrbildschirm, und die iPhone-App braucht iOS 18 oder neuer (seit November 2026 gibt es Twoodle auch für Android). Der Download ist kostenlos; Twoodle Pro schaltet das Koppeln frei, für 3,99 US-Dollar pro Woche (3 Tage Testphase) oder 39,99 US-Dollar pro Jahr, für euch beide. Das sind Preise im US App Store und können in deinem Land abweichen, schau also im App Store nach. Alle Rituale oben klappen auch ohne die App: Eine Sprachnachricht und ein gemeinsamer Schlusssatz sind in jedem Messenger kostenlos.
+Ehrliche Grenzen: Zeichnungen erscheinen auf dem Home-Bildschirm-Widget, nicht auf dem Sperrbildschirm, und die iPhone-App braucht iOS 18 oder neuer (seit November 2026 gibt es Twoodle auch für Android). Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Schau im App Store nach. Alle Rituale oben klappen auch ohne die App: Eine Sprachnachricht und ein gemeinsamer Schlusssatz sind in jedem Messenger kostenlos.
 
 ## Häufige Fragen
 

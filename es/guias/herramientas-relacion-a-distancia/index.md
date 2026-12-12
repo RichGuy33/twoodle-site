@@ -89,7 +89,7 @@ Una canción por semana con una línea que explique por qué. Al lado, una lista
 
 Twoodle es una app para parejas disponible en iPhone (iOS 18 o posterior) y Android. En la app de iPhone dibujas sobre un lienzo en blanco o una foto y aparece en el widget de la pantalla de inicio de tu pareja. Hay widgets de pantalla de bloqueo para notas de amor y días juntos, y un widget de distancia opcional. Consulta en la App Store en qué idiomas está disponible.
 
-Los límites: los dibujos van al widget de la pantalla de inicio, no a la de bloqueo. No sustituye una llamada. Para vincularse hace falta Twoodle Pro, y una suscripción cubre a los dos; mira el precio actual en la tienda. Si una persona tiene iPhone y la otra Android, confirmen en las tiendas que se pueden vincular antes de decidirse. Las funciones en Android pueden variar respecto a la app de iPhone.
+Los límites: los dibujos van al widget de la pantalla de inicio, no a la de bloqueo. No sustituye una llamada. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. Si una persona tiene iPhone y la otra Android, confirmen en las tiendas que se pueden vincular antes de decidirse. Las funciones en Android pueden variar respecto a la app de iPhone.
 
 ### 13. Correo de verdad y cartas «ábrela cuando…»
 
@@ -135,7 +135,7 @@ No. Un calendario y la app de mensajes que ya usan cubren lo básico. Una app de
 
 ### ¿Cuánto cuesta Twoodle?
 
-Twoodle se descarga gratis. Twoodle Pro desbloquea la vinculación y una suscripción cubre a los dos. Consulta los precios actuales en la App Store o en Google Play.
+Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. Consulta los precios actuales en la App Store o en Google Play.
 
 > **Añadan una pequeña señal diaria** Descarga gratis. Una suscripción a Twoodle Pro cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

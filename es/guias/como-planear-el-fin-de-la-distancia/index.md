@@ -35,7 +35,7 @@ Un truco: escriban cada uno sus respuestas por separado y luego compárenlas. Ve
 
 ¿No sabes qué preguntarle? Nuestras [30 preguntas para parejas a distancia](https://twoodle.app/es/guias/preguntas-relacion-a-distancia/) incluyen las del futuro.
 
-> **Dibuja el día de la mudanza** Dibuja las cajas, el sofá, la primera cena en vuestra casa. La descarga es gratis; Twoodle Pro desbloquea el emparejamiento y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Dibuja el día de la mudanza** Dibuja las cajas, el sofá, la primera cena en vuestra casa. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Paso 3: un calendario con puntos de control
 

@@ -43,7 +43,7 @@ Você também pode enviar recados curtos para a Tela de Bloqueio ou a Tela de In
 | Como as mensagens chegam | Na tela da caixa, com um coração que gira | Num widget da Tela de Início ou da Tela de Bloqueio |
 | O que dá para enviar | Texto, fotos, desenhos, figurinhas | Desenhos, fotos numa tela de desenho, recados, humores, cutucadas |
 | Plataformas | App para iOS e Android | iPhone (iOS 18 ou superior) e Android |
-| Custo | Aparelho comprado à parte; o app é gratuito com compras opcionais dentro do app | Download gratuito; o Twoodle Pro libera o pareamento, US$ 3,99 por semana com 3 dias de teste grátis ou US$ 39,99 por ano, uma assinatura para os dois (preços da App Store dos EUA; no seu país podem variar) |
+| Custo | Aparelho comprado à parte; o app é gratuito com compras opcionais dentro do app | Download e pareamento grátis; Pro US$ 39,99/ano (7 dias de teste para novos assinantes elegíveis), para os dois |
 
 ## Quando o Lovebox é a melhor escolha
 
@@ -79,7 +79,7 @@ Sim. O Twoodle chegou ao Android em novembro de 2026, junto com o app para iPhon
 
 ### Quanto custa o Twoodle?
 
-O download é gratuito. O Twoodle Pro libera o pareamento por US$ 3,99 por semana com 3 dias de teste grátis, ou US$ 39,99 por ano, com uma assinatura valendo para os dois (preços da App Store dos EUA; no seu país podem variar).
+Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois.
 
 > **Experimente a versão sem caixa** Download gratuito. Uma assinatura do Twoodle Pro cobre os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

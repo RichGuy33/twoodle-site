@@ -61,7 +61,7 @@ La version la plus sous-estimée. Aucune occasion, un seul objet, une phrase : �
 
 Le port peut coûter plus que le contenu : regardez le tarif avant d'acheter. Si vous préférez une livraison directe depuis une boutique, voyez nos [idées de cadeaux à distance](https://twoodle.app/fr/guides/idees-cadeaux-couple-a-distance/).
 
-> **Envoyez quelque chose pendant que le colis voyage** Dans l'app iPhone, votre dessin apparaît dans le widget de l'écran d'accueil de votre partenaire. Téléchargement gratuit ; Twoodle Pro débloque l'appairage et un seul abonnement couvre les deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Envoyez quelque chose pendant que le colis voyage** Dans l'app iPhone, votre dessin apparaît dans le widget de l'écran d'accueil de votre partenaire. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Avant de scotcher : la check-list d'envoi
 

@@ -39,7 +39,7 @@ Cada um anota o que é fixo: trabalho, ceia, almoço do dia 25, viagem, culto ou
 
 Escolham os que vocês repetiriam no ano que vem, no mesmo sofá.
 
-> **Deixe um rabisco embaixo da árvore digital** No app para iPhone, o que você desenha aparece no widget da Tela de Início do seu amor. Download grátis; o Twoodle Pro libera o pareamento e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Deixe um rabisco embaixo da árvore digital** No app para iPhone, o que você desenha aparece no widget da Tela de Início do seu amor. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Presentes: olhe o calendário primeiro
 

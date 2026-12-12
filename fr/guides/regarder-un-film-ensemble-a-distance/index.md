@@ -45,7 +45,7 @@ La même fiche réserve à l'offre premium le chat vidéo, l'app iOS, des extras
 
 **La limite :** une fiche de boutique peut être en retard sur le produit, et elle ne promet pas que votre série, votre formule et votre appareil coopéreront. Prévoyez que chacun se connecte à son propre compte de streaming, et faites un essai de deux minutes avant. En gratuit, gardez un appel à part si vous voulez vous voir.
 
-> **Envoyez l'invitation en dessin** Un mini pot de pop-corn et une heure. Téléchargement gratuit ; Twoodle Pro active l'appairage, et un abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Envoyez l'invitation en dessin** Un mini pot de pop-corn et une heure. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## 3. Watch Together de Discord : pour les soirées YouTube
 

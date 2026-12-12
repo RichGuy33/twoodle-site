@@ -43,7 +43,7 @@ Du kannst außerdem kurze Notizen auf seinen oder ihren Sperrbildschirm oder Hom
 | Wie Nachrichten ankommen | Auf dem Bildschirm der Box, mit sich drehendem Herz | In einem Widget auf dem Home-Bildschirm oder Sperrbildschirm |
 | Was du schicken kannst | Text, Fotos, Zeichnungen, Sticker | Zeichnungen, Fotos auf einer Zeichenfläche, Notizen, Stimmungen, Anstupser |
 | Plattformen | App für iOS und Android | iPhone (ab iOS 18) und Android (seit November 2026) |
-| Kosten | Gerät separat zu kaufen; die App ist kostenlos mit optionalen In-App-Käufen | Kostenloser Download; Twoodle Pro schaltet das Koppeln frei, 3,99 US-Dollar pro Woche mit 3 Tagen kostenloser Testzeit oder 39,99 US-Dollar pro Jahr, ein Abo für euch beide (Preise aus dem US-App-Store; in deinem Land können sie abweichen) |
+| Kosten | Gerät separat zu kaufen; die App ist kostenlos mit optionalen In-App-Käufen | Download und Koppeln kostenlos; Pro 39,99 US-Dollar/Jahr (7 Tage Test für berechtigte Neuabonnenten), für beide |
 
 ## Wann Lovebox die bessere Wahl ist
 
@@ -71,7 +71,7 @@ Du vergleichst mehrere Apps? Dann schau in unseren [Überblick über die besten 
 
 ### Gibt es eine Lovebox-Alternative ohne Hardware?
 
-Ja. Twoodle ist eine iPhone-App, die Zeichnungen an das Home-Bildschirm-Widget deines Partners schickt, ohne dass ihr ein Gerät kaufen müsst. Der Download ist kostenlos; fürs Koppeln braucht ihr Twoodle Pro, das euch beide abdeckt.
+Ja. Twoodle ist eine iPhone-App, die Zeichnungen an das Home-Bildschirm-Widget deines Partners schickt, ohne dass ihr ein Gerät kaufen müsst. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide.
 
 ### Funktioniert Twoodle auch auf Android?
 

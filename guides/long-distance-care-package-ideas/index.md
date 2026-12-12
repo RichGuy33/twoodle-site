@@ -61,7 +61,7 @@ The underrated one. No occasion, one item, one sentence: "Saw this and it was ob
 
 Postage can cost more than the contents, so weigh the box idea against the shipping price first. If you'd rather order something sent straight from a shop, see our [long-distance gift ideas](https://twoodle.app/guides/long-distance-relationship-gift-ideas/).
 
-> **Send something while the box is in transit** In the iPhone app, your doodle shows up on your partner's Home Screen widget. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Send something while the box is in transit** In the iPhone app, your doodle shows up on your partner's Home Screen widget. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Before you tape it shut: shipping checklist
 

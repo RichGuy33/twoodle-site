@@ -61,7 +61,7 @@ Die unterschätzte Variante. Kein Anlass, ein Teil, ein Satz: »Gesehen und sofo
 
 Das Porto kann mehr kosten als der Inhalt, also schau vor dem Einkauf auf den Tarif. Wenn lieber direkt aus dem Shop geliefert werden soll, findest du hier [Geschenkideen für die Fernbeziehung](https://twoodle.app/de/ratgeber/geschenke-fernbeziehung/).
 
-> **Schick etwas, während das Paket unterwegs ist** In der iPhone-App erscheint deine Zeichnung im Home-Bildschirm-Widget. Kostenlos laden; Twoodle Pro schaltet die Kopplung frei, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Schick etwas, während das Paket unterwegs ist** In der iPhone-App erscheint deine Zeichnung im Home-Bildschirm-Widget. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Vor dem Zukleben: Versand-Checkliste
 

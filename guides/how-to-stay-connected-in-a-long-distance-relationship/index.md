@@ -74,7 +74,7 @@ Staying connected is easier when the distance has an end. See our [plan for clos
 
 ## Where Twoodle fits (and where it doesn't)
 
-Twoodle is not a messaging or video app. It's an iPhone app (iOS 18 or later) that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It covers the tiny daily signal. Twoodle is also available on Android. It's free to download, and Twoodle Pro unlocks pairing: $3.99 per week with a 3-day free trial, or $39.99 per year, covering both of you. For the rest of your toolkit, see our [best apps for long-distance relationships](https://twoodle.app/guides/best-long-distance-relationship-apps/).
+Twoodle is not a messaging or video app. It's an iPhone app (iOS 18 or later) that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It covers the tiny daily signal. Twoodle is also available on Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. For the rest of your toolkit, see our [best apps for long-distance relationships](https://twoodle.app/guides/best-long-distance-relationship-apps/).
 
 Want the practical kit behind this? Here are 14 [tools for long-distance relationships](https://twoodle.app/guides/long-distance-relationship-tools/).
 

@@ -37,7 +37,7 @@ Se você quer um jogo em dois minutos e sem preparação, comece com **Você pre
 
 Quer mais para uma noite inteira? Veja nossas [ideias de encontro à distância](https://twoodle.app/pt/guias/ideias-de-encontros-a-distancia/).
 
-> **Jogue os jogos de rabisco sem precisar de chamada** Baixe grátis para iPhone. O Twoodle Pro libera o pareamento; uma assinatura cobre vocês dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Jogue os jogos de rabisco sem precisar de chamada** Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Jogos para quando vocês não podem estar em chamada
 
@@ -52,7 +52,7 @@ Sem ideia do que desenhar? Nossa lista de [coisas para desenhar para o seu parce
 
 Nós fazemos o Twoodle, um app para iPhone que envia rabiscos para o widget da Tela de Início do seu par. Nos jogos 11 e 12, isso significa que a pessoa vê o desenho quando olha o celular, sem abrir app e sem esperar nada. Vocês também podem desenhar juntos ao vivo numa tela compartilhada dentro do app, útil para uma rodada rápida de Imagem e Ação sem chamada de vídeo.
 
-Limites honestos: os rabiscos chegam ao widget da Tela de Início, não à Tela de Bloqueio, e o Twoodle está disponível para iPhone (iOS 18 ou posterior) e Android. O download é grátis; o Twoodle Pro libera o pareamento por US$ 3,99 por semana (3 dias de teste) ou US$ 39,99 por ano, valendo para os dois. São preços da App Store dos EUA e podem variar no seu país, então confira na App Store. Você não precisa do Twoodle para nenhum outro jogo desta lista.
+Limites honestos: os rabiscos chegam ao widget da Tela de Início, não à Tela de Bloqueio, e o Twoodle está disponível para iPhone (iOS 18 ou posterior) e Android. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois. Você não precisa do Twoodle para nenhum outro jogo desta lista.
 
 ## Para o hábito pegar
 

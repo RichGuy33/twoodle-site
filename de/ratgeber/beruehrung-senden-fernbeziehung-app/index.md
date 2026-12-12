@@ -50,7 +50,7 @@ Diese Beschreibungen lassen eine Frage offen: Spürt dein Schatz etwas, wenn das
 
 Lies vor dem Installieren die Datenschutzangaben und neue Bewertungen und prüfe, ob es die App für eure beiden Handys gibt.
 
-> **Berührung ist nicht der einzige Weg** Twoodle kann keine Umarmung als Vibration verschicken. In der iPhone-App kann es aber deine gezeichnete Umarmung ins Home-Bildschirm-Widget deines Lieblingsmenschen legen. Kostenlos laden; Twoodle Pro schaltet das Koppeln frei, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Berührung ist nicht der einzige Weg** Twoodle kann keine Umarmung als Vibration verschicken. In der iPhone-App kann es aber deine gezeichnete Umarmung ins Home-Bildschirm-Widget deines Lieblingsmenschen legen. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Option 3: ein Armband, wenn es ans Handgelenk soll
 

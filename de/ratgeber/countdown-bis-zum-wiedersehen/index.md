@@ -27,7 +27,7 @@ Kurz gesagt: Nimm den Tag, an dem ihr euch das nächste Mal im selben Raum seht,
 8. **Ein Serienfinale für zwei.** Fangt eine Serie an und hebt die letzte Folge für den Besuch auf.
 9. **Ein Packlisten-Countdown.** In der Woche davor schickt die Person, die reist, jeden Tag ein Foto der Packliste. Das ist erstaunlich romantisch.
 
-> **Hol dir die Zahl dorthin, wo du hinschaust** Kostenloser Download für das iPhone. Twoodle Pro schaltet das Koppeln frei; ein Abo deckt euch beide ab. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Hol dir die Zahl dorthin, wo du hinschaust** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Damit der Countdown nicht zur traurigen Uhr wird
 
@@ -51,7 +51,7 @@ Ein guter Countdown endet in etwas Konkretem. Schreibt drei Dinge auf: das eine,
 
 ## Brauchst du dafür Twoodle?
 
-Nein. Eine Kalender-Erinnerung erledigt den Kern kostenlos. Wir haben die wichtigen Termine und Widgets in Twoodle gebaut, damit der Countdown neben den Zeichnungen, Stimmungen und Notizen steht, die ihr ohnehin schickt. Der Download ist kostenlos; Twoodle Pro schaltet das Koppeln frei, für 3,99 US-Dollar pro Woche (3 Tage Testzeit) oder 39,99 US-Dollar pro Jahr, ein Abo für euch beide (Preise aus dem US-App-Store; in deinem Land können sie abweichen). Prüf die aktuellen Preise im App Store.
+Nein. Eine Kalender-Erinnerung erledigt den Kern kostenlos. Wir haben die wichtigen Termine und Widgets in Twoodle gebaut, damit der Countdown neben den Zeichnungen, Stimmungen und Notizen steht, die ihr ohnehin schickt. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Prüf die aktuellen Preise im App Store.
 
 Mehr drumherum findest du in [wie ihr in der Fernbeziehung verbunden bleibt](https://twoodle.app/de/ratgeber/verbunden-bleiben-fernbeziehung/) und im Ratgeber zum [Umgang mit Zeitzonen](https://twoodle.app/de/ratgeber/fernbeziehung-zeitverschiebung/).
 

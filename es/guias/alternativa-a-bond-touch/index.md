@@ -45,7 +45,7 @@ Dibujas sobre una foto o un lienzo en blanco, envías y, en el iPhone, el dibujo
 
 También tiene notas de amor en la pantalla bloqueada o de inicio, un contador de días juntos en la pantalla bloqueada, estados de ánimo, toquecitos virtuales dentro de la app y un lienzo compartido para dibujar a la vez. Los dibujos van solo al widget de la pantalla de inicio, no a la bloqueada. La app de iPhone necesita iOS 18 o posterior y Twoodle también está en Android; revisa las fichas de las tiendas antes de emparejar dos sistemas distintos. En la App Store puedes ver en qué idiomas está disponible.
 
-La descarga es gratis. Twoodle Pro desbloquea el emparejamiento: 3,99 US$ a la semana con 3 días de prueba, o 39,99 US$ al año, y una suscripción vale para los dos (precios de la App Store de EE. UU.; pueden variar en tu país).
+La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos.
 
 > **Sin pulsera y sin envíos** Envía un dibujo al widget de la pantalla de inicio de tu pareja. Descarga gratis. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
@@ -56,7 +56,7 @@ La descarga es gratis. Twoodle Pro desbloquea el emparejamiento: 3,99 US$ a la s
 | Qué necesitáis | Una pulsera y un móvil cada uno | Apple Watch | Un móvil cada uno |
 | Qué llega | Luz y vibración | Toques en el reloj | Dibujos, notas, ánimos, toquecitos |
 | Aparato | 89 US$ de lista por pulsera | Nada si ya tenéis los relojes | Nada |
-| Suscripción | La página de la pulsera no la menciona | Sí, tras la prueba | Pro para emparejar; una para ambos |
+| Suscripción | La página de la pulsera no la menciona | Sí, tras la prueba | Descarga y emparejamiento gratis; Pro 39,99 USD/año (7 días de prueba para nuevos suscriptores elegibles), para los dos |
 
 ## Cuándo es mejor la pulsera Bond Touch
 

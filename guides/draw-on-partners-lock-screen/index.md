@@ -41,7 +41,7 @@ That's it. No cables, no boxes in the mail, no "have you tried turning your rela
 
 Download [Twoodle from the App Store](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881). There's no sign-up form, because the app creates an account for you automatically. One of you creates a pair and shares the invite code, and the other enters it.
 
-Pairing is part of Twoodle Pro, and one subscription covers both of you. You only pay once for the two of you.
+Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. You only pay once for the two of you.
 
 ### 2. Put the widget on your Home Screen
 
@@ -71,7 +71,7 @@ When you're done, save it to your gallery or send it to their widget. Expect at 
 
 The Love Note widget can live on your Lock Screen or Home Screen. The Days Together widget sits on the Lock Screen and counts your days as a couple, which is a sneaky-sweet way to remember how long it's been. Here's [how to set up a days-together counter on your Lock Screen](https://twoodle.app/guides/days-together-lock-screen-counter/).
 
-> **Go send your person a potato dog** Free to download. Twoodle Pro unlocks pairing for both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Go send your person a potato dog** Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## What shows up where
 
@@ -89,7 +89,7 @@ Here's the part that trips people up. Doodles go to the Home Screen. The Lock Sc
 
 - **It isn't instant.** iOS decides when a widget redraws, so there can be a short delay after your partner sends something. Not a bug, just iPhones being iPhones.
 - **Android is new.** Twoodle launched on Android in November 2026, but these steps are for the iPhone app. If one of you is on iPhone and the other on Android, check the store listings to confirm pairing between the two is supported before you both commit.
-- **Pairing needs Twoodle Pro.** It's $3.99/week with a 3-day free trial, or $39.99/year, and it covers both of you.
+- **Doodles need Twoodle Pro.** It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country).
 
 ## Other apps that do something similar
 

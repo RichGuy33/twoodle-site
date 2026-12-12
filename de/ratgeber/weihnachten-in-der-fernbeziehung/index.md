@@ -39,7 +39,7 @@ Jeder notiert, was feststeht: Arbeit, Familienessen, Fahrten, Gottesdienst, Schl
 
 Nehmt die, die ihr nächstes Jahr wiederholen würdet, auf demselben Sofa.
 
-> **Eine Kritzelei unter den digitalen Baum legen** In der iPhone-App erscheint deine Zeichnung im Home-Bildschirm-Widget deines Lieblingsmenschen. Kostenlos laden; Twoodle Pro schaltet die Kopplung frei, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Eine Kritzelei unter den digitalen Baum legen** In der iPhone-App erscheint deine Zeichnung im Home-Bildschirm-Widget deines Lieblingsmenschen. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Geschenke: erst auf den Kalender schauen
 

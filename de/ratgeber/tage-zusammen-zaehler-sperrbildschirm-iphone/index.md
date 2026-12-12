@@ -44,7 +44,7 @@ Lieber ein Countdown bis zu einem Besuch? Lies [9 Wege, die Tage bis zum Wieders
 
 Du baust ein ganzes Fernbeziehungs-Setup auf, nicht nur ein Widget? Dann lies unseren Ratgeber zu den [besten Apps für Fernbeziehungen](https://twoodle.app/de/ratgeber/beste-apps-fernbeziehung/).
 
-> **Zähler und Zeichnungen in einem?** Kostenlos fürs iPhone laden. Twoodle Pro schaltet das Koppeln frei; ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Zähler und Zeichnungen in einem?** Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Wann ein einfacherer Zähler die bessere Wahl ist
 

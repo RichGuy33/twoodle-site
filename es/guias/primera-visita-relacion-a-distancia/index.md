@@ -30,7 +30,7 @@ Planea **tres cosas**: la logística (fechas, dinero, documentos), un itinerario
 | Espacio para estar a solas | Si se alojan juntos, acuerden que una hora a solas no es un rechazo. |
 | Trabajo y tareas | Di qué tienes que hacer durante la visita, para que nadie se sienta ignorado. |
 
-> **Envía un dibujo de «nos vemos pronto»** Dibuja tu maleta, tu avión o la primera comida juntos. Descarga gratuita; Twoodle Pro desbloquea el emparejamiento y una suscripción cubre a los dos. Precios de la App Store de EE. UU., pueden variar en tu país. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Envía un dibujo de «nos vemos pronto»** Dibuja tu maleta, tu avión o la primera comida juntos. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. Precios de la App Store de EE. UU., pueden variar en tu país. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## La primera hora: sin ninguna misión
 

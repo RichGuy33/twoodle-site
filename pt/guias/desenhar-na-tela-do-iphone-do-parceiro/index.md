@@ -43,7 +43,7 @@ Só isso. Sem cabos, sem caixa chegando pelo correio, sem “já tentou desligar
 
 Baixe o [Twoodle na App Store](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881). Não há formulário de cadastro, porque o app cria uma conta para você automaticamente. Um de vocês cria o par e compartilha o código de convite, e o outro o digita.
 
-O pareamento faz parte do Twoodle Pro, e uma assinatura cobre os dois. Vocês pagam uma vez só pelos dois.
+Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. Vocês pagam uma vez só pelos dois.
 
 ### 2. Coloque o widget na Tela de Início
 
@@ -73,7 +73,7 @@ Quando terminarem, salvem na galeria ou enviem para o widget dele ou dela. Esper
 
 O widget Recado de amor pode ficar na Tela de Bloqueio ou na Tela de Início. O widget Dias Juntos fica na Tela de Bloqueio e conta os seus dias como casal, um jeito discreto e fofo de lembrar há quanto tempo vocês estão juntos. Veja [como configurar um contador de dias juntos na Tela de Bloqueio](https://twoodle.app/pt/guias/contador-de-dias-juntos-tela-de-bloqueio-iphone/).
 
-> **Vá mandar um cachorro-batata para o seu amor** Download gratuito. O Twoodle Pro libera o pareamento para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Vá mandar um cachorro-batata para o seu amor** Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## O que aparece onde
 
@@ -91,7 +91,7 @@ Essa é a parte que confunde muita gente. Os desenhos vão para a Tela de Iníci
 
 - **Não é instantâneo.** O iOS decide quando um widget é atualizado, então pode haver um pequeno atraso depois que seu parceiro envia algo. Não é um bug, é só o iPhone sendo iPhone.
 - **Este guia descreve o app para iPhone.** O Twoodle chegou ao Android em novembro de 2026; se o seu parceiro usa Android, confiram nas páginas das lojas se o pareamento entre um iPhone e um Android é compatível antes de os dois pagarem.
-- **O pareamento exige o Twoodle Pro.** São US$ 3,99 por semana com 3 dias de teste grátis, ou US$ 39,99 por ano, valendo para os dois (preços da App Store dos EUA; no seu país podem variar).
+- **Os desenhos exigem o Twoodle Pro.** Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país).
 
 ## Outros apps que fazem algo parecido
 

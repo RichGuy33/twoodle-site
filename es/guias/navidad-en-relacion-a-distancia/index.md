@@ -39,7 +39,7 @@ Cada uno apunta lo fijo: turnos, cenas familiares, viajes, misa, sueño. Lo que 
 
 Elegid los que repetiríais el año que viene, esta vez en el mismo sofá.
 
-> **Deja un garabato bajo su árbol digital** En la app de iPhone, lo que dibujas aparece en el widget de la pantalla de inicio de tu pareja. Descarga gratis; Twoodle Pro desbloquea el emparejamiento y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Deja un garabato bajo su árbol digital** En la app de iPhone, lo que dibujas aparece en el widget de la pantalla de inicio de tu pareja. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Regalos: primero mira el calendario
 

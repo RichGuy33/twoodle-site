@@ -90,7 +90,7 @@ Se vocês estão longe, junte os bilhetes a [uma rotina para manter a conexão](
 
 ## Onde o Twoodle entra (e onde não)
 
-O Twoodle é um app para casais, no iPhone (iOS 18 ou posterior) e também no Android. No iPhone, envia desenhos para o widget da Tela de Início e tem widgets de Tela Bloqueada para recados e dias juntos. Não é app de mensagens, e desenhos não vão para a Tela Bloqueada. É grátis para baixar; o Twoodle Pro libera o pareamento por US$ 3,99 por semana com 3 dias de teste ou US$ 39,99 por ano, para os dois (preços dos EUA, podem variar). Veja os idiomas disponíveis na App Store. Compare em [melhores apps de widgets para casais](https://twoodle.app/pt/guias/melhores-apps-de-widgets-para-casais/).
+O Twoodle é um app para casais, no iPhone (iOS 18 ou posterior) e também no Android. No iPhone, envia desenhos para o widget da Tela de Início e tem widgets de Tela Bloqueada para recados e dias juntos. Não é app de mensagens, e desenhos não vão para a Tela Bloqueada. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois. Veja os idiomas disponíveis na App Store. Compare em [melhores apps de widgets para casais](https://twoodle.app/pt/guias/melhores-apps-de-widgets-para-casais/).
 
 ## Perguntas frequentes
 
@@ -108,7 +108,7 @@ Com o Twoodle, o widget Love Note pode ficar na Tela Bloqueada ou de Início. O 
 
 ### O Twoodle é pago?
 
-É grátis para baixar. O Twoodle Pro libera o pareamento: US$ 3,99 por semana com 3 dias de teste ou US$ 39,99 por ano (preços dos EUA), e vale para os dois.
+Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois.
 
 > **Mande um hoje à noite** Grátis para baixar. Uma assinatura Twoodle Pro vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

@@ -90,7 +90,7 @@ Seid ihr getrennt, kombiniert die Zettel mit [einer Routine, um verbunden zu ble
 
 ## Wo Twoodle passt (und wo nicht)
 
-Twoodle ist eine App für Paare, fürs iPhone (ab iOS 18) und auch für Android. Auf dem iPhone sendet sie Zeichnungen ins Home-Bildschirm-Widget und hat Sperrbildschirm-Widgets für Notizen und gemeinsame Tage. Sie ist kein Messenger, und Zeichnungen gehen nicht auf den Sperrbildschirm. Der Download ist kostenlos; Twoodle Pro schaltet das Koppeln frei: 3,99 US-$ pro Woche mit 3 Tagen Testphase oder 39,99 US-$ im Jahr, für beide (US-Preise, abweichend möglich). Welche Sprachen es gibt, steht im App Store. Zum Vergleich: [die besten Paar-Widget-Apps](https://twoodle.app/de/ratgeber/beste-paar-apps-mit-widgets-iphone/).
+Twoodle ist eine App für Paare, fürs iPhone (ab iOS 18) und auch für Android. Auf dem iPhone sendet sie Zeichnungen ins Home-Bildschirm-Widget und hat Sperrbildschirm-Widgets für Notizen und gemeinsame Tage. Sie ist kein Messenger, und Zeichnungen gehen nicht auf den Sperrbildschirm. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Welche Sprachen es gibt, steht im App Store. Zum Vergleich: [die besten Paar-Widget-Apps](https://twoodle.app/de/ratgeber/beste-paar-apps-mit-widgets-iphone/).
 
 ## Häufige Fragen
 
@@ -108,7 +108,7 @@ Mit Twoodle kann das Love-Note-Widget auf Sperr- oder Home-Bildschirm liegen. Di
 
 ### Kostet Twoodle etwas?
 
-Der Download ist kostenlos. Twoodle Pro schaltet das Koppeln frei: 3,99 US-$ pro Woche mit 3 Tagen Testphase oder 39,99 US-$ im Jahr (US-Preise), für beide.
+Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide.
 
 > **Schick heute Abend eine** Kostenlos laden. Ein Twoodle-Pro-Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

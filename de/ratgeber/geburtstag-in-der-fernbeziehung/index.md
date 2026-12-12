@@ -39,7 +39,7 @@ Dann den Anruf in beiden Zeiten festhalten: „21 Uhr bei dir, 15 Uhr bei mir“
 
 Dir fehlen die Worte? Nimm eine unserer [kurzen Liebesbotschaften](https://twoodle.app/de/ratgeber/kurze-liebesbotschaften-partner/) als Start und mach sie zu deiner.
 
-> **Zeichne eine Torte** In der iPhone-App erscheint dein Doodle im Home-Bildschirm-Widget deines Lieblingsmenschen. Gratis laden; Twoodle Pro schaltet das Koppeln frei, ein Abo gilt für beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Zeichne eine Torte** In der iPhone-App erscheint dein Doodle im Home-Bildschirm-Widget deines Lieblingsmenschen. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Moment 2: der Anruf (ein Ritual reicht)
 

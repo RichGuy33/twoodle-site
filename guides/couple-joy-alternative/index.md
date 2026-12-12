@@ -49,7 +49,7 @@ One honest detail: doodles land on the Home Screen widget, not the Lock Screen. 
 | Drawing | Mentioned in its stories and games, per version notes | Central: draw and send, or draw live together |
 | Widgets | Yes | Home Screen doodle widget; Lock Screen Love Note and Days Together |
 | Platforms | iPhone (iOS 16.4 or later per listing) | iPhone (iOS 18 or later) and Android |
-| Price | Free with in-app purchases (Premium tiers; see listing for your region) | Free to download; Pro is $3.99/week with a 3-day trial or $39.99/year, for both partners |
+| Price | Free with in-app purchases (Premium tiers; see listing for your region) | Free to download and pair; Pro $39.99/year (7-day trial for eligible new subscribers), for both partners |
 
 ## When Couple Joy is the better pick
 
@@ -75,7 +75,7 @@ No. It's about doodles, notes, moods and widgets.
 
 ### How much does Twoodle cost?
 
-Free to download. Twoodle Pro unlocks pairing: $3.99 per week with a 3-day trial, or $39.99 per year, covering both partners. Check the App Store page for current prices.
+It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Check the App Store page for current prices.
 
 Comparing more than two apps? See our [roundup of the best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/), or our take on a [Lovebox alternative with no hardware](https://twoodle.app/guides/lovebox-alternative-app/).
 

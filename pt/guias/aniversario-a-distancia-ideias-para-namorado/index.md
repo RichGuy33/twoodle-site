@@ -39,7 +39,7 @@ Depois, marque a ligação nos dois horários: “21h aí, 17h aqui”. Nosso [g
 
 Travou? Pegue um dos nossos [bilhetinhos de amor curtos](https://twoodle.app/pt/guias/bilhetinhos-de-amor-curtos/) como ponto de partida e deixe com a sua cara.
 
-> **Desenhe um bolo** No app de iPhone, seu doodle aparece no widget da Tela de Início do seu amor. Download grátis; o Twoodle Pro libera o pareamento e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Desenhe um bolo** No app de iPhone, seu doodle aparece no widget da Tela de Início do seu amor. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Momento 2: a ligação (escolha um ritual)
 

@@ -45,7 +45,7 @@ Você desenha numa foto ou numa tela em branco, envia e, no iPhone, o desenho ap
 
 Tem ainda recadinhos na Tela Bloqueada ou de Início, contador de dias juntos na Tela Bloqueada, humor, cutucadas virtuais no app e uma tela compartilhada pra desenhar juntos. Os desenhos vão só para o widget da Tela de Início, não para a Tela Bloqueada. O app de iPhone exige iOS 18 ou posterior e o Twoodle também está no Android; confira as lojas antes de parear dois sistemas diferentes. Na App Store dá pra ver os idiomas disponíveis.
 
-É grátis para baixar. O Twoodle Pro libera o pareamento: US$ 3,99 por semana com 3 dias de teste ou US$ 39,99 por ano, e uma assinatura vale para os dois (preços da App Store dos EUA; podem variar no seu país).
+Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois.
 
 > **Sem pulseira e sem frete** Mande um desenho para o widget da Tela de Início do seu amor. Grátis para baixar. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
@@ -56,7 +56,7 @@ Tem ainda recadinhos na Tela Bloqueada ou de Início, contador de dias juntos na
 | O que precisa | Uma pulseira e um celular cada | Apple Watch | Um celular cada |
 | O que chega | Luz e vibração | Toques no relógio | Desenhos, recados, humor, cutucadas |
 | Aparelho | US$ 89 de tabela por pulseira | Nada, se já têm os relógios | Nada |
-| Assinatura | A página da pulseira não menciona | Sim, após o teste | Pro para parear; uma vale para os dois |
+| Assinatura | A página da pulseira não menciona | Sim, após o teste | Download e pareamento grátis; Pro US$ 39,99/ano (7 dias de teste para novos assinantes elegíveis), para os dois |
 
 ## Quando a pulseira Bond Touch é melhor
 

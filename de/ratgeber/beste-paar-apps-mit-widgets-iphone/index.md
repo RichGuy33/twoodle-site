@@ -26,7 +26,7 @@ Hier also die Kurzfassung. Willst du einen Zähler, nimm eine Zähler-App. Wills
 | [CoupleLink](https://apps.apple.com/us/app/id1606367028) | Tagebuch, Kalender, Stimmung und ein gemeinsames Haustier | Home-Bildschirm | Gratis mit 7 Tagen Test; Premium ab 2,99 USD/Monat |
 | [Loveya](https://apps.apple.com/us/app/id6758742897) | Sechs Widget-Arten auf Home- und Sperrbildschirm | Home- und Sperrbildschirm | Gratis; Premium 9,99 USD/Monat oder 29,99 USD/Jahr |
 | [iFeely](https://apps.apple.com/app/6757633184) | Stimmung, Entfernung und Schritt-Duelle | Home- und Sperrbildschirm | Gratis; Premium 4,99 USD/Monat oder 39,99 USD/Jahr |
-| Twoodle | Doodles auf dem Home-Bildschirm-Widget deines Partners | Doodles auf dem Home-Bildschirm; Notizen und Zähler auf dem Sperrbildschirm | Gratis; Pro 3,99 USD/Woche (3 Tage Test) oder 39,99 USD/Jahr |
+| Twoodle | Doodles auf dem Home-Bildschirm-Widget deines Partners | Doodles auf dem Home-Bildschirm; Notizen und Zähler auf dem Sperrbildschirm | Download und Koppeln kostenlos; Pro 39,99 US-Dollar/Jahr (7 Tage Test für berechtigte Neuabonnenten), für beide |
 
 Das sind Preise aus dem US App Store, in deinem Land können sie abweichen.
 

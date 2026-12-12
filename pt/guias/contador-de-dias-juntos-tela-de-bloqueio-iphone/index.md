@@ -44,7 +44,7 @@ Prefere uma contagem regressiva até uma visita? Veja [9 jeitos de contar os dia
 
 Montando um esquema completo para a distância, e não só um widget? Veja nosso guia dos [melhores apps para relacionamento à distância](https://twoodle.app/pt/guias/melhores-apps-relacionamento-a-distancia/).
 
-> **Quer o contador e os rabiscos?** Download grátis para iPhone. O Twoodle Pro libera o pareamento; uma assinatura cobre vocês dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Quer o contador e os rabiscos?** Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Quando um contador mais simples é a melhor escolha
 

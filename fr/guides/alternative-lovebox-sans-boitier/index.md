@@ -43,7 +43,7 @@ Vous pouvez aussi envoyer de courts mots sur son écran verrouillé ou son écra
 | Comment arrivent les messages | Sur l'écran de la boîte, avec un cœur qui tourne | Sur un widget de l'écran d'accueil ou de l'écran verrouillé |
 | Ce que vous pouvez envoyer | Texte, photos, dessins, stickers | Dessins, photos sur une toile, mots, humeurs, nudges |
 | Plateformes | App pour iOS et Android | iPhone (iOS 18 ou version ultérieure) et Android |
-| Coût | Appareil acheté séparément ; l'app est gratuite avec achats intégrés facultatifs | Téléchargement gratuit ; Twoodle Pro active l'appairage, 3,99 $ US par semaine avec 3 jours d'essai gratuit ou 39,99 $ US par an, un seul abonnement pour vous deux |
+| Coût | Appareil acheté séparément ; l'app est gratuite avec achats intégrés facultatifs | Téléchargement et association gratuits ; Pro 39,99 $ US/an (7 jours d'essai pour les nouveaux abonnés éligibles), pour les deux |
 
 Tarifs de l'App Store américain ; ils peuvent varier selon votre pays. Vérifiez dans l'App Store les langues dans lesquelles l'app est disponible.
 
@@ -75,7 +75,7 @@ Oui. Twoodle est une app (iPhone avec iOS 18 ou version ultérieure, et Android)
 Twoodle fonctionne-t-il sur Android ?
 Oui. Twoodle est arrivé sur Android en novembre 2026, à côté de l'app iPhone (qui demande iOS 18 ou version ultérieure). Consultez la fiche Google Play pour connaître la configuration requise et les fonctions sur Android, qui peuvent différer de celles de l'app iPhone. Lovebox propose aussi une app pour iOS et Android.
 Combien coûte Twoodle comparé à Lovebox ?
-Le téléchargement de Twoodle est gratuit ; Twoodle Pro active l'appairage pour 3,99 $ US par semaine avec 3 jours d'essai gratuit, ou 39,99 $ US par an, un seul abonnement pour vous deux (tarifs de l'App Store américain ; ils peuvent varier selon votre pays). Lovebox est un appareil acheté séparément, avec une app gratuite et des achats intégrés facultatifs.
+Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Lovebox est un appareil acheté séparément, avec une app gratuite et des achats intégrés facultatifs.
 
 De la chaleur à distance, sans carton d'expédition
 Dessins, mots, humeurs et jours ensemble dans une app iPhone pour deux.

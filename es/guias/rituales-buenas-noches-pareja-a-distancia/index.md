@@ -25,7 +25,7 @@ Un buen ritual de buenas noches a distancia es corto, igual cada noche y no exig
 2. **«Lo mejor y lo peor» en una línea.** Lo mejor de tu día y lo peor, una frase cada uno. Os mantiene en la vida real del otro, no solo en el resumen de momentos bonitos.
 3. **Un garabato en vez de un texto.** Un dibujo malísimo de tu lámpara, de tu cena o de tu cara de sueño. Nadie tiene que contestar y nadie tiene que encontrar las palabras. ¿Sin ideas? Nuestra lista de [cosas que dibujar para tu pareja](https://twoodle.app/es/guias/que-dibujar-para-tu-pareja/) tiene de sobra.
 
-> **Unas buenas noches que llegan a su pantalla de inicio** Gratis para descargar en iPhone. Twoodle Pro desbloquea la conexión de pareja; una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Unas buenas noches que llegan a su pantalla de inicio** Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Cuando no coincidís en horario
 
@@ -50,7 +50,7 @@ En las noches en que extrañar pega más fuerte de lo normal, mira nuestra guía
 
 Hacemos Twoodle, una app para iPhone para parejas que envía garabatos al widget de la pantalla de inicio de tu pareja. Para un ritual de buenas noches, significa que dibujas algo pequeño y tu pareja lo ve en su pantalla de inicio la próxima vez que mire el móvil, sin abrir ninguna app y sin presión para responder. Puedes combinarlo con el widget de Nota de amor para un mensaje corto, y el widget de Días juntos mantiene vuestra cuenta en la pantalla de bloqueo.
 
-Límites, con sinceridad: los garabatos aparecen en el widget de la pantalla de inicio de la app para iPhone, no en la de bloqueo, y Twoodle está disponible para iPhone (iOS 18 o posterior) y Android (esto describe la app para iPhone). Es gratis para descargar; Twoodle Pro desbloquea la conexión de pareja por 3,99 USD a la semana (con 3 días de prueba) o 39,99 USD al año, y cubre a los dos. Son precios de la App Store de EE. UU. y pueden variar en tu país, así que míralo en la App Store. Todos los rituales de arriba funcionan también sin la app: una nota de voz y una última frase compartida son gratis en cualquier app de mensajería.
+Límites, con sinceridad: los garabatos aparecen en el widget de la pantalla de inicio de la app para iPhone, no en la de bloqueo, y Twoodle está disponible para iPhone (iOS 18 o posterior) y Android (esto describe la app para iPhone). La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. Todos los rituales de arriba funcionan también sin la app: una nota de voz y una última frase compartida son gratis en cualquier app de mensajería.
 
 ## Preguntas frecuentes
 

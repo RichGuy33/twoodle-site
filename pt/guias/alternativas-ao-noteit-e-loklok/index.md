@@ -52,7 +52,7 @@ Dois limites honestos: os rabiscos chegam ao widget da Tela de Início, não à 
 - **Você quer incluir amigos.** As fichas do bff e do Love Drawing mencionam amigos. O Twoodle é feito para dois.
 - **Seu celular tem um iOS mais antigo.** O app para iPhone do Twoodle exige iOS 18 ou posterior; as fichas no estilo noteit que lemos pedem iOS 13 ou 15.
 - **Você gosta de sequências.** O bff widget tem. O Twoodle não tem sequências.
-- **Você quer uma opção vitalícia.** A ficha do Love Drawing mostra uma. O Twoodle Pro é semanal ou anual.
+- **Você quer uma opção vitalícia.** A ficha do Love Drawing mostra uma. O Twoodle Pro é anual.
 
 ## Quando o Twoodle é a melhor escolha
 
@@ -68,7 +68,7 @@ Dois limites honestos: os rabiscos chegam ao widget da Tela de Início, não à 
 | Widgets da Tela de Bloqueio | Não aparecem nas fichas que lemos | Recado de amor, Dias juntos e Distância opcional |
 | Voltado para | Amigos e casais, conforme o app | Casais |
 | Plataformas | iPhone (as duas fichas menores também citam iPad); não verificamos o Android | iPhone (iOS 18 ou posterior) e Android |
-| Preço | Grátis com compras no app; varia conforme o app | Download grátis; Pro US$ 3,99/semana (3 dias de teste) ou US$ 39,99/ano, para os dois (preços da App Store dos EUA, podem variar no seu país) |
+| Preço | Grátis com compras no app; varia conforme o app | Download e pareamento grátis; Pro US$ 39,99/ano (7 dias de teste para novos assinantes elegíveis), para os dois |
 
 Comparando mais apps? Veja os [melhores apps de widgets para casais no iPhone](https://twoodle.app/pt/guias/melhores-apps-de-widgets-para-casais/), nosso guia de [alternativas ao Couple Joy](https://twoodle.app/pt/guias/alternativa-ao-couple-joy/) ou a [alternativa ao Lovebox sem aparelho](https://twoodle.app/pt/guias/alternativa-ao-lovebox/).
 
@@ -86,7 +86,7 @@ Sim. O Twoodle chegou ao Android em novembro de 2026, junto com o app para iPhon
 
 ### Quanto custa o Twoodle Pro?
 
-US$ 3,99 por semana com 3 dias de teste grátis, ou US$ 39,99 por ano, cobrindo os dois. São preços da App Store dos EUA e podem variar no seu país; confira na página da App Store.
+Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, por US$ 39,99 ao ano (7 dias de teste grátis para novos assinantes elegíveis; preço da App Store dos EUA, pode variar no seu país). Uma assinatura vale para os dois. Confira na página da App Store.
 
 > **Envie o seu primeiro rabisco** Boneco palito é aceito sem problema. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

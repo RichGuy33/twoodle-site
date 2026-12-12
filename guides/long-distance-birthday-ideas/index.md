@@ -39,7 +39,7 @@ Then book the call in both time zones. "7pm yours, 1pm mine." Our [time zone gui
 
 Stuck on wording? Borrow a starting point from our [short love notes](https://twoodle.app/guides/short-love-notes-for-your-partner/), then make it yours.
 
-> **Draw them a cake** In the iPhone app, your doodle shows up on your partner's Home Screen widget. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Draw them a cake** In the iPhone app, your doodle shows up on your partner's Home Screen widget. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Moment 2: the call (pick one ritual)
 

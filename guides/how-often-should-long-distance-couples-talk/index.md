@@ -25,7 +25,7 @@ Nobody can hand you a universal frequency, and anyone who does is guessing. What
 
 If you want the longer version of that structure, [how to stay connected in a long-distance relationship](https://twoodle.app/guides/how-to-stay-connected-in-a-long-distance-relationship/) goes layer by layer. And if silence makes you anxious, [this guide on jealousy and trust apart](https://twoodle.app/guides/long-distance-relationship-jealousy-trust/) may help.
 
-> **Keep the daily signal effortless** Free to download for iPhone. Twoodle Pro unlocks pairing; one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Keep the daily signal effortless** Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Work out your own number in 10 minutes
 
@@ -71,7 +71,7 @@ If the problem is less "how often" and more "I miss them right now," see [what h
 
 ## Where Twoodle fits (and where it doesn't)
 
-We make Twoodle, an iPhone app that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It's built for the daily signal, not the long call. It does not replace talking, and you don't need it to do any of this: a text works fine. Twoodle is available for iPhone (iOS 18 or later) and Android, and it's free to download; Twoodle Pro unlocks pairing at $3.99 per week (3-day trial) or $39.99 per year, one subscription covering both partners. Check the App Store for current pricing.
+We make Twoodle, an iPhone app that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It's built for the daily signal, not the long call. It does not replace talking, and you don't need it to do any of this: a text works fine. Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Check the App Store for current pricing.
 
 For ideas on what to say when you do talk, try [30 long-distance relationship questions](https://twoodle.app/guides/long-distance-relationship-questions/).
 

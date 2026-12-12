@@ -25,7 +25,7 @@ A good long-distance goodnight routine is short, the same every night, and doesn
 2. **One-line "best and worst."** Best part of your day, worst part, in one sentence each. It keeps you in each other's real life, not just the highlight reel.
 3. **A doodle instead of a text.** A bad drawing of your lamp, your dinner, a sleepy face. Nobody has to reply, and nobody has to find the words. Out of ideas? Our list of [things to doodle for your partner](https://twoodle.app/guides/things-to-doodle-for-your-partner/) has plenty.
 
-> **A goodnight that lands on their Home Screen** Free to download for iPhone. Twoodle Pro unlocks pairing; one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **A goodnight that lands on their Home Screen** Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## When your time zones don't overlap
 
@@ -52,7 +52,7 @@ On the nights when missing them hits harder than usual, see our guide to [what h
 
 We make Twoodle, an iPhone app for couples that sends doodles to your partner's Home Screen widget. For a goodnight ritual that means you draw something small and your partner sees it on their Home Screen the next time they look at their phone, with no app to open and no pressure to answer. You can pair it with a Love Note widget for a short message, and the Days Together widget keeps your count on the Lock Screen.
 
-Honest limits: doodles appear on the Home Screen widget, not the Lock Screen, and Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download; Twoodle Pro unlocks pairing at $3.99 per week (3-day trial) or $39.99 per year, covering both partners. These are US App Store prices and may vary in your country, so check the App Store. Every ritual above works without the app too: a voice note and a shared last line are free in any messaging app.
+Honest limits: doodles appear on the Home Screen widget, not the Lock Screen, and Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. These are US App Store prices and may vary in your country, so check the App Store. Every ritual above works without the app too: a voice note and a shared last line are free in any messaging app.
 
 ## FAQ
 

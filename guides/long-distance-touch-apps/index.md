@@ -50,7 +50,7 @@ Notice the question those descriptions raise: does your partner feel it if their
 
 Before installing, read the listing's privacy section and recent reviews, and check that it exists for both of your phones.
 
-> **A touch isn't the only way to say it** Twoodle can't buzz a hug into anyone. In the iPhone app, it can put your doodle of one on your partner's Home Screen widget. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **A touch isn't the only way to say it** Twoodle can't buzz a hug into anyone. In the iPhone app, it can put your doodle of one on your partner's Home Screen widget. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Option 3: a bracelet, if the wrist matters
 

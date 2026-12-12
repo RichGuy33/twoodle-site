@@ -47,7 +47,7 @@ Les meilleurs jeux à faire par téléphone n'ont besoin que de vos voix. Fatigu
 4. **Le bruit mystère.** Faites du bruit avec un objet près de vous : une fermeture éclair, un pot d'épices, un très vieux tiroir. Trois essais pour deviner.
 5. **Le pire résumé.** Racontez un film ou une série le plus mal possible, sans mentir. « Un homme refuse de demander son chemin pendant tout le film. » À l'autre de trouver le titre.
 
-> **Une petite attention après avoir raccroché** Envoyez un dessin sur le widget de l'écran d'accueil de votre moitié. Téléchargement gratuit ; Twoodle Pro débloque le jumelage, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Une petite attention après avoir raccroché** Envoyez un dessin sur le widget de l'écran d'accueil de votre moitié. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Les jeux qui rapprochent
 

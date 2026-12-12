@@ -61,7 +61,7 @@ A mais subestimada. Sem data, um item só e uma frase: «Vi isso e era clarament
 
 O frete pode sair mais caro que o conteúdo, então consulte o preço antes de comprar. Se preferir mandar direto de uma loja, veja nossas [ideias de presentes à distância](https://twoodle.app/pt/guias/presentes-para-namoro-a-distancia/).
 
-> **Mande algo enquanto a caixa viaja** No app para iPhone, seu desenho aparece no widget da tela de início do seu par. Download grátis; o Twoodle Pro libera o pareamento e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Mande algo enquanto a caixa viaja** No app para iPhone, seu desenho aparece no widget da tela de início do seu par. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Antes de fechar a caixa: checklist de envio
 

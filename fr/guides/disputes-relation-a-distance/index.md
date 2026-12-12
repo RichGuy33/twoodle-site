@@ -57,7 +57,7 @@ Puis tenez le rendez-vous. Une pause respectée construit la confiance ; une pau
 4. **Demandez une chose concrète.** « Un petit mot si tu as du retard » vaut mieux que « fais plus attention ».
 5. **Terminez exprès.** « On est bien ? Il reste quelque chose ? » Puis dites la suite.
 
-> **Envoyez le drapeau blanc en dessin raté** Un cœur de travers ou un chat penaud sur son widget d'écran d'accueil. Gratuit à télécharger ; Twoodle Pro débloque l'appairage et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Envoyez le drapeau blanc en dessin raté** Un cœur de travers ou un chat penaud sur son widget d'écran d'accueil. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Décalage horaire : quand « parlons-en maintenant » tombe à 3 h du matin
 

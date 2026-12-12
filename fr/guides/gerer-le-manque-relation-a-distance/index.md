@@ -25,7 +25,7 @@ Envoyez quelque chose de petit et de précis (deux lignes, une photo de la vienn
 2. **Envoyez un dessin.** Un dessin raté dit « j'ai pensé à toi » sans pression pour répondre. Notre liste d'[idées de dessins pour votre partenaire](https://twoodle.app/fr/guides/que-dessiner-pour-son-partenaire/) aide quand la tête est vide.
 3. **Envoyez un message vocal.** Dix secondes de votre vraie voix valent plus qu'un paragraphe. Et il ou elle peut le réécouter.
 
-> **Un petit signal sur son écran d'accueil** Téléchargement gratuit sur iPhone. Twoodle Pro débloque le couplage ; un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Un petit signal sur son écran d'accueil** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Quand ça frappe le soir
 
@@ -49,7 +49,7 @@ Envoyez quelque chose de petit et de précis (deux lignes, une photo de la vienn
 
 Nous faisons Twoodle, une app iPhone pour couples qui envoie des dessins sur le widget de l'écran d'accueil de votre partenaire. Pour les idées de « lien rapide » ci-dessus, cela veut dire que vous dessinez en quelques secondes et que l'autre le voit en jetant un œil à son téléphone, sans ouvrir d'app. Vous pouvez aussi utiliser le widget Love Note pour un mot court et le widget Jours ensemble sur l'écran verrouillé pour garder le compte en vue. Il y a aussi une fonction Humeur, pour les jours sans mots.
 
-Limites, en toute franchise : les dessins apparaissent sur le widget de l'écran d'accueil, pas sur l'écran verrouillé, et Twoodle est disponible sur iPhone (iOS 18 ou plus récent) et sur Android. Le téléchargement est gratuit ; Twoodle Pro débloque le couplage à 3,99 $ par semaine (3 jours d'essai) ou 39,99 $ par an, pour vous deux. Ce sont les prix de l'App Store américain, qui peuvent varier selon les pays : vérifiez sur l'App Store. Les autres idées de cette liste ne demandent aucune app, et pour un long appel, n'importe quelle app vidéo fait l'affaire.
+Limites, en toute franchise : les dessins apparaissent sur le widget de l'écran d'accueil, pas sur l'écran verrouillé, et Twoodle est disponible sur iPhone (iOS 18 ou plus récent) et sur Android. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Les autres idées de cette liste ne demandent aucune app, et pour un long appel, n'importe quelle app vidéo fait l'affaire.
 
 ## Une chose à éviter
 

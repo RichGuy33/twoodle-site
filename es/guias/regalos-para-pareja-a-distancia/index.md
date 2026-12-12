@@ -69,7 +69,7 @@ Y la regla que gana a todas: añade una nota que diga por qué lo elegiste. «Lo
 
 ## Dónde encaja Twoodle (y dónde no)
 
-Twoodle no es una tienda, ni una mensajería, ni un servicio de envíos. La app de iPhone (iOS 18 o posterior) envía dibujos al widget de la pantalla de inicio de tu pareja, con widgets de bloqueo para notas de amor y días juntos. Cubre el gesto diario, no el paquete. También está disponible en Android. Se descarga gratis y Twoodle Pro desbloquea la vinculación: 3,99 $ por semana con 3 días de prueba gratis, o 39,99 $ al año, para los dos (precios de la App Store de EE. UU.; pueden variar en tu país). Consulta en la App Store los idiomas disponibles. Más herramientas en las [mejores apps para relaciones a distancia](https://twoodle.app/es/guias/mejores-apps-relacion-a-distancia/).
+Twoodle no es una tienda, ni una mensajería, ni un servicio de envíos. La app de iPhone (iOS 18 o posterior) envía dibujos al widget de la pantalla de inicio de tu pareja, con widgets de bloqueo para notas de amor y días juntos. Cubre el gesto diario, no el paquete. También está disponible en Android. La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. Consulta en la App Store los idiomas disponibles. Más herramientas en las [mejores apps para relaciones a distancia](https://twoodle.app/es/guias/mejores-apps-relacion-a-distancia/).
 
 ¿Pensando en pulseras a juego? Lee sobre [Bond Touch y sus alternativas](https://twoodle.app/es/guias/alternativa-a-bond-touch/) antes de pedirlas.
 
@@ -89,7 +89,7 @@ Revisa las normas de aduanas y los plazos antes de comprar, y evita comida o lí
 
 ### ¿Sirve Twoodle como regalo a distancia?
 
-Twoodle es una app para iPhone (iOS 18 o posterior) y Android; la app de iPhone envía dibujos al widget de la pantalla de inicio de tu pareja. Se descarga gratis y la vinculación requiere Twoodle Pro, que cubre a los dos. Funciona mejor como gesto diario junto a un regalo físico, no en su lugar.
+Twoodle es una app para iPhone (iOS 18 o posterior) y Android; la app de iPhone envía dibujos al widget de la pantalla de inicio de tu pareja. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. Funciona mejor como gesto diario junto a un regalo físico, no en su lugar.
 
 > **Envía uno hoy, sin gastos de envío** Descarga gratis. Una suscripción a Twoodle Pro cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

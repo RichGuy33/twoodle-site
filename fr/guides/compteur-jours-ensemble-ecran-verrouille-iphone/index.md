@@ -44,7 +44,7 @@ Plutôt un compte à rebours avant une visite ? Voyez [9 façons de compter les 
 
 Vous montez tout un dispositif à distance, pas seulement un widget ? Voyez notre guide des [meilleures apps pour les relations à distance](https://twoodle.app/fr/guides/meilleures-apps-relation-a-distance/).
 
-> **Envie du compteur et des dessins ?** Téléchargement gratuit sur iPhone. Twoodle Pro débloque l'association ; un abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Envie du compteur et des dessins ?** Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Quand un compteur plus simple est le meilleur choix
 

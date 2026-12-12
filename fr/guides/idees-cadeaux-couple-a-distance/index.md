@@ -69,7 +69,7 @@ La règle qui bat toutes les autres : joignez un mot expliquant votre choix. « 
 
 ## La place de Twoodle (et ses limites)
 
-Twoodle n'est ni une boutique, ni un transporteur, ni une messagerie. L'appli iPhone (iOS 18 ou ultérieur) envoie des dessins dans le widget de l'écran d'accueil de votre partenaire, avec des widgets d'écran verrouillé pour les mots doux et les jours ensemble. Elle s'occupe du geste quotidien, pas du colis. Twoodle existe aussi sur Android. Le téléchargement est gratuit et Twoodle Pro débloque l'association : 3,99 $ par semaine avec 3 jours d'essai gratuit, ou 39,99 $ par an, pour les deux (prix de l'App Store américain, variables selon le pays). Vérifiez les langues disponibles sur l'App Store. D'autres outils dans les [meilleures applis pour relation à distance](https://twoodle.app/fr/guides/meilleures-apps-relation-a-distance/).
+Twoodle n'est ni une boutique, ni un transporteur, ni une messagerie. L'appli iPhone (iOS 18 ou ultérieur) envoie des dessins dans le widget de l'écran d'accueil de votre partenaire, avec des widgets d'écran verrouillé pour les mots doux et les jours ensemble. Elle s'occupe du geste quotidien, pas du colis. Twoodle existe aussi sur Android. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux. Vérifiez les langues disponibles sur l'App Store. D'autres outils dans les [meilleures applis pour relation à distance](https://twoodle.app/fr/guides/meilleures-apps-relation-a-distance/).
 
 Des bracelets assortis en tête ? Lisez notre page sur [Bond Touch et ses alternatives](https://twoodle.app/fr/guides/alternative-bond-touch/) avant de commander.
 
@@ -89,7 +89,7 @@ Vérifiez douane et délais avant d'acheter, et évitez nourriture et liquides s
 
 ### Twoodle fait-il un bon cadeau à distance ?
 
-Twoodle est une appli pour iPhone (iOS 18 ou ultérieur) et Android ; l'appli iPhone envoie des dessins dans le widget de l'écran d'accueil de votre partenaire. Le téléchargement est gratuit et l'association nécessite Twoodle Pro, qui couvre les deux. C'est un geste quotidien qui accompagne un cadeau physique sans le remplacer.
+Twoodle est une appli pour iPhone (iOS 18 ou ultérieur) et Android ; l'appli iPhone envoie des dessins dans le widget de l'écran d'accueil de votre partenaire. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. C'est un geste quotidien qui accompagne un cadeau physique sans le remplacer.
 
 > **Envoyez-en un aujourd'hui, sans frais de port** Téléchargement gratuit. Un abonnement Twoodle Pro couvre les deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

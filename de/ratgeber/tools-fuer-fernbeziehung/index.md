@@ -89,7 +89,7 @@ Jede Woche ein Song mit einer Zeile Begründung. Daneben eine Liste mit Date-Ide
 
 Twoodle ist eine App für Paare, verfügbar für iPhone (ab iOS 18) und Android. In der iPhone-App zeichnest du auf eine leere Fläche oder ein Foto, und das Ergebnis erscheint im Home-Bildschirm-Widget deines Lieblingsmenschen. Sperrbildschirm-Widgets zeigen Liebesnotizen und gemeinsame Tage, ein Entfernungs-Widget ist optional. Welche Sprachen die App unterstützt, siehst du im App Store.
 
-Die Grenzen: Doodles landen im Widget auf dem Home-Bildschirm, nicht auf dem Sperrbildschirm. Einen Anruf ersetzt das nicht. Zum Koppeln braucht ihr Twoodle Pro, ein Abo gilt für beide; den aktuellen Preis findet ihr im Store. Hat eine Person ein iPhone und die andere ein Android-Handy, prüft vorher in den Stores, ob das Koppeln zwischen beiden klappt. Die Android-Funktionen können von der iPhone-App abweichen.
+Die Grenzen: Doodles landen im Widget auf dem Home-Bildschirm, nicht auf dem Sperrbildschirm. Einen Anruf ersetzt das nicht. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. Hat eine Person ein iPhone und die andere ein Android-Handy, prüft vorher in den Stores, ob das Koppeln zwischen beiden klappt. Die Android-Funktionen können von der iPhone-App abweichen.
 
 ### 13. Echte Post und „Öffne mich, wenn …“-Briefe
 
@@ -135,7 +135,7 @@ Nein. Ein Kalender und euer gewohnter Messenger decken das Wichtigste ab. Eine P
 
 ### Was kostet Twoodle?
 
-Der Download von Twoodle ist kostenlos. Twoodle Pro schaltet das Koppeln frei, und ein Abo gilt für beide. Die aktuellen Preise stehen im App Store oder bei Google Play.
+Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. Die aktuellen Preise stehen im App Store oder bei Google Play.
 
 > **Ergänzt ein kleines tägliches Lebenszeichen** Kostenlos laden. Ein Twoodle-Pro-Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

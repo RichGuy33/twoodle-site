@@ -53,7 +53,7 @@ Si ça tourne quand même à la dispute, notre [guide des disputes par message](
 
 Vous ne savez pas combien de contact suffit ? Voyez [à quelle fréquence les couples à distance se parlent](https://twoodle.app/fr/guides/a-quelle-frequence-se-parler-relation-a-distance/).
 
-> **Envoyez un petit « je pense à toi »** Dans l'app iPhone, votre dessin apparaît sur le widget de l'écran d'accueil de votre moitié. Téléchargement gratuit ; Twoodle Pro débloque le jumelage et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Envoyez un petit « je pense à toi »** Dans l'app iPhone, votre dessin apparaît sur le widget de l'écran d'accueil de votre moitié. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, et un seul abonnement couvre vous deux. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Ce qu'il ne faut pas faire
 

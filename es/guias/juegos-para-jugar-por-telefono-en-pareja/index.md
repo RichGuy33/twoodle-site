@@ -47,7 +47,7 @@ Los mejores juegos para jugar por teléfono solo necesitan vuestras voces. Si te
 4. **El sonido misterioso.** Haz un ruido con algo que tengas cerca: una cremallera, un bote de especias, un cajón viejísimo. Tu pareja tiene tres intentos para adivinar el objeto.
 5. **La peor sinopsis.** Describe una peli o una serie lo peor que puedas sin mentir. «Un hombre se niega a preguntar el camino durante toda la película». Tu pareja dice el título.
 
-> **Un detalle para después de colgar** Manda un garabato al widget de la pantalla de inicio de tu pareja. Descarga gratis; Twoodle Pro activa el emparejamiento y una suscripción sirve para los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Un detalle para después de colgar** Manda un garabato al widget de la pantalla de inicio de tu pareja. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Juegos para sentiros más cerca
 

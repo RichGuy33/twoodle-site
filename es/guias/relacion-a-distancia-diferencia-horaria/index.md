@@ -64,7 +64,7 @@ Los países cambian la hora en fechas distintas, y algunos no la cambian. Por es
 
 ## Dónde encaja Twoodle (y dónde no)
 
-Twoodle no es una app de llamadas, mensajes ni vídeo. En iPhone (iOS 18 o posterior) envía dibujos al widget de la pantalla de inicio de tu pareja y tiene widgets de pantalla bloqueada para notas y días juntos; también está en Android. Cubre la señal pequeña, no la llamada. Es gratis de descargar y Twoodle Pro desbloquea el emparejamiento: 3,99 US$ a la semana con 3 días de prueba o 39,99 US$ al año, para los dos (precios de EE. UU., pueden variar). Consulta en la App Store los idiomas disponibles. Para lo demás, mira las [mejores apps para relaciones a distancia](https://twoodle.app/es/guias/mejores-apps-relacion-a-distancia/).
+Twoodle no es una app de llamadas, mensajes ni vídeo. En iPhone (iOS 18 o posterior) envía dibujos al widget de la pantalla de inicio de tu pareja y tiene widgets de pantalla bloqueada para notas y días juntos; también está en Android. Cubre la señal pequeña, no la llamada. La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos. Consulta en la App Store los idiomas disponibles. Para lo demás, mira las [mejores apps para relaciones a distancia](https://twoodle.app/es/guias/mejores-apps-relacion-a-distancia/).
 
 Para cerrar cada día, prueba una [rutina de buenas noches a distancia](https://twoodle.app/es/guias/rituales-buenas-noches-pareja-a-distancia/).
 

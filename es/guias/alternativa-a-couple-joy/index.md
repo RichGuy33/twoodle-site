@@ -49,7 +49,7 @@ Un detalle honesto: los garabatos llegan al widget de la pantalla de inicio, no 
 | Dibujo | Aparece en sus historias y juegos, según las notas de versión | Es lo central: dibujar y enviar, o dibujar juntos en directo |
 | Widgets | Sí | Widget de garabatos en la pantalla de inicio; Nota de amor y Días Juntos en la pantalla de bloqueo |
 | Plataformas | iPhone (iOS 16.4 o posterior según su ficha) | iPhone (iOS 18 o posterior) y Android |
-| Precio | Gratis con compras dentro de la app (niveles Premium; mira la ficha para tu región) | Descarga gratuita; Pro cuesta 3,99 USD por semana con 3 días de prueba o 39,99 USD al año, para los dos |
+| Precio | Gratis con compras dentro de la app (niveles Premium; mira la ficha para tu región) | Descarga y emparejamiento gratis; Pro 39,99 USD/año (7 días de prueba para nuevos suscriptores elegibles), para los dos |
 
 Los precios de Twoodle son de la App Store de EE. UU. y pueden variar en tu país. Revisa en la App Store los idiomas en los que está disponible la app.
 
@@ -87,7 +87,7 @@ Sí. Twoodle llegó a Android en noviembre de 2026, junto a la app para iPhone (
 
 ### ¿Cuánto cuesta Twoodle?
 
-Se descarga gratis. Twoodle Pro habilita el emparejamiento: 3,99 USD por semana con 3 días de prueba gratis, o 39,99 USD al año, y una suscripción cubre a los dos. Son precios de la App Store de EE. UU. y pueden variar en tu país.
+La descarga y el emparejamiento son gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, a 39,99 USD al año (7 días de prueba gratis para nuevos suscriptores que cumplan los requisitos; precio del App Store de EE. UU., puede variar en tu país). Una suscripción cubre a los dos.
 
 > **Prueba la versión ligera** Dibuja algo horrible. Les va a encantar igualmente. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

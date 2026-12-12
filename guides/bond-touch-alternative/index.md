@@ -47,7 +47,7 @@ What it does: you draw on a photo or a blank canvas, hit send, and on iPhone it 
 
 You also get love notes on the Lock Screen or Home Screen, a Lock Screen days-together counter, moods, nudges and a shared canvas for drawing together. Doodles go to the Home Screen widget only, not the Lock Screen. The iPhone app needs iOS 18 or later, and Twoodle is also available on Android; check the store listings before pairing two different kinds of phone.
 
-It's free to download. Twoodle Pro unlocks pairing: $3.99 per week with a 3-day free trial, or $39.99 per year, and one subscription covers both of you.
+It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you.
 
 > **No bracelet, no shipping** Send a doodle to your partner's Home Screen widget. Free to download. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
@@ -58,7 +58,7 @@ It's free to download. Twoodle Pro unlocks pairing: $3.99 per week with a 3-day 
 | What you need | A bracelet and phone each | Apple Watch | A phone each |
 | What arrives | Light and vibration | Taps on the watch | Doodles, notes, moods, nudges |
 | Upfront hardware | US$89 list, per bracelet | None if you own the watches | None |
-| Subscription | Not mentioned on the bracelet page | Yes, after the trial | Pro for pairing, one covers both |
+| Subscription | Not mentioned on the bracelet page | Yes, after the trial | Free to download and pair; Pro $39.99/year (7-day trial for eligible new subscribers), for both partners |
 
 ## When the Bond Touch bracelet is the better pick
 

@@ -53,7 +53,7 @@ Se virar briga mesmo assim, nosso [guia sobre brigas por mensagem](https://twood
 
 Não sabe quanto contato é suficiente? Veja [com que frequência casais à distância conversam](https://twoodle.app/pt/guias/com-que-frequencia-conversar-relacionamento-a-distancia/).
 
-> **Mande um pequeno «tô pensando em você»** No app para iPhone, seu desenho aparece no widget da tela de início do seu par. Download grátis; o Twoodle Pro libera o pareamento e uma assinatura cobre os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Mande um pequeno «tô pensando em você»** No app para iPhone, seu desenho aparece no widget da tela de início do seu par. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## O que não fazer
 

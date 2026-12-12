@@ -35,7 +35,7 @@ A tip: write each of your answers separately first, then swap. You'll see quickl
 
 Not sure what to ask each other? Our [30 long-distance questions](https://twoodle.app/guides/long-distance-relationship-questions/) include the future ones.
 
-> **Draw the day you move** Sketch the boxes, the sofa, the first dinner in your shared home. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Draw the day you move** Sketch the boxes, the sofa, the first dinner in your shared home. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Step 3: build a timeline with checkpoints
 

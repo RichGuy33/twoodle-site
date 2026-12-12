@@ -48,7 +48,7 @@ O [Lichess](https://lichess.org/about) é um servidor de xadrez de código abert
 
 O [GamePigeon](https://apps.apple.com/us/app/gamepigeon/id1124197642) é uma coleção de jogos para iMessage, como 8-Ball, Mini Golf, Cup Pong, Sea Battle, Four in a Row, 20 Questions e Word Hunt. Na App Store dos EUA ele aparece como grátis com compras no app (pode variar no seu país). Como fica no iMessage, não contem com ele se um dos dois usa Android.
 
-> **Entre uma partida e outra, um rabisco** Desenhe algo que aparece no widget da Tela de Início do seu amor. Grátis para baixar; o Twoodle Pro libera o pareamento, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Entre uma partida e outra, um rabisco** Desenhe algo que aparece no widget da Tela de Início do seu amor. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## O melhor para fusos diferentes: um desafio diário a dois
 

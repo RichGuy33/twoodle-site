@@ -26,7 +26,7 @@ The best long-distance anniversary has two parts: one thing you do at the same t
 3. **A playlist of your year.** One song per month you've been together, with a one-line reason for each. Swap them and listen on the call.
 4. **An anniversary doodle.** Draw the first place you met, the worst date you survived, or a very small version of the two of you. No artistic skill required; bad drawings are part of the charm. More prompts in our [things to doodle for your partner](https://twoodle.app/guides/things-to-doodle-for-your-partner/).
 
-> **An anniversary card that lives on their Home Screen** Free to download. Twoodle Pro unlocks pairing; one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **An anniversary card that lives on their Home Screen** Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## A little planning, a little money
 
@@ -52,7 +52,7 @@ If your schedules barely overlap, remember that the day can last 24 hours. Sendi
 
 We make Twoodle, an app for couples that sends doodles to your partner's Home Screen widget. For an anniversary that means you can draw something small on the morning of the day, and your partner sees it the next time they look at their phone, with no app to open. The Days Together widget keeps your running count on the iPhone Lock Screen, which is a quietly nice thing to glance at on a milestone day, and you can send a Love Note widget message too.
 
-Honest limits: doodles appear on the Home Screen widget, not the Lock Screen. The iPhone app needs iOS 18 or later, and Twoodle is also available on Android (launched November 2026), so check the Google Play listing for what's included there. Twoodle is free to download; Twoodle Pro unlocks pairing at $3.99 per week (3-day trial) or $39.99 per year, and one subscription covers both partners. These are US App Store prices and may vary in your country, so check the store. Every idea above works without the app.
+Honest limits: doodles appear on the Home Screen widget, not the Lock Screen. The iPhone app needs iOS 18 or later, and Twoodle is also available on Android (launched November 2026), so check the Google Play listing for what's included there. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. These are US App Store prices and may vary in your country, so check the store. Every idea above works without the app.
 
 Birthday coming up too? Try our [long-distance birthday ideas](https://twoodle.app/guides/long-distance-birthday-ideas/).
 

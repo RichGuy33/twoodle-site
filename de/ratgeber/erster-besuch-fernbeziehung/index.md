@@ -30,7 +30,7 @@ Plane **drei Dinge**: die Logistik (Termine, Geld, Papiere), einen lockeren Abla
 | Raum für Zeit allein | Wenn ihr zusammen wohnt, vereinbart: Eine Stunde allein ist keine Ablehnung. |
 | Arbeit und Pflichten | Sag, was du während des Besuchs noch erledigen musst, damit sich niemand ignoriert fühlt. |
 
-> **Schick eine „Bis bald“-Zeichnung** Zeichne deinen Koffer, dein Flugzeug oder das erste gemeinsame Essen. Kostenlos laden; Twoodle Pro schaltet das Koppeln frei, und ein Abo gilt für euch beide. Preise aus dem US App Store, sie können in deinem Land abweichen. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Schick eine „Bis bald“-Zeichnung** Zeichne deinen Koffer, dein Flugzeug oder das erste gemeinsame Essen. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. Preise aus dem US App Store, sie können in deinem Land abweichen. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Die erste Stunde: ohne Auftrag
 

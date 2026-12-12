@@ -65,7 +65,7 @@ Want something more playful than a movie? Try these [long-distance relationship 
 
 ## Where Twoodle fits (and where it doesn't)
 
-Twoodle is not a video-call app and won't run your date. It's an iPhone app (iOS 18 or later) that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It's handy for the in-between moments. Twoodle is also available on Android. It's free to download, and Twoodle Pro unlocks pairing: $3.99 per week with a 3-day free trial, or $39.99 per year, covering both of you.
+Twoodle is not a video-call app and won't run your date. It's an iPhone app (iOS 18 or later) that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It's handy for the in-between moments. Twoodle is also available on Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you.
 
 For the rest of your setup, see our [long-distance relationship app kit](https://twoodle.app/guides/best-long-distance-relationship-apps/). Need doodle ideas for between dates? Try [25 things to doodle for your partner](https://twoodle.app/guides/things-to-doodle-for-your-partner/).
 

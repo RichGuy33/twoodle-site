@@ -49,7 +49,7 @@ Un détail honnête : les dessins arrivent sur le widget de l'écran d'accueil, 
 | Dessin | Mentionné dans ses stories et ses jeux, d'après les notes de version | Au cœur de l'app : dessiner et envoyer, ou dessiner ensemble en direct |
 | Widgets | Oui | Widget de dessin sur l'écran d'accueil ; Petit mot doux et Jours ensemble sur l'écran verrouillé |
 | Plateformes | iPhone (iOS 16.4 ou ultérieur d'après la fiche) | iPhone (iOS 18 ou ultérieur) et Android |
-| Prix | Gratuit avec achats intégrés (offres Premium ; voir la fiche pour votre région) | Téléchargement gratuit ; Pro à 3,99 $ par semaine avec 3 jours d'essai ou 39,99 $ par an, pour les deux partenaires |
+| Prix | Gratuit avec achats intégrés (offres Premium ; voir la fiche pour votre région) | Téléchargement et association gratuits ; Pro 39,99 $ US/an (7 jours d'essai pour les nouveaux abonnés éligibles), pour les deux |
 
 Les prix de Twoodle sont ceux de l'App Store américain et peuvent varier dans votre pays. Consultez l'App Store pour connaître les langues dans lesquelles l'app est disponible.
 
@@ -87,7 +87,7 @@ Oui. Twoodle est arrivée sur Android en novembre 2026, à côté de l'app iPhon
 
 ### Combien coûte Twoodle ?
 
-Le téléchargement est gratuit. Twoodle Pro débloque l'association : 3,99 $ par semaine avec 3 jours d'essai gratuit, ou 39,99 $ par an, et un seul abonnement couvre les deux partenaires. Ce sont les prix de l'App Store américain, qui peuvent varier dans votre pays.
+Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux.
 
 > **Essayez la version légère** Dessinez quelque chose de moche. Ça lui plaira quand même. [Télécharger Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

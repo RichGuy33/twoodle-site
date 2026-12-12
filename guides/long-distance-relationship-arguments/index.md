@@ -57,7 +57,7 @@ Then keep the appointment. A pause you honor builds trust. A pause you forget te
 4. **Ask for one concrete thing.** "A two-word heads-up if you'll be late" beats "care more".
 5. **End it on purpose.** "Are we okay? Anything left?" Then say what happens next.
 
-> **Send the olive branch as a bad drawing** A lopsided heart or a sorry-looking cat on their Home Screen widget. Free to download; Twoodle Pro unlocks pairing, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Send the olive branch as a bad drawing** A lopsided heart or a sorry-looking cat on their Home Screen widget. Free to download and pair; doodles, notes and widgets are part of Twoodle Pro, and one subscription covers both of you. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Time zones: when "let's talk now" is 3am
 

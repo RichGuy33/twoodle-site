@@ -69,7 +69,7 @@ Und die Regel über allen Regeln: Leg einen Zettel bei, warum du es ausgesucht h
 
 ## Wo Twoodle passt (und wo nicht)
 
-Twoodle ist weder Shop noch Paketdienst noch Messenger. Die iPhone-App (ab iOS 18) schickt Doodles ins Home-Bildschirm-Widget deines Lieblingsmenschen, dazu gibt es Sperrbildschirm-Widgets für Liebesnotizen und gemeinsame Tage. Sie übernimmt die tägliche Geste, nicht das Paket. Twoodle gibt es auch für Android. Der Download ist kostenlos, Twoodle Pro schaltet das Koppeln frei: 3,99 $ pro Woche mit 3 Tagen gratis zum Testen oder 39,99 $ pro Jahr, für beide (Preise im US-App-Store, in deinem Land evtl. anders). Die verfügbaren Sprachen siehst du im App Store. Mehr Helfer bei den [besten Apps für eine Fernbeziehung](https://twoodle.app/de/ratgeber/beste-apps-fernbeziehung/).
+Twoodle ist weder Shop noch Paketdienst noch Messenger. Die iPhone-App (ab iOS 18) schickt Doodles ins Home-Bildschirm-Widget deines Lieblingsmenschen, dazu gibt es Sperrbildschirm-Widgets für Liebesnotizen und gemeinsame Tage. Sie übernimmt die tägliche Geste, nicht das Paket. Twoodle gibt es auch für Android. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro für 39,99 US-Dollar pro Jahr (7 Tage kostenlos testen für berechtigte Neuabonnenten; Preis im US App Store, in deinem Land ggf. anders). Ein Abo gilt für euch beide. Die verfügbaren Sprachen siehst du im App Store. Mehr Helfer bei den [besten Apps für eine Fernbeziehung](https://twoodle.app/de/ratgeber/beste-apps-fernbeziehung/).
 
 Du denkst an Partnerarmbänder? Lies vor der Bestellung über [Bond Touch und Alternativen](https://twoodle.app/de/ratgeber/bond-touch-alternative/).
 
@@ -89,7 +89,7 @@ Prüf vor dem Kauf Zollregeln und Lieferzeiten und lass Essen und Flüssigkeiten
 
 ### Eignet sich Twoodle als Geschenk für die Fernbeziehung?
 
-Twoodle ist eine App für iPhone (ab iOS 18) und Android; die iPhone-App schickt Doodles ins Home-Bildschirm-Widget deines Lieblingsmenschen. Der Download ist kostenlos, zum Koppeln braucht ihr Twoodle Pro, das für beide gilt. Am besten ist es eine tägliche Geste neben einem echten Geschenk, kein Ersatz dafür.
+Twoodle ist eine App für iPhone (ab iOS 18) und Android; die iPhone-App schickt Doodles ins Home-Bildschirm-Widget deines Lieblingsmenschen. Download und Koppeln sind kostenlos; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro, und ein Abo gilt für euch beide. Am besten ist es eine tägliche Geste neben einem echten Geschenk, kein Ersatz dafür.
 
 > **Schick heute eins, ganz ohne Porto** Kostenlos laden. Ein Twoodle-Pro-Abo gilt für euch beide. [Twoodle laden](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

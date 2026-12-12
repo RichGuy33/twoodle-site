@@ -65,7 +65,7 @@ Envie de quelque chose de plus joueur qu'un film ? Essayez ces [jeux pour couple
 
 ## Où Twoodle trouve sa place (et où il ne la trouve pas)
 
-Twoodle n'est pas une app d'appel vidéo et ne mènera pas votre rendez-vous. L'app pour iPhone (iOS 18 ou ultérieur) envoie des dessins sur le widget de l'écran d'accueil de votre partenaire, avec des widgets d'écran verrouillé pour les petits mots et les jours ensemble. Elle sert surtout entre deux rendez-vous. Twoodle est aussi disponible sur Android. Le téléchargement est gratuit et Twoodle Pro débloque l'appairage : 3,99 $ par semaine avec 3 jours d'essai, ou 39,99 $ par an, pour vous deux (tarifs de l'App Store américain, qui peuvent varier selon votre pays).
+Twoodle n'est pas une app d'appel vidéo et ne mènera pas votre rendez-vous. L'app pour iPhone (iOS 18 ou ultérieur) envoie des dessins sur le widget de l'écran d'accueil de votre partenaire, avec des widgets d'écran verrouillé pour les petits mots et les jours ensemble. Elle sert surtout entre deux rendez-vous. Twoodle est aussi disponible sur Android. Le téléchargement et l'association sont gratuits ; les dessins, les mots et les widgets font partie de Twoodle Pro, à 39,99 $ US par an (7 jours d'essai gratuit pour les nouveaux abonnés éligibles ; tarif de l'App Store américain, variable selon le pays). Un seul abonnement couvre vous deux.
 
 Pour le reste de votre kit, voyez notre [kit d'apps pour relation à distance](https://twoodle.app/fr/guides/meilleures-apps-relation-a-distance/). Besoin d'idées de dessins entre deux rendez-vous ? Essayez [25 idées de dessins pour votre partenaire](https://twoodle.app/fr/guides/que-dessiner-pour-son-partenaire/).
 

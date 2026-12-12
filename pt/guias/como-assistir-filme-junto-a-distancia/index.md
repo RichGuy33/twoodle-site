@@ -45,7 +45,7 @@ A mesma ficha diz que o premium traz chamada de vídeo, o app para iOS, extras c
 
 **O porém:** a ficha de uma loja pode estar atrasada em relação ao produto, e não garante que a sua série, o seu plano e o seu aparelho vão cooperar. Contem que cada um vai entrar na própria conta de streaming, e façam um teste de dois minutos antes. No plano grátis, deixem uma ligação à parte se quiserem se ver.
 
-> **Mande o convite em forma de desenho** Desenhe um baldinho de pipoca e o horário. Download grátis; o Twoodle Pro libera o pareamento e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Mande o convite em forma de desenho** Desenhe um baldinho de pipoca e o horário. Baixar e parear são grátis; desenhos, recados e widgets fazem parte do Twoodle Pro, e uma assinatura vale para os dois. [Baixar o Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## 3. Watch Together do Discord: para noites de YouTube
 

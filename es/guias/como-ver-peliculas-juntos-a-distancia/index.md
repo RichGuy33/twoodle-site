@@ -45,7 +45,7 @@ La misma ficha dice que la versión premium añade videochat, la app de iOS, ext
 
 **La pega:** una ficha de tienda puede ir por detrás del producto y no promete que vuestra serie, vuestro plan y vuestro dispositivo vayan a colaborar. Contad con que cada uno inicie sesión en su propia cuenta de streaming, y haced una prueba de dos minutos antes. Con la versión gratis, usad una llamada aparte si queréis veros.
 
-> **Manda la invitación en un dibujo** Dibuja unas palomitas diminutas y la hora. Descarga gratis; Twoodle Pro activa la conexión en pareja y una suscripción vale para los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Manda la invitación en un dibujo** Dibuja unas palomitas diminutas y la hora. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## 3. Watch Together de Discord: para noches de YouTube
 

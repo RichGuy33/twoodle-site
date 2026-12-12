@@ -57,7 +57,7 @@ Y cumple la cita. Una pausa respetada crea confianza; una olvidada enseña a la 
 4. **Pide algo concreto.** «Un aviso de dos palabras si vas a tardar» gana a «preocúpate más».
 5. **Ciérrala a propósito.** «¿Estamos bien? ¿Queda algo?» Y decid qué viene ahora.
 
-> **Manda la bandera blanca en forma de dibujo malo** Un corazón torcido o un gato arrepentido en su widget de la pantalla de inicio. Descarga gratis; Twoodle Pro desbloquea la vinculación y una suscripción vale para los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
+> **Manda la bandera blanca en forma de dibujo malo** Un corazón torcido o un gato arrepentido en su widget de la pantalla de inicio. Descargar y emparejaros es gratis; los dibujos, las notas y los widgets forman parte de Twoodle Pro, y una suscripción cubre a los dos. [Descargar Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
 ## Husos horarios: cuando «hablemos ya» son las 3 de la mañana
 
