@@ -659,6 +659,28 @@
    "title": "App de toque à distância: 4 jeitos de mandar um toque para o seu amor"
   }
  },
+ "long-distance-valentines-day-ideas": {
+  "de": {
+   "desc": "Ideen für den Valentinstag in der Fernbeziehung: Plan aus vier Bausteinen, Optionen nach Budget, Zeitverschiebung, Drei-Wochen-Fahrplan und Plan B.",
+   "slug": "valentinstag-fernbeziehung",
+   "title": "Valentinstag in der Fernbeziehung: ein einfacher Plan, wenn ihr nicht zusammen sein könnt"
+  },
+  "es": {
+   "desc": "Ideas para San Valentín a distancia: plan en cuatro piezas, opciones según presupuesto, husos horarios, calendario de tres semanas y plan B si algo falla.",
+   "slug": "ideas-san-valentin-a-distancia",
+   "title": "Ideas para San Valentín a distancia: un plan sencillo cuando no podéis estar juntos"
+  },
+  "fr": {
+   "desc": "Idées de Saint-Valentin à distance : un plan en quatre éléments, des options par budget, le décalage horaire, un calendrier sur trois semaines et un plan B.",
+   "slug": "saint-valentin-a-distance",
+   "title": "Saint-Valentin à distance : un plan simple quand vous ne pouvez pas être ensemble"
+  },
+  "pt": {
+   "desc": "Ideias para o Dia dos Namorados à distância: plano em quatro partes, opções por orçamento, fusos horários, calendário de três semanas e plano B.",
+   "slug": "dia-dos-namorados-a-distancia",
+   "title": "Dia dos Namorados à distância: um plano simples para quando não dá para estar junto"
+  }
+ },
  "lovebox-alternative-app": {
   "de": {
    "desc": "Lovebox ist eine echte Box. Wenn du auf die Hardware verzichten willst, zeigen wir, wie eine Widget-App wie Twoodle sich schlägt und wann Lovebox die bessere Wahl bleibt.",

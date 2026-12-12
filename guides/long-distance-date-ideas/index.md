@@ -75,6 +75,8 @@ Meeting in person soon? Our [long-distance first visit plan](https://twoodle.app
 
 Apart for the holidays? Our [long-distance Christmas plan](https://twoodle.app/guides/long-distance-christmas-ideas/) covers the call window, rituals and New Year's.
 
+Planning for February? See our [long-distance Valentine's Day ideas](https://twoodle.app/guides/long-distance-valentines-day-ideas/).
+
 ## FAQ
 
 ### What are good long-distance date ideas?

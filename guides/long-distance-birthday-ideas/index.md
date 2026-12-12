@@ -105,6 +105,8 @@ We make Twoodle, an app for couples. In the iPhone app, a doodle goes to your pa
 
 Sending a box? Try the five-item formula in our [care package ideas](https://twoodle.app/guides/long-distance-care-package-ideas/).
 
+Next occasion on the list? [Valentine's Day apart](https://twoodle.app/guides/long-distance-valentines-day-ideas/) has its own plan.
+
 ## FAQ
 
 ### How can I celebrate my partner's birthday long distance?

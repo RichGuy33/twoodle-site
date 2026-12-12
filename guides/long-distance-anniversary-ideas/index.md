@@ -56,6 +56,8 @@ Honest limits: doodles appear on the Home Screen widget, not the Lock Screen. Th
 
 Birthday coming up too? Try our [long-distance birthday ideas](https://twoodle.app/guides/long-distance-birthday-ideas/).
 
+For the other big date on the calendar, there are [long-distance Valentine's Day ideas](https://twoodle.app/guides/long-distance-valentines-day-ideas/).
+
 ## FAQ
 
 ### How do you celebrate an anniversary in a long-distance relationship?

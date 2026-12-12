@@ -91,6 +91,8 @@ A birthday in the holiday crush? See our [long-distance birthday ideas](https://
 
 Posting a parcel? Our [care package guide](https://twoodle.app/guides/long-distance-care-package-ideas/) has a shipping checklist.
 
+Once the holidays are done, start thinking about [Valentine's Day apart](https://twoodle.app/guides/long-distance-valentines-day-ideas/).
+
 ## FAQ
 
 ### How do you celebrate Christmas in a long-distance relationship?
