@@ -1,0 +1,273 @@
+// Couple vs couple swipe challenge. Links: /play/#CODE (challenge a couple),
+// /play/#CODE.TOKEN (your couple's page), /play/#CODE.TOKEN.b (your partner's turn).
+(() => {
+  "use strict";
+  const API = "https://loiilajkdcexsfjhoexz.supabase.co/functions/v1/challenge";
+  const HOME = location.origin + "/play/";
+  const IOS = "https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881?ct=challenge";
+  const ANDROID = "https://play.google.com/store/apps/details?id=app.rork.nvhca9qbywihzi01pvnox&referrer=utm_source%3Dchallenge";
+  const app = document.getElementById("app");
+  let timer = null;
+
+  // ---------- helpers ----------
+  const h = (tag, props, ...kids) => {
+    const el = Object.assign(document.createElement(tag), props || {});
+    el.append(...kids.flat().filter((k) => k !== null && k !== undefined && k !== false));
+    return el;
+  };
+  const show = (...nodes) => { app.replaceChildren(...nodes.filter(Boolean)); window.scrollTo(0, 0); };
+  const button = (label, onclick, cls = "") => h("button", { type: "button", className: "big " + cls, textContent: label, onclick });
+  const store = {
+    get: (k) => { try { return localStorage.getItem("play:" + k); } catch { return null; } },
+    set: (k, v) => { try { localStorage.setItem("play:" + k, v); } catch { /* private mode */ } },
+  };
+  async function api(body) {
+    const res = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw Object.assign(new Error(data.error || "server"), { code: data.error || "server" });
+    return data;
+  }
+  const deckFor = (id, items) => {
+    const d = window.DECKS.find((x) => x[0] === id);
+    const emoji = new Map(d ? d[3] : []);
+    return {
+      id, title: d ? d[1] : "Surprise deck", emoji: d ? d[2] : "💞",
+      items: (items || d[3].map((x) => x[0])).map((name) => ({ name, emoji: emoji.get(name) || "💞" })),
+    };
+  };
+  const randomDeck = (not) => {
+    const pool = window.DECKS.filter((d) => d[0] !== not);
+    return deckFor(pool[Math.floor(Math.random() * pool.length)][0]);
+  };
+  const go = (hash) => { history.replaceState(null, "", HOME + "#" + hash); route(); };
+
+  // ---------- swiping ----------
+  function swipe(deck, intro, done) {
+    const answers = {};
+    let i = 0;
+    const count = h("p");
+    const stage = h("div", { className: "stage" });
+    const decide = (yes) => {
+      if (i >= deck.items.length) return;
+      const card = stage.lastElementChild;
+      answers[deck.items[i++].name] = yes;
+      card.classList.add("go");
+      card.style.transform = `translateX(${yes ? 130 : -130}%) rotate(${yes ? 18 : -18}deg)`;
+      card.style.opacity = "0";
+      setTimeout(() => (i < deck.items.length ? draw() : done(answers)), 200);
+    };
+    function card(item, under) {
+      const yes = h("span", { className: "stamp yes", textContent: "YES" });
+      const no = h("span", { className: "stamp no", textContent: "NOPE" });
+      const el = h("div", { className: "card" + (under ? " under" : "") },
+        h("div", { className: "e", textContent: item.emoji }), h("div", { className: "t", textContent: item.name }), yes, no);
+      if (under) return el;
+      let start = null, dx = 0;
+      el.onpointerdown = (e) => { start = e.clientX; el.setPointerCapture(e.pointerId); el.classList.remove("go"); };
+      el.onpointermove = (e) => {
+        if (start === null) return;
+        dx = e.clientX - start;
+        el.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
+        yes.style.opacity = dx > 30 ? 1 : 0;
+        no.style.opacity = dx < -30 ? 1 : 0;
+      };
+      el.onpointerup = el.onpointercancel = () => {
+        if (start === null) return;
+        start = null;
+        if (Math.abs(dx) > 90) decide(dx > 0);
+        else { el.classList.add("go"); el.style.transform = ""; yes.style.opacity = no.style.opacity = 0; }
+        dx = 0;
+      };
+      return el;
+    }
+    function draw() {
+      count.textContent = `${i + 1} of ${deck.items.length}`;
+      const next = deck.items[i + 1];
+      stage.replaceChildren(...[next && card(next, true), card(deck.items[i], false)].filter(Boolean));
+    }
+    draw();
+    document.onkeydown = (e) => { if (e.key === "ArrowRight") decide(true); if (e.key === "ArrowLeft") decide(false); };
+    show(...intro, h("span", { className: "tag", textContent: `${deck.emoji} ${deck.title}` }), count, stage,
+      h("div", { className: "row" },
+        h("button", { type: "button", className: "round no", textContent: "✕", ariaLabel: "Nope", onclick: () => decide(false) }),
+        h("button", { type: "button", className: "round yes", textContent: "♥", ariaLabel: "Yes", onclick: () => decide(true) })),
+      h("p", { textContent: "Right for yes. Left for nope." }));
+  }
+
+  // Sends one partner's swipes, with a retry so a bad connection doesn't lose them.
+  async function submit(body, then) {
+    document.onkeydown = null;
+    show(h("h1", { textContent: "Saving…" }));
+    try {
+      const v = await api({ action: "play", ...body });
+      store.set(v.code, v.token);
+      then(v);
+    } catch (e) {
+      if (e.code === "expired") return message("This challenge expired", "Start a fresh one and send it back.");
+      if (e.code === "already_played") return go(`${body.code}.${body.token}`);
+      if (e.code === "full") return message("This one's full", "Too many couples took it. Start your own.");
+      show(h("h1", { textContent: "That didn't send" }), h("p", { textContent: "Check your connection and try again." }),
+        button("Try again", () => submit(body, then), "pink"));
+    }
+  }
+
+  function message(title, text) {
+    show(h("h1", { textContent: title }), h("p", { textContent: text }),
+      button("Play a new round", () => { history.replaceState(null, "", HOME); route(); }, "pink"), stores());
+  }
+
+  // ---------- sharing ----------
+  async function share(btn, url, text, file) {
+    const data = { text, url };
+    if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+      data.files = [file];
+      data.text = `${text} ${url}`; // some apps drop `url` when a file is attached
+      delete data.url;
+    }
+    if (navigator.share) {
+      try { await navigator.share(data); return; } catch (e) { if (e.name === "AbortError") return; }
+    }
+    const label = btn.textContent;
+    try { await navigator.clipboard.writeText(`${text} ${url}`); btn.textContent = "Link copied ✓"; }
+    catch { window.prompt("Copy this link", url); }
+    setTimeout(() => { btn.textContent = label; }, 2000);
+  }
+
+  function scoreCard(score, total, deck) {
+    const c = h("canvas", { width: 1080, height: 1350 });
+    const g = c.getContext("2d");
+    const bg = g.createLinearGradient(0, 0, 500, 1350);
+    bg.addColorStop(0, "#ffb3d9"); bg.addColorStop(0.55, "#dccfff"); bg.addColorStop(1, "#a9defa");
+    g.fillStyle = bg; g.fillRect(0, 0, 1080, 1350);
+    g.fillStyle = "#2a1030"; g.fillRect(112, 242, 880, 880);
+    g.fillStyle = "#fff"; g.fillRect(90, 220, 880, 880);
+    g.lineWidth = 8; g.strokeStyle = "#2a1030"; g.strokeRect(90, 220, 880, 880);
+    g.textAlign = "center"; g.fillStyle = "#2a1030";
+    const text = (s, y, px) => { g.font = `700 ${px}px Fredoka, ui-rounded, system-ui, sans-serif`; g.fillText(s, 540, y, 820); };
+    text("COUPLE CHALLENGE", 140, 56);
+    text(`${deck.emoji} ${deck.title}`, 370, 64);
+    text(`${score}/${total}`, 700, 300);
+    text("in sync", 820, 70);
+    text("Think you can beat us?", 1000, 64);
+    text("twoodle.app/play", 1240, 52);
+    return new Promise((ok) => c.toBlob((b) => ok(b && new File([b], "twoodle-challenge.png", { type: "image/png" })), "image/png"));
+  }
+
+  const stores = () => h("div", { className: "stores" },
+    h("a", { className: "big white", href: IOS, textContent: "iPhone" }),
+    h("a", { className: "big white", href: ANDROID, textContent: "Android" }));
+
+  // ---------- screens ----------
+  function handoff(code, token, deck) {
+    const partnerUrl = `${HOME}#${code}.${token}.b`;
+    const send = button("Send to my person 💌", () => share(send, partnerUrl, "Your turn! Swipe these 5 so we can see our score (no peeking at mine):"), "pink");
+    show(h("h1", { textContent: "Done! Now your person 👀" }),
+      h("p", { textContent: "Your picks stay hidden until they swipe too." }), send,
+      button("They're right here, pass the phone", () => go(`${code}.${token}.b`), "white"),
+      h("p", { textContent: "This page updates when they finish." }));
+    wait(code, token, () => go(`${code}.${token}`), (v) => v.me.done, deck);
+  }
+
+  function wait(code, token, then, ready) {
+    clearInterval(timer);
+    timer = setInterval(async () => {
+      if (document.hidden) return;
+      try { const v = await api({ action: "view", code, token }); if (v.me && ready(v)) then(v); } catch { /* keep trying */ }
+    }, 5000);
+  }
+
+  async function results(v, token) {
+    const deck = deckFor(v.category, v.items);
+    const total = deck.items.length;
+    const mine = v.me.score;
+    const file = await scoreCard(mine, total, deck);
+    const nodes = [];
+
+    if (!v.me.is_host && v.host && v.host.done) {
+      const theirs = v.host.score;
+      nodes.push(h("h1", { textContent: mine > theirs ? "You beat them! 🏆" : mine === theirs ? "Dead tie 🤝" : "They got you 😤" }),
+        h("div", { className: "vs" },
+          h("div", { className: "box" + (mine >= theirs ? " win" : "") }, h("b", { textContent: v.me.name || "You two" }), h("div", { className: "score", textContent: `${mine}/${total}` })),
+          h("div", { className: "box" + (theirs >= mine ? " win" : "") }, h("b", { textContent: v.host.name || "Them" }), h("div", { className: "score", textContent: `${theirs}/${total}` }))));
+    } else {
+      nodes.push(h("h1", { textContent: mine === total ? "Total soulmates 💞" : mine >= 3 ? "Pretty in sync" : "Opposites attract? 😂" }),
+        h("div", { className: "score", textContent: `${mine}/${total}` }),
+        h("p", { textContent: `${deck.emoji} ${deck.title}` }));
+    }
+    if (v.me.matches && v.me.matches.length) {
+      nodes.push(h("div", { className: "box chips" }, h("p", { textContent: "You matched on" }),
+        deck.items.filter((i) => v.me.matches.includes(i.name)).map((i) => h("span", { textContent: `${i.emoji} ${i.name}` }))));
+    }
+
+    const name = h("input", { maxLength: 20, placeholder: "Your couple name (optional)", value: v.me.name || "", ariaLabel: "Couple name" });
+    name.onchange = () => api({ action: "name", code: v.code, token, name: name.value }).catch(() => {});
+    // A guest couple gets its own link (their score) so the challenge keeps travelling.
+    // Fetched up front: phones only allow sharing straight from a tap.
+    let link = v.me.is_host ? { code: v.code, token } : null;
+    const getLink = () => api({ action: "fork", code: v.code, token }).then((f) => { link = f; store.set(f.code, f.token); });
+    if (!link) getLink().catch(() => {});
+    const challenge = button("Challenge a couple 🔥", async () => {
+      if (!link) { challenge.disabled = true; try { await getLink(); } catch { /* retried next tap */ } challenge.disabled = false; if (!link) return; }
+      if (name.value) api({ action: "name", code: link.code, token: link.token, name: name.value }).catch(() => {});
+      share(challenge, `${HOME}#${link.code}`, `We got ${mine}/${total} in sync. Bet you two can't beat it:`, file);
+    }, "pink");
+    nodes.push(name, challenge);
+
+    if (v.others.length) {
+      nodes.push(h("div", { className: "box" }, h("b", { textContent: v.me.is_host ? "Couples who took you on" : "Other couples" }),
+        h("ul", { className: "list" }, v.others.map((o) => h("li", null, h("span", { textContent: o.name || "Mystery couple" }), h("span", { textContent: `${o.score}/${total}` }))))));
+    }
+    nodes.push(button("New round, new deck", () => { history.replaceState(null, "", `${HOME}?from=${v.code}&not=${v.category}`); route(); }),
+      h("div", { className: "box" }, h("b", { textContent: "Want this every day?" }),
+        h("p", { textContent: "Twoodle has a daily swipe, a pet you raise together and doodles on each other's Home Screen." }), stores()));
+    show(...nodes);
+    // The host's page keeps watching for couples who take the challenge.
+    if (v.me.is_host) {
+      const seen = v.others.length;
+      wait(v.code, token, (n) => { if (document.activeElement !== name) results(n, token); }, (n) => n.others.length > seen);
+    }
+  }
+
+  // ---------- routing ----------
+  async function route() {
+    clearInterval(timer);
+    document.onkeydown = null;
+    let [code, token, side] = location.hash.slice(1).split(".");
+
+    if (!code) {
+      const q = new URLSearchParams(location.search);
+      const deck = randomDeck(q.get("not"));
+      return swipe(deck, [h("h1", { textContent: "How in sync are you two?" }), h("p", { textContent: "5 swipes each. Then challenge another couple." })],
+        (answers) => submit({ side: "a", category: deck.id, items: deck.items.map((i) => i.name), answers, from: q.get("from") || undefined },
+          (v) => { history.replaceState(null, "", `${HOME}#${v.code}.${v.token}`); handoff(v.code, v.token, deck); }));
+    }
+
+    token = token || store.get(code) || undefined;
+    let v;
+    try { v = await api({ action: "view", code, token }); }
+    catch (e) {
+      if (e.code === "not_found" || e.code === "bad_code") return message("That link doesn't work", "It may be mistyped or very old.");
+      return show(h("h1", { textContent: "Can't load that" }), h("p", { textContent: "Check your connection." }), button("Try again", route, "pink"));
+    }
+    const deck = deckFor(v.category, v.items);
+
+    if (v.me) {
+      if (v.me.done) return results(v, token);
+      if (v.expired) return message("This challenge expired", "Start a fresh one and send it back.");
+      if (side === "b" && !v.me.b_done) {
+        return swipe(deck, [h("h1", { textContent: "Your turn 👀" }), h("p", { textContent: "Swipe honestly. See your score after card 5." })],
+          (answers) => submit({ code, token, side: "b", answers }, (n) => { history.replaceState(null, "", `${HOME}#${code}.${token}`); results(n, token); }));
+      }
+      return handoff(code, token, deck);
+    }
+
+    if (v.expired) return message("This challenge expired", "Start a fresh one and send it back.");
+    const who = (v.host && v.host.name) || "A couple";
+    const headline = v.host && v.host.done ? `${who} got ${v.host.score}/5. Beat them.` : `${who} challenged you`;
+    swipe(deck, [h("h1", { textContent: headline }), h("p", { textContent: "You swipe, then your person. No app needed." })],
+      (answers) => submit({ code, side: "a", answers }, (n) => { history.replaceState(null, "", `${HOME}#${n.code}.${n.token}`); handoff(n.code, n.token, deck); }));
+  }
+
+  window.addEventListener("hashchange", route);
+  route();
+})();
