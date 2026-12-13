@@ -28,13 +28,13 @@
     return data;
   }
   // Anonymous counts only: no names, codes or answers. One random id per browser.
-  function track(event) {
+  function track(event, props) {
     let id = store.get("aid");
     if (!id) { id = crypto.randomUUID(); store.set("aid", id); }
     fetch("https://us.i.posthog.com/i/v0/e/", {
       method: "POST", keepalive: true, headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ api_key: "phc_n8VRzTBTHy5SeVntrFxjPRWhaKUt2RoyEtHz4h5e2AQs", event, distinct_id: id,
-        properties: { $process_person_profile: false, platform: "web" } }),
+        properties: { $process_person_profile: false, platform: "web", ...props } }),
     }).catch(() => {});
   }
   const deckFor = (id, items) => {
@@ -125,7 +125,7 @@
 
   function message(title, text) {
     show(h("h1", { textContent: title }), h("p", { textContent: text }),
-      button("Play a new round", () => { history.replaceState(null, "", HOME); route(); }, "pink"), stores());
+      button("Play a new round", () => { history.replaceState(null, "", HOME); route(); }, "pink"), stores("message"));
   }
 
   // ---------- sharing ----------
@@ -189,9 +189,23 @@
     return new Promise((ok) => c.toBlob((b) => ok(b && new File([b], "twoodle-challenge.png", { type: "image/png" })), "image/png"));
   }
 
-  const stores = () => h("div", { className: "stores" },
-    h("a", { className: "big white", href: IOS, textContent: "iPhone" }),
-    h("a", { className: "big white", href: ANDROID, textContent: "Android" }));
+  // Store buttons; the visitor's own phone goes first. Taps are counted.
+  const stores = (place) => {
+    const link = (os, href, textContent) => h("a", { className: "big white", href, textContent, onclick: () => track("store_tapped", { os, place }) });
+    const ios = link("ios", IOS, "iPhone"), android = link("android", ANDROID, "Android");
+    return h("div", { className: "stores" }, /android/i.test(navigator.userAgent) ? [android, ios] : [ios, android]);
+  };
+
+  // A small drawn phone: a doodle sitting on a partner's Home Screen.
+  const phone = () => {
+    const el = h("div", { className: "mini", role: "img", ariaLabel: "A doodle from your partner on a phone Home Screen" });
+    el.innerHTML = '<div class="phone"><div class="time"><b>9:41</b></div><div class="widget">' +
+      '<svg viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect width="100" height="100" fill="#fff7d6"/>' +
+      '<path class="draw" pathLength="1" d="M50 78 C20 60 17 37 33 33 C42 31 48 36 50 42 C52 36 58 31 67 33 C83 37 80 60 50 78 Z" stroke="#ff4fa3" stroke-width="5"/>' +
+      '<path class="draw two" pathLength="1" d="M20 88 q6 -9 12 0 t12 0 t12 0 t12 0" stroke="#2a1030" stroke-width="3.5"/></svg>' +
+      '<span class="from">from your person</span></div><div class="dock"><i></i><i></i><i></i><i></i></div></div>';
+    return el;
+  };
 
   // ---------- screens ----------
   function handoff(code, token, deck) {
@@ -248,14 +262,16 @@
       share(challenge, `${HOME}#${link.code}`, `We matched ${mine}/${total} in this couples swipe game. You two swipe 5 cards each and try to beat us:`, file);
     }, "pink");
     nodes.push(name, challenge);
+    nodes.push(h("div", { className: "box promo" }, phone(),
+      h("div", null, h("b", { textContent: `You matched ${mine}/${total}. Keep it going.` }),
+        h("p", { textContent: "Twoodle gives you two a daily swipe, a pet you raise together, and doodles on each other's Home Screen." })),
+      stores("results")));
 
     if (v.others.length) {
       nodes.push(h("div", { className: "box" }, h("b", { textContent: v.me.is_host ? "Couples who took you on" : "Other couples" }),
         h("ul", { className: "list" }, v.others.map((o) => h("li", null, h("span", { textContent: o.name || "Mystery couple" }), h("span", { textContent: `${o.score}/${total}` }))))));
     }
-    nodes.push(button("New round, new deck", () => { history.replaceState(null, "", `${HOME}?from=${v.code}&not=${v.category}`); route(); }),
-      h("div", { className: "box" }, h("b", { textContent: "Want this every day?" }),
-        h("p", { textContent: "Twoodle has a daily swipe, a pet you raise together and doodles on each other's Home Screen." }), stores()));
+    nodes.push(button("New round, new deck", () => { history.replaceState(null, "", `${HOME}?from=${v.code}&not=${v.category}`); route(); }));
     show(...nodes);
     // The host's page keeps watching for couples who take the challenge.
     if (v.me.is_host) {

@@ -35,3 +35,16 @@ body.play{min-height:100dvh;display:flex;flex-direction:column;background:linear
 .list li{display:flex;justify-content:space-between;gap:10px;font-weight:800;padding:6px 0;border-top:2px dashed var(--lilac);overflow-wrap:anywhere}
 .stores{display:flex;gap:10px}
 .stores a{font-size:16px}
+.promo{display:grid;grid-template-columns:108px 1fr;gap:6px 14px;align-items:center;text-align:left}
+.promo b{font:600 19px/1.2 var(--display)}
+.promo p{font-size:14px;margin:6px 0 0}
+.promo .stores{grid-column:1/-1}
+.promo .stores a{margin:8px 0 2px;text-align:center}
+.mini .phone{width:104px;padding:6px 7px 8px;border-width:3px;border-radius:22px;box-shadow:3px 3px 0 var(--plum)}
+.mini .phone::before{top:5px;width:30px;height:8px;margin-left:-15px}
+.mini .time{margin-top:13px}
+.mini .time b{font-size:22px}
+.mini .widget{margin-top:8px;border-width:2px;border-radius:13px;box-shadow:2px 2px 0 var(--plum)}
+.mini .from{display:none}
+.mini .dock{padding-top:6px}
+.mini .dock i{width:15px;height:15px;border-width:1.5px;border-radius:5px}
