@@ -133,23 +133,47 @@
     setTimeout(() => { btn.textContent = label; }, 2000);
   }
 
-  function scoreCard(score, total, deck) {
+  async function scoreCard(score, total, deck) {
+    const font = (px) => `700 ${px}px Fredoka, ui-rounded, system-ui, sans-serif`;
+    try { await document.fonts.load(font(60)); } catch { /* system font */ }
     const c = h("canvas", { width: 1080, height: 1350 });
     const g = c.getContext("2d");
+    const ink = "#2a1030";
     const bg = g.createLinearGradient(0, 0, 500, 1350);
     bg.addColorStop(0, "#ffb3d9"); bg.addColorStop(0.55, "#dccfff"); bg.addColorStop(1, "#a9defa");
     g.fillStyle = bg; g.fillRect(0, 0, 1080, 1350);
-    g.fillStyle = "#2a1030"; g.fillRect(112, 242, 880, 880);
-    g.fillStyle = "#fff"; g.fillRect(90, 220, 880, 880);
-    g.lineWidth = 8; g.strokeStyle = "#2a1030"; g.strokeRect(90, 220, 880, 880);
-    g.textAlign = "center"; g.fillStyle = "#2a1030";
-    const text = (s, y, px) => { g.font = `700 ${px}px Fredoka, ui-rounded, system-ui, sans-serif`; g.fillText(s, 540, y, 820); };
-    text("COUPLE CHALLENGE", 140, 56);
-    text(`${deck.emoji} ${deck.title}`, 370, 64);
-    text(`${score}/${total}`, 700, 300);
-    text("in sync", 820, 70);
-    text("Think you can beat us?", 1000, 64);
-    text("twoodle.app/play", 1240, 52);
+    g.textAlign = "center";
+    const text = (s, x, y, px, max = 960) => { g.fillStyle = ink; g.font = font(px); g.fillText(s, x, y, max); };
+    // Rounded box with the site's hard drop shadow.
+    const box = (x, y, w, ht, r, fill) => {
+      const path = (dx) => { g.beginPath(); g.roundRect(x + dx, y + dx, w, ht, r); };
+      path(12); g.fillStyle = ink; g.fill();
+      path(0); g.fillStyle = fill; g.fill(); g.lineWidth = 7; g.strokeStyle = ink; g.stroke();
+    };
+    const tilted = (x, y, deg, draw) => { g.save(); g.translate(x, y); g.rotate(deg * Math.PI / 180); draw(); g.restore(); };
+    const card = (item, x, y, deg) => tilted(x, y, deg, () => {
+      box(-145, -215, 290, 430, 44, "#fff");
+      text(item.emoji, 0, 35, 170);
+      text(item.name, 0, 150, 40, 250);
+    });
+    const stamp = (word, x, y, deg, fill) => tilted(x, y, deg, () => { box(-95, -44, 190, 88, 20, fill); text(word, 0, 19, 54); });
+
+    text("TWOODLE COUPLE CHALLENGE", 540, 90, 42);
+    text("Are you two more", 540, 205, 100);
+    text("in sync than us?", 540, 310, 100);
+    card(deck.items[1], 212, 615, -9);
+    card(deck.items[2], 868, 615, 9);
+    card(deck.items[0], 540, 590, 0);
+    stamp("NOPE", 170, 420, -14, "#dccfff");
+    stamp("YES!", 910, 420, 14, "#ffb3d9");
+
+    box(80, 850, 920, 245, 44, "#fff");
+    text(`We matched ${score} of ${total}`, 540, 940, 68, 860);
+    for (let i = 0; i < total; i++) text(i < score ? "💗" : "🤍", 540 + (i - (total - 1) / 2) * 130, 1050, 80);
+
+    box(120, 1140, 840, 100, 50, "#ffe27a");
+    text("You each swipe 5 cards. Beat us!", 540, 1206, 48, 780);
+    text("No app needed  •  twoodle.app/play", 540, 1308, 42);
     return new Promise((ok) => c.toBlob((b) => ok(b && new File([b], "twoodle-challenge.png", { type: "image/png" })), "image/png"));
   }
 
@@ -209,7 +233,7 @@
     const challenge = button("Challenge a couple 🔥", async () => {
       if (!link) { challenge.disabled = true; try { await getLink(); } catch { /* retried next tap */ } challenge.disabled = false; if (!link) return; }
       if (name.value) api({ action: "name", code: link.code, token: link.token, name: name.value }).catch(() => {});
-      share(challenge, `${HOME}#${link.code}`, `We got ${mine}/${total} in sync. Bet you two can't beat it:`, file);
+      share(challenge, `${HOME}#${link.code}`, `We matched ${mine}/${total} in this couples swipe game. You two swipe 5 cards each and try to beat us:`, file);
     }, "pink");
     nodes.push(name, challenge);
 
