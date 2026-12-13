@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://twoodle.app/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://twoodle.app/guides/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://twoodle.app/guides/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://twoodle.app/guides/draw-on-partners-lock-screen/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://twoodle.app/guides/best-apps-for-couples-widgets/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://twoodle.app/guides/lovebox-alternative-app/</loc><lastmod>2026-12-12</lastmod></url>
@@ -191,6 +191,10 @@
   <url><loc>https://twoodle.app/pt/guias/dia-dos-namorados-a-distancia/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://twoodle.app/fr/guides/saint-valentin-a-distance/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://twoodle.app/de/ratgeber/valentinstag-fernbeziehung/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://twoodle.app/es/guias/cartas-abreme-cuando/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://twoodle.app/pt/guias/cartas-abra-quando/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://twoodle.app/fr/guides/lettres-a-ouvrir-quand/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://twoodle.app/de/ratgeber/oeffne-wenn-briefe/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://twoodle.app/support/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://twoodle.app/privacy/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://twoodle.app/guides/long-distance-first-visit-plan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -204,4 +208,5 @@
   <url><loc>https://twoodle.app/guides/twoodle-pricing-is-it-free/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://twoodle.app/guides/long-distance-relationship-visit-budget/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://twoodle.app/guides/long-distance-valentines-day-ideas/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://twoodle.app/guides/long-distance-open-when-letters/</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>

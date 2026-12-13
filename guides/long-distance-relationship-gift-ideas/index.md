@@ -79,6 +79,8 @@ Planning the whole day, not just the parcel? See our [long-distance birthday ide
 
 Building a whole box? See our [long-distance care package ideas](https://twoodle.app/guides/long-distance-care-package-ideas/).
 
+Want something they can save for later? Try [open when letters](https://twoodle.app/guides/long-distance-open-when-letters/), one envelope per moment.
+
 ## FAQ
 
 ### What is a good gift for a long-distance relationship?

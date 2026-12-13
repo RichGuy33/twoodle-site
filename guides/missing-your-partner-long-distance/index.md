@@ -67,6 +67,8 @@ If what you miss most is touch, here are [ways to send a touch from far away](ht
 
 When a message isn't enough, put together a [long-distance care package](https://twoodle.app/guides/long-distance-care-package-ideas/).
 
+Want something they can save for later? Try [open when letters](https://twoodle.app/guides/long-distance-open-when-letters/), one envelope per moment.
+
 ## FAQ
 
 ### Is it normal to miss your partner this much in a long-distance relationship?

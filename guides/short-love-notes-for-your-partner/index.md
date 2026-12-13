@@ -92,6 +92,8 @@ If you're apart, notes pair well with a plan for the week; see [how to stay conn
 
 Twoodle is an iPhone app (iOS 18 or later) for couples. It sends doodles to your partner's Home Screen widget, and has Lock Screen widgets for love notes and days together. It is not a messaging app, and doodles don't go to the Lock Screen. Twoodle is also available on Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Comparing options? See the [best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/).
 
+Want something they can save for later? Try [open when letters](https://twoodle.app/guides/long-distance-open-when-letters/), one envelope per moment.
+
 ## FAQ
 
 ### What is a good short love note for your partner?

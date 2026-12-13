@@ -91,6 +91,8 @@ Need words for the tags? Borrow from these [short love notes](https://twoodle.ap
 
 We make Twoodle, so weigh this accordingly. It can't ship socks. What it can do is fill the days between parcels: in the iPhone app, a doodle goes to your partner's Home Screen widget, and there are Love Note and Days Together widgets too. Twoodle is available for iPhone (iOS 18 or later) and Android. A [countdown to your next visit](https://twoodle.app/guides/long-distance-countdown-until-we-meet/) pairs nicely with the dated envelope.
 
+Want something they can save for later? Try [open when letters](https://twoodle.app/guides/long-distance-open-when-letters/), one envelope per moment.
+
 ## FAQ
 
 ### What should I put in a long-distance care package?
