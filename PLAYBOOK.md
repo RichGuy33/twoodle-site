@@ -59,6 +59,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-10: requested 5, all confirmed (long-distance-relationship-bucket-list en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-11: requested 5, all confirmed (long-distance-relationship-visit-budget en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-12: requested 5, all confirmed (long-distance-valentines-day-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-13: requested 5, all confirmed (long-distance-open-when-letters en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -128,6 +129,8 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 (confirmed on the Scheduled tab 2026-12-11 via search "visit budget". The Scheduled tab now lists only reels besides this post. 1 per day from here.)
 - long-distance-valentines-day-ideas: scheduled 2026-12-12 5:30pm
 (confirmed on the Scheduled tab 2026-12-12 via search "Valentine"; the spinner hung after Schedule but it saved. 12-11 post not re-checked this run.)
+- long-distance-open-when-letters: scheduled 2026-12-13 5:30pm
+(confirmed on the Scheduled tab 2026-12-13 via search "open when"; 12-12 post not re-checked this run.)
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
