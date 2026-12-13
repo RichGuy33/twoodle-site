@@ -265,6 +265,7 @@
     nodes.push(h("div", { className: "box promo" }, phone(),
       h("div", null, h("b", { textContent: `You matched ${mine}/${total}. Keep it going.` }),
         h("p", { textContent: "Twoodle gives you two a daily swipe, a pet you raise together, and doodles on each other's Home Screen." })),
+      !v.me.is_host && v.friend ? h("p", { className: "friend", textContent: `Got the app? Enter friend code ${v.code} under Rewards to thank the couple who sent you.` }) : null,
       stores("results")));
 
     if (v.others.length) {

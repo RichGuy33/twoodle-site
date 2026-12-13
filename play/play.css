@@ -38,7 +38,7 @@ body.play{min-height:100dvh;display:flex;flex-direction:column;background:linear
 .promo{display:grid;grid-template-columns:108px 1fr;gap:6px 14px;align-items:center;text-align:left}
 .promo b{font:600 19px/1.2 var(--display)}
 .promo p{font-size:14px;margin:6px 0 0}
-.promo .stores{grid-column:1/-1}
+.promo .stores,.promo .friend{grid-column:1/-1}
 .promo .stores a{margin:8px 0 2px;text-align:center}
 .mini .phone{width:104px;padding:6px 7px 8px;border-width:3px;border-radius:22px;box-shadow:3px 3px 0 var(--plum)}
 .mini .phone::before{top:5px;width:30px;height:8px;margin-left:-15px}
