@@ -27,6 +27,16 @@
     if (!res.ok) throw Object.assign(new Error(data.error || "server"), { code: data.error || "server" });
     return data;
   }
+  // Anonymous counts only: no names, codes or answers. One random id per browser.
+  function track(event) {
+    let id = store.get("aid");
+    if (!id) { id = crypto.randomUUID(); store.set("aid", id); }
+    fetch("https://us.i.posthog.com/i/v0/e/", {
+      method: "POST", keepalive: true, headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ api_key: "phc_n8VRzTBTHy5SeVntrFxjPRWhaKUt2RoyEtHz4h5e2AQs", event, distinct_id: id,
+        properties: { $process_person_profile: false, platform: "web" } }),
+    }).catch(() => {});
+  }
   const deckFor = (id, items) => {
     const d = window.DECKS.find((x) => x[0] === id);
     const emoji = new Map(d ? d[3] : []);
@@ -100,6 +110,8 @@
     show(h("h1", { textContent: "Saving…" }));
     try {
       const v = await api({ action: "play", ...body });
+      // A guest couple has finished once both partners have swiped.
+      if (v.me && !v.me.is_host && v.me.done) track("challenge_friend_finished");
       store.set(v.code, v.token);
       then(v);
     } catch (e) {
@@ -274,6 +286,8 @@
       return show(h("h1", { textContent: "Can't load that" }), h("p", { textContent: "Check your connection." }), button("Try again", route, "pink"));
     }
     const deck = deckFor(v.category, v.items);
+    // Someone who isn't part of this couple yet opened their challenge.
+    if (!v.me) track("challenge_link_opened");
 
     if (v.me) {
       if (v.me.done) return results(v, token);
