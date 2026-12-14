@@ -48,6 +48,8 @@ Routines survive when they're cheap. Pick one or two from the list, not all ten.
 
 On the nights when missing them hits harder than usual, see our guide to [what helps when you miss your partner](https://twoodle.app/guides/missing-your-partner-long-distance/). Want the last signal of the night to be a tap? See [long-distance touch apps](https://twoodle.app/guides/long-distance-touch-apps/).
 
+If tonight follows a rough day, start with [how to comfort your partner from far away](https://twoodle.app/guides/how-to-comfort-your-partner-long-distance/).
+
 ## How Twoodle fits in
 
 We make Twoodle, an iPhone app for couples that sends doodles to your partner's Home Screen widget. For a goodnight ritual that means you draw something small and your partner sees it on their Home Screen the next time they look at their phone, with no app to open and no pressure to answer. You can pair it with a Love Note widget for a short message, and the Days Together widget keeps your count on the Lock Screen.

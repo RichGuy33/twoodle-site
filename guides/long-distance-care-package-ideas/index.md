@@ -93,6 +93,8 @@ We make Twoodle, so weigh this accordingly. It can't ship socks. What it can do 
 
 Want something they can save for later? Try [open when letters](https://twoodle.app/guides/long-distance-open-when-letters/), one envelope per moment.
 
+Sending a box because they're having a hard week? Read [how to comfort your partner long distance](https://twoodle.app/guides/how-to-comfort-your-partner-long-distance/) too.
+
 ## FAQ
 
 ### What should I put in a long-distance care package?

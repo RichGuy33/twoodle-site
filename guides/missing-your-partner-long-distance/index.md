@@ -69,6 +69,8 @@ When a message isn't enough, put together a [long-distance care package](https:/
 
 Want something they can save for later? Try [open when letters](https://twoodle.app/guides/long-distance-open-when-letters/), one envelope per moment.
 
+When it's their turn to struggle, see [how to comfort your partner from far away](https://twoodle.app/guides/how-to-comfort-your-partner-long-distance/).
+
 ## FAQ
 
 ### Is it normal to miss your partner this much in a long-distance relationship?
