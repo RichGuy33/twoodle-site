@@ -879,6 +879,28 @@
    "title": "O Twoodle é grátis? O que está incluído, quanto custa o Pro e a pegadinha"
   }
  },
+ "what-to-talk-about-long-distance": {
+  "de": {
+   "desc": "Nichts mehr zu erzählen am Telefon? Warum das passiert, ein 2-Minuten-Trick für zähe Anrufe, 24 Themen nach Energielevel und wann Schweigen völlig okay ist.",
+   "slug": "worueber-reden-fernbeziehung",
+   "title": "Worüber reden in der Fernbeziehung, wenn der Gesprächsstoff ausgeht"
+  },
+  "es": {
+   "desc": "¿No sabéis de qué hablar a distancia? Por qué pasa, un arreglo de 2 minutos para una llamada sosa, 24 temas según la energía y cuándo el silencio está bien.",
+   "slug": "de-que-hablar-con-tu-pareja-a-distancia",
+   "title": "De qué hablar con tu pareja a distancia cuando no hay tema"
+  },
+  "fr": {
+   "desc": "Plus rien à vous dire au téléphone ? Pourquoi ça arrive, une parade en 2 minutes pour un appel plat, 24 sujets selon votre énergie et quand le silence va très bien.",
+   "slug": "de-quoi-parler-relation-a-distance",
+   "title": "De quoi parler en relation à distance quand on n'a plus rien à dire"
+  },
+  "pt": {
+   "desc": "Acabou o assunto no namoro à distância? Por que acontece, um conserto de 2 minutos para a ligação morna, 24 assuntos por nível de energia e quando o silêncio está ok.",
+   "slug": "o-que-conversar-namoro-a-distancia",
+   "title": "O que conversar no namoro à distância quando acaba o assunto"
+  }
+ },
  "widgetable-alternative": {
   "de": {
    "desc": "Widgetable zielt auf Freunde, mit Haustieren, Diamanten und Werbung. Wenn du deinem Partner nur Zeichnungen schicken willst: So schlägt sich Twoodle, und wann Widgetable gewinnt.",

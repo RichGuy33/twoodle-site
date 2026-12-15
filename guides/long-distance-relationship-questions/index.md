@@ -88,6 +88,8 @@ For the wider routine around all of this, see [how to stay connected without tex
 
 And if you are still working out how often to talk at all, read [how often long-distance couples should talk](https://twoodle.app/guides/how-often-should-long-distance-couples-talk/).
 
+Already asked everything and the call is still quiet? Here's [what to talk about long distance when you run out of things to say](https://twoodle.app/guides/what-to-talk-about-long-distance/).
+
 When talking gets stale, a game can reset the mood: see [12 long-distance relationship games](https://twoodle.app/guides/long-distance-relationship-games/). If you'd rather play than interview each other, try these [games to play over the phone](https://twoodle.app/guides/games-to-play-over-the-phone/).
 
 ## Where Twoodle fits (and where it doesn't)

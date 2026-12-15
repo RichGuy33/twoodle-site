@@ -65,6 +65,8 @@ This is the most common problem, and it's rarely about the number. Try this orde
 
 If the gap persists, it may be a bigger conversation than frequency, and that's worth having kindly and honestly.
 
+Got the rhythm but not the topics? See [what to talk about when you run out of things to say](https://twoodle.app/guides/what-to-talk-about-long-distance/).
+
 Calls feeling flat? Give them a job with a game from our list of [long-distance relationship games](https://twoodle.app/guides/long-distance-relationship-games/).
 
 If the problem is less "how often" and more "I miss them right now," see [what helps when you miss your partner](https://twoodle.app/guides/missing-your-partner-long-distance/).
