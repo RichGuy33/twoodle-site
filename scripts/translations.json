@@ -131,6 +131,28 @@
    "title": "Como desenhar na tela do iPhone do seu parceiro (widgets e Tela de Bloqueio)"
   }
  },
+ "drawing-games-for-long-distance-couples": {
+  "de": {
+   "desc": "12 Zeichenspiele für Paare in Fernbeziehung, per Videocall oder über Zeitzonen hinweg, mit Regeln und Dauer. Papier und Handy reichen.",
+   "slug": "zeichenspiele-fuer-paare-fernbeziehung",
+   "title": "12 Zeichenspiele für Paare in Fernbeziehung (ohne Talent)"
+  },
+  "es": {
+   "desc": "12 juegos de dibujo para parejas a distancia, por videollamada o con husos horarios distintos, con reglas y duración. Basta con papel y el móvil.",
+   "slug": "juegos-de-dibujo-para-parejas-a-distancia",
+   "title": "12 juegos de dibujo para parejas a distancia (sin saber dibujar)"
+  },
+  "fr": {
+   "desc": "12 jeux de dessin pour un couple à distance, en visio ou avec du décalage horaire, avec les règles et la durée. Une feuille et un téléphone suffisent.",
+   "slug": "jeux-de-dessin-couple-a-distance",
+   "title": "12 jeux de dessin en couple à distance (sans savoir dessiner)"
+  },
+  "pt": {
+   "desc": "12 jogos de desenho para casais à distância, por videochamada ou com fusos diferentes, com regras e duração. Papel e celular bastam.",
+   "slug": "jogos-de-desenho-para-casais-a-distancia",
+   "title": "12 jogos de desenho para casais à distância (sem saber desenhar)"
+  }
+ },
  "games-to-play-over-the-phone": {
   "de": {
    "desc": "15 Spiele am Telefon für Paare, nur mit eurer Stimme: kurze Regeln, welches passt, wenn ihr müde seid, und keine App zum Herunterladen.",

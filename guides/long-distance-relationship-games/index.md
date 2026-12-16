@@ -56,6 +56,8 @@ We make Twoodle, an iPhone app that sends doodles to your partner's Home Screen 
 
 Honest limits: doodles land on the Home Screen widget, not the Lock Screen, and Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. These are US App Store prices and may vary in your country, so check the App Store. You don't need Twoodle for any other game on this list.
 
+If the doodle games are your favorites, we made a whole list of [12 drawing games for long-distance couples](https://twoodle.app/guides/drawing-games-for-long-distance-couples/), with rules for calls and for different time zones.
+
 ## Make it stick
 
 - **Keep it short.** Fifteen to thirty minutes. Stop while it's fun.
