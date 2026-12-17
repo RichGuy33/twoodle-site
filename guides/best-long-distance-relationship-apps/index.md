@@ -66,6 +66,8 @@ Thinking about a touch bracelet? Compare [apps like Bond Touch](https://twoodle.
 
 Not everything useful is an app. See our [tools for long-distance relationships](https://twoodle.app/guides/long-distance-relationship-tools/), sorted by the problem each one solves.
 
+On a budget? Here are [free apps for long-distance couples](https://twoodle.app/guides/free-apps-for-long-distance-couples/), with the catch for each one.
+
 ## FAQ
 
 ### What is the best app for a long-distance relationship?

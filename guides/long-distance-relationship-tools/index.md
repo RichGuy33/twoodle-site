@@ -121,6 +121,8 @@ Skip anything that only one of you will open. And treat location sharing as a se
 
 For film night, see [how to watch movies together long distance](https://twoodle.app/guides/how-to-watch-movies-together-long-distance/).
 
+On a budget? Here are [free apps for long-distance couples](https://twoodle.app/guides/free-apps-for-long-distance-couples/), with the catch for each one.
+
 ## FAQ
 
 ### What tools help a long-distance relationship?

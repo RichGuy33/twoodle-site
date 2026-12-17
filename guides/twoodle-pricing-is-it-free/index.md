@@ -69,6 +69,8 @@ And yes, your partner needs the app too. Twoodle is built for exactly two people
 
 If you want zero subscriptions, Twoodle probably isn't your pick, and that's fine. Compare a few options in our [roundup of couples widget apps](https://twoodle.app/guides/best-apps-for-couples-widgets/), or read how we stack up in [our Lovebox comparison](https://twoodle.app/guides/lovebox-alternative-app/). To see what you'd be paying for first, here's [how the Home Screen widget works](https://twoodle.app/guides/how-to-add-couples-widget-iphone-home-screen/), and what's possible with a [partner's Lock Screen](https://twoodle.app/guides/draw-on-partners-lock-screen/).
 
+On a budget? Here are [free apps for long-distance couples](https://twoodle.app/guides/free-apps-for-long-distance-couples/), with the catch for each one.
+
 ## FAQ
 
 ### Is Twoodle free?
