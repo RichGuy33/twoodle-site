@@ -83,7 +83,7 @@ No. It's about doodles, notes, moods, distance and your days together.
 
 It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Check the App Store page for current prices.
 
-Comparing more than two apps? See our [roundup of the best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/). If you're weighing another all-in-one app, read our [Couple Joy alternative guide](https://twoodle.app/guides/couple-joy-alternative/), or the [noteit and LokLok alternatives](https://twoodle.app/guides/noteit-loklok-alternative/).
+Comparing more than two apps? See our [roundup of the best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/). If you're weighing another all-in-one app, read our [Couple Joy alternative guide](https://twoodle.app/guides/couple-joy-alternative/), or the [noteit and LokLok alternatives](https://twoodle.app/guides/noteit-loklok-alternative/). Want to browse by kind of cute instead? See [cute apps for couples](https://twoodle.app/guides/cute-apps-for-couples/).
 
 Building a whole long-distance setup, not just a widget? See our guide to the [best apps for long-distance relationships](https://twoodle.app/guides/best-long-distance-relationship-apps/).
 

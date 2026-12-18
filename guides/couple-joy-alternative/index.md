@@ -77,7 +77,7 @@ No. It's about doodles, notes, moods and widgets.
 
 It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Check the App Store page for current prices.
 
-Comparing more than two apps? See our [roundup of the best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/), or our take on a [Lovebox alternative with no hardware](https://twoodle.app/guides/lovebox-alternative-app/).
+Comparing more than two apps? See our [roundup of the best couples widget apps for iPhone](https://twoodle.app/guides/best-apps-for-couples-widgets/), or our take on a [Lovebox alternative with no hardware](https://twoodle.app/guides/lovebox-alternative-app/). Browsing by mood? Try [cute apps for couples](https://twoodle.app/guides/cute-apps-for-couples/).
 
 > **Try the lighter version** Draw something terrible. They'll love it anyway. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 

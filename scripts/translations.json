@@ -87,6 +87,28 @@
    "title": "Alternativa ao Couple Joy: um jeito mais simples de ficar perto no iPhone"
   }
  },
+ "cute-apps-for-couples": {
+  "de": {
+   "desc": "Süße Apps für Paare nach Art von süß: Haustiere, Widgets, Zeichnungen, Armbänder. Was jede kann, was sie kostet und welche zu euch passt.",
+   "slug": "suesse-apps-fuer-paare",
+   "title": "Süße Apps für Paare: 4 Arten von süß und was jede kostet"
+  },
+  "es": {
+   "desc": "Apps bonitas para parejas según el tipo de ternura: mascotas, widgets, dibujos, pulseras. Qué hace cada una, cuánto cuesta y cuál encaja con vosotros.",
+   "slug": "apps-bonitas-para-parejas",
+   "title": "Apps bonitas para parejas: 4 tipos de ternura y lo que cuesta cada una"
+  },
+  "fr": {
+   "desc": "Applis mignonnes pour couples selon le genre de mignon : animaux, widgets, dessins, bracelets. Ce que fait chacune, ce qu'elle coûte et laquelle vous convient.",
+   "slug": "applis-mignonnes-pour-couples",
+   "title": "Applis mignonnes pour couples : 4 genres de mignon et ce que chacun coûte"
+  },
+  "pt": {
+   "desc": "Apps fofos para casais por tipo de fofura: bichinhos, widgets, desenhos, pulseiras. O que cada um faz, quanto custa e qual combina com vocês.",
+   "slug": "apps-fofos-para-casais",
+   "title": "Apps fofos para casais: 4 tipos de fofura e quanto custa cada um"
+  }
+ },
  "days-together-lock-screen-counter": {
   "de": {
    "desc": "Wie du einen Zähler für gemeinsame Tage per Widget auf den iPhone-Sperrbildschirm bringst, worauf du bei einer Beziehungszähler-App achtest und wann Twoodle passt.",
