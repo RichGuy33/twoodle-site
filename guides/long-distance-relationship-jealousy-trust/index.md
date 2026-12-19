@@ -15,6 +15,8 @@ It's 11pm. Their last message was at 6. Their story says they're at a party. You
 
 Welcome to the long-distance jealousy spiral. It's common, it's survivable, and it usually has less to do with them than with the gaps.
 
+If you want the honesty agreement written down, start with [long distance relationship rules](https://twoodle.app/guides/long-distance-relationship-rules/).
+
 ## Quick answer: what helps with jealousy and trust apart
 
 **Name the feeling without accusing, ask for a little predictability instead of proof, and fill the information gaps with small, regular habits.** Checking up on them feels like relief for ten minutes and makes it worse for ten hours.

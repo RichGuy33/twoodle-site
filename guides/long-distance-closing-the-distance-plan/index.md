@@ -15,6 +15,8 @@ You've done the video calls, the time zones and the airport goodbyes. At some po
 
 This guide is a plain plan for answering it. It's advice from our team, not research, and it's deliberately free of outside claims: rules for work, moves and relocation differ by country and change, so check the official sources for your route.
 
+The end date is the sixth of six decisions in [long distance relationship rules](https://twoodle.app/guides/long-distance-relationship-rules/).
+
 ## Quick answer: how to plan closing the distance
 
 Do **four things**, in this order: agree that closing the distance is the goal, answer the three big questions (who moves, where, roughly when), put two or three checkpoints on a timeline, and test it with a trial stay. Most couples get stuck because they skip straight to logistics before step one is said out loud. To keep the finish line fun, add a "when we live together" column to a [shared bucket list](https://twoodle.app/guides/long-distance-relationship-bucket-list/).

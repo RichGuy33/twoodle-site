@@ -17,6 +17,8 @@ One letter. Forty minutes later you're drafting paragraph four, they've gone qui
 
 Distance doesn't make you worse at arguing. It takes away the stuff that usually rescues you: the face, the tone, the hand on your arm that says "we're okay, we're just annoyed".
 
+Agreeing on a pause phrase ahead of time is one of six shared decisions in our [long distance relationship rules](https://twoodle.app/guides/long-distance-relationship-rules/) guide.
+
 ## Quick answer: how to handle a long-distance argument
 
 **Stop typing, say you're pausing and when you'll be back, then talk by voice or video.** Stick to one issue, say what you felt and what you need, let the other person finish, and close the fight out loud so nobody goes to bed guessing.

@@ -15,6 +15,8 @@ Two people in a long-distance relationship once agreed to talk "every day." One 
 
 Short answer: there is no magic number. A rhythm that works is usually a small daily signal plus one or two longer conversations a week, set by whichever of you has less free time. Here's how to build one, and what to do when you disagree.
 
+Talking rhythm is one of six things worth agreeing on; see [long distance relationship rules](https://twoodle.app/guides/long-distance-relationship-rules/) for the full one-page list.
+
 ## What most couples settle into
 
 Nobody can hand you a universal frequency, and anyone who does is guessing. What tends to work is three layers:

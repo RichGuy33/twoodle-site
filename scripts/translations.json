@@ -681,6 +681,28 @@
    "title": "Perguntas para relacionamento à distância: 30 ideias e quando fazer cada uma"
   }
  },
+ "long-distance-relationship-rules": {
+  "de": {
+   "desc": "Regeln für die Fernbeziehung, die wirklich helfen: sechs gemeinsame Entscheidungen (Kontakt, Ehrlichkeit, Besuche, Geld, Streit, Enddatum), eine Ein-Seiten-Vorlage und ein Check alle 3 Monate.",
+   "slug": "regeln-fernbeziehung",
+   "title": "Regeln für die Fernbeziehung: 6 Entscheidungen, die ihr gemeinsam trefft"
+  },
+  "es": {
+   "desc": "Reglas para una relación a distancia que sí ayudan: seis decisiones en pareja (contacto, honestidad, visitas, dinero, discusiones y fecha final), una plantilla de una página y repaso cada 3 meses.",
+   "slug": "reglas-relacion-a-distancia",
+   "title": "Reglas para una relación a distancia: 6 decisiones para tomar juntos"
+  },
+  "fr": {
+   "desc": "Les règles d'une relation à distance qui aident vraiment : six décisions à deux (contact, honnêteté, visites, argent, disputes, date de fin), un modèle d'une page et un point tous les 3 mois.",
+   "slug": "regles-relation-a-distance",
+   "title": "Règles d'une relation à distance : 6 décisions à prendre ensemble"
+  },
+  "pt": {
+   "desc": "Regras para relacionamento à distância que ajudam de verdade: seis decisões do casal (contato, honestidade, visitas, dinheiro, brigas e data final), um modelo de uma página e revisão a cada 3 meses.",
+   "slug": "regras-relacionamento-a-distancia",
+   "title": "Regras para relacionamento à distância: 6 decisões para tomar juntos"
+  }
+ },
  "long-distance-relationship-time-zones": {
   "de": {
    "desc": "Fernbeziehung über Zeitzonen hinweg: euer gemeinsames Zeitfenster finden, Unbequemes fair teilen und zwischen den Anrufen nah bleiben.",
