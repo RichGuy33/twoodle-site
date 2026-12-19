@@ -65,6 +65,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-16: requested 5, all confirmed (drawing-games-for-long-distance-couples en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-17: requested 5, all confirmed (free-apps-for-long-distance-couples en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-18: requested 5, all confirmed (cute-apps-for-couples en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-19: requested 5, all confirmed (long-distance-relationship-rules en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -146,6 +147,8 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 (confirmed on the Scheduled tab 2026-12-17 via search "line items"; 12-16 post not re-checked this run.)
 - cute-apps-for-couples: scheduled 2026-12-18 5:30pm
 (confirmed on the Scheduled tab 2026-12-18 via caption text; the spinner hung after Schedule but it saved. The Scheduled tab also lists reels not made by this job, one marked 'Failed to publish' (Dec 13 reel); left untouched. 1 per day from here.)
+- long-distance-relationship-rules: scheduled 2026-12-19 5:30pm
+(confirmed on the Scheduled tab 2026-12-19 via search "parole agreement"; the spinner hung after Schedule but it saved. 12-18 post not re-checked this run. 1 per day from here.)
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
