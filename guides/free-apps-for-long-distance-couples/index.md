@@ -94,6 +94,8 @@ What you get in the iPhone app: you draw something, and it appears on their Home
 
 For more that costs little or nothing, steal from our [long-distance date ideas](https://twoodle.app/guides/long-distance-date-ideas/).
 
+Before you pair with any app, run it through our [eight privacy questions](https://twoodle.app/guides/couples-app-privacy-safety-checklist/).
+
 ## FAQ
 
 ### What is the best free app for long-distance couples?

@@ -71,6 +71,8 @@ If you want zero subscriptions, Twoodle probably isn't your pick, and that's fin
 
 On a budget? Here are [free apps for long-distance couples](https://twoodle.app/guides/free-apps-for-long-distance-couples/), with the catch for each one.
 
+Want a checklist for judging any couples app, not just ours? See [8 privacy questions to ask before you pair](https://twoodle.app/guides/couples-app-privacy-safety-checklist/).
+
 ## FAQ
 
 ### Is Twoodle free?

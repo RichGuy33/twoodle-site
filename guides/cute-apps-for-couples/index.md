@@ -64,6 +64,8 @@ Pick one app. Use only that app for seven days. Each of you sends one small thin
 
 Still comparing? Our [free apps for long-distance couples](https://twoodle.app/guides/free-apps-for-long-distance-couples/) and [best long-distance relationship apps](https://twoodle.app/guides/best-long-distance-relationship-apps/) guides cover the calls-and-photos side.
 
+Cute is nice, but check [whether a couples app is safe](https://twoodle.app/guides/couples-app-privacy-safety-checklist/) before you share anything personal.
+
 ## FAQ
 
 ### What is the cutest app for couples?

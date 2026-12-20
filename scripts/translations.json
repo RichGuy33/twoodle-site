@@ -87,6 +87,28 @@
    "title": "Alternativa ao Couple Joy: um jeito mais simples de ficar perto no iPhone"
   }
  },
+ "couples-app-privacy-safety-checklist": {
+  "de": {
+   "desc": "Sind Paar-Apps sicher? Acht Datenschutzfragen vor dem Verbinden (Daten, Standort, Widgets, Trennung, Löschen), wo ihr die Antworten findet und was die Datenschutz-Zusammenfassung von Twoodle sagt.",
+   "slug": "sicherheit-datenschutz-paare-apps",
+   "title": "Sind Paar-Apps sicher? 8 Datenschutzfragen, bevor ihr euch verbindet"
+  },
+  "es": {
+   "desc": "¿Es segura una app para parejas? Ocho preguntas de privacidad antes de vincularse (datos, ubicación, widgets, rupturas, borrado), dónde hallar las respuestas y qué dice el resumen de privacidad de Twoodle.",
+   "slug": "seguridad-privacidad-apps-para-parejas",
+   "title": "¿Es segura una app para parejas? 8 preguntas de privacidad antes de vincularse"
+  },
+  "fr": {
+   "desc": "Une appli pour couples est-elle sûre ? Huit questions de confidentialité avant de s'associer (données, localisation, widgets, rupture, suppression), où trouver les réponses et ce que dit le résumé de confidentialité de Twoodle.",
+   "slug": "securite-confidentialite-apps-couples",
+   "title": "Une appli pour couples est-elle sûre ? 8 questions de confidentialité avant de s'associer"
+  },
+  "pt": {
+   "desc": "App para casais é seguro? Oito perguntas de privacidade antes de parear (dados, localização, widgets, términos, exclusão), onde achar as respostas e o que diz o resumo de privacidade do Twoodle.",
+   "slug": "seguranca-privacidade-apps-para-casais",
+   "title": "App para casais é seguro? 8 perguntas de privacidade antes de parear"
+  }
+ },
  "cute-apps-for-couples": {
   "de": {
    "desc": "Süße Apps für Paare nach Art von süß: Haustiere, Widgets, Zeichnungen, Armbänder. Was jede kann, was sie kostet und welche zu euch passt.",
