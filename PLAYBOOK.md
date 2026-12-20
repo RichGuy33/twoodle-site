@@ -66,6 +66,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-17: requested 5, all confirmed (free-apps-for-long-distance-couples en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-18: requested 5, all confirmed (cute-apps-for-couples en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-19: requested 5, all confirmed (long-distance-relationship-rules en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-20: requested 5, all confirmed (couples-app-privacy-safety-checklist en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -149,6 +150,8 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 (confirmed on the Scheduled tab 2026-12-18 via caption text; the spinner hung after Schedule but it saved. The Scheduled tab also lists reels not made by this job, one marked 'Failed to publish' (Dec 13 reel); left untouched. 1 per day from here.)
 - long-distance-relationship-rules: scheduled 2026-12-19 5:30pm
 (confirmed on the Scheduled tab 2026-12-19 via search "parole agreement"; the spinner hung after Schedule but it saved. 12-18 post not re-checked this run. 1 per day from here.)
+
+- couples-app-privacy-safety-checklist: NOT POSTED 2026-12-20 (Meta Business Suite composer renderer froze when typing the caption, twice; nothing was scheduled). Post it first on the next run (5:30pm slot), after checking the Scheduled/Published tabs. Tip: if typing hangs, try the caption in shorter chunks or after the link preview loads.
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
@@ -248,6 +251,7 @@ Self-check before pushing: read the intro aloud. If it could be pasted into any 
 - [x] free-apps-for-long-distance-couples (published 2026-12-17 with es/pt/fr/de; keyword source: Search Console 28 days, 219 queries, price queries "any free app", "free aps", "it needs to be free", "is it free" with no dedicated page; weak evidence. SERP checked in all 5 languages: app lists and store listings; angle is 7 apps each with its catch, a how-to-tell checklist and a $0 week; WhatsApp, Apple, Google and skribbl.io pages fetched 2026-12-17)
 - [x] cute-apps-for-couples (published 2026-12-18 with es/pt/fr/de; keyword source: Search Console 28 days, 231 queries, 'cute apps for couples' cluster (cute app(s)/couple app(s), ~5 impressions total) with no dedicated page; weak evidence. SERP checked in English only: generic lists plus App Store listings; angle is 4 kinds of cute with a cost for each. Cozy Couples and Lovio facts from App Store listings via stored copies dated 2026-11-28 and 2026-12-03 (the Between and Lovewick fetches were not permitted, so they are not in the guide). Translations localized by title/slug but SERPs not re-checked per language)
 - [x] long-distance-relationship-rules (published 2026-12-19 with es/pt/fr/de; keyword source: Search Console 28 days, 238 queries, exact topics covered, so chose an adjacent LDR gap (ground rules / agreements); weak evidence, no direct query. SERP checked in English only: generic tip lists; angle is six shared decisions, one-page template, 3-month review, rules that backfire; no external product claims)
+- [x] couples-app-privacy-safety-checklist (published 2026-12-20 with es/pt/fr/de; keyword source: Search Console 28 days, 245 queries, exact topics covered; chose safety/privacy questions ('is it safe', 'is widgetable a safe app?'), weak evidence. SERP not checked. Apple App Privacy page fetched 2026-12-20; Twoodle facts from /privacy/ and Play listing read 2026-12-09; no competitor claims)
 - [ ] (backlog empty: add ideas from Search Console queries; note Chrome is always signed in to Search Console, always use it)
 
 When the backlog runs low, add new keyword ideas from Search Console queries or from real People Also Ask results.
