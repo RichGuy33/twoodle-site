@@ -67,6 +67,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-18: requested 5, all confirmed (cute-apps-for-couples en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-19: requested 5, all confirmed (long-distance-relationship-rules en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-20: requested 5, all confirmed (couples-app-privacy-safety-checklist en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-21: requested 5, all confirmed (long-distance-love-languages en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -151,7 +152,8 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - long-distance-relationship-rules: scheduled 2026-12-19 5:30pm
 (confirmed on the Scheduled tab 2026-12-19 via search "parole agreement"; the spinner hung after Schedule but it saved. 12-18 post not re-checked this run. 1 per day from here.)
 
-- couples-app-privacy-safety-checklist: NOT POSTED 2026-12-20 (Meta Business Suite composer renderer froze when typing the caption, twice; nothing was scheduled). Post it first on the next run (5:30pm slot), after checking the Scheduled/Published tabs. Tip: if typing hangs, try the caption in shorter chunks or after the link preview loads.
+- couples-app-privacy-safety-checklist: NOT POSTED 2026-12-20 (composer froze); scheduled 2026-12-21 5:30pm instead (confirmed on the Scheduled tab via search "Before you pair"). Typing worked this time via the text box ref (find, then click ref, then type).
+- long-distance-love-languages: scheduled 2026-12-21 8:30pm (confirmed on the Scheduled tab via search "heartfelt paragraph"). The composer's default time showed 4:21pm at 22:20 UTC, so the UI clock is not Pacific; the slot times typed are the UI's. Time field tip: scroll_to the Time input ref, then click hour (383,401) and minute (408,401). From here 1 per day.
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
