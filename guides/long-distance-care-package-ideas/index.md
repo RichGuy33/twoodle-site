@@ -95,6 +95,8 @@ Want something they can save for later? Try [open when letters](https://twoodle.
 
 Sending a box because they're having a hard week? Read [how to comfort your partner long distance](https://twoodle.app/guides/how-to-comfort-your-partner-long-distance/) too.
 
+Gifts are not everyone's language; [love languages in a long distance relationship](https://twoodle.app/guides/long-distance-love-languages/) helps you tell.
+
 ## FAQ
 
 ### What should I put in a long-distance care package?

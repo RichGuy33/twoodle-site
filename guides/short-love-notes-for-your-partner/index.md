@@ -94,6 +94,8 @@ Twoodle is an iPhone app (iOS 18 or later) for couples. It sends doodles to your
 
 Want something they can save for later? Try [open when letters](https://twoodle.app/guides/long-distance-open-when-letters/), one envelope per moment.
 
+Not sure words are your partner's thing? See [love languages in a long distance relationship](https://twoodle.app/guides/long-distance-love-languages/).
+
 ## FAQ
 
 ### What is a good short love note for your partner?

@@ -97,6 +97,8 @@ Agree that a missed tap means nothing. Nobody owes a reflex. The third signal fi
 
 We make Twoodle, so weigh this accordingly. It is not a touch app. In the iPhone app, you draw something and it appears on your partner's Home Screen widget, not the Lock Screen. There are also love notes, moods and nudges. The iPhone app needs iOS 18 or later, and Twoodle is available for Android too. If a drawing sounds better than a buzz, it's worth a try; if you want vibration on skin, pick one of the options above. For words instead, borrow from these [short love notes](https://twoodle.app/guides/short-love-notes-for-your-partner/).
 
+Touch is one of five ways people describe feeling loved; see [love languages in a long distance relationship](https://twoodle.app/guides/long-distance-love-languages/) for the other four.
+
 ## FAQ
 
 ### Is there an app that lets you feel your partner's touch?
