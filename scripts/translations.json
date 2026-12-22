@@ -703,6 +703,28 @@
    "title": "Ciúme e confiança no relacionamento à distância: o que realmente ajuda"
   }
  },
+ "long-distance-relationship-not-working": {
+  "de": {
+   "desc": "So unterscheidest du in der Fernbeziehung eine Durststrecke von einem echten Problem: Tabelle mit normalen Durchhängern und Warnzeichen, sechs Fragen und ein ruhiges Gespräch, bevor du entscheidest.",
+   "slug": "funktioniert-meine-fernbeziehung-noch",
+   "title": "Funktioniert deine Fernbeziehung noch? Warnzeichen, normale Durchhänger und was du tun kannst"
+  },
+  "es": {
+   "desc": "Cómo distinguir un bache de un problema real en una relación a distancia: tabla de bajones normales y señales de alerta, seis preguntas y una charla tranquila antes de decidir.",
+   "slug": "mi-relacion-a-distancia-funciona",
+   "title": "¿Funciona tu relación a distancia? Señales de alerta, bajones normales y qué hacer"
+  },
+  "fr": {
+   "desc": "Comment distinguer un mauvais passage d'un vrai problème dans une relation à distance : tableau des hauts et bas normaux et des signaux d'alerte, six questions et une discussion calme avant de décider.",
+   "slug": "relation-a-distance-fonctionne-t-elle",
+   "title": "Votre relation à distance fonctionne-t-elle ? Signaux d'alerte, coups de mou normaux et que faire"
+  },
+  "pt": {
+   "desc": "Como separar uma fase difícil de um problema real no relacionamento à distância: tabela de altos e baixos normais e sinais de alerta, seis perguntas e uma conversa calma antes de decidir.",
+   "slug": "relacionamento-a-distancia-esta-funcionando",
+   "title": "Seu relacionamento à distância está funcionando? Sinais de alerta, fases ruins normais e o que fazer"
+  }
+ },
  "long-distance-relationship-questions": {
   "de": {
    "desc": "30 Fragen an deinen Partner oder deine Partnerin in der Fernbeziehung, sortiert nach Situation: Alltag, tiefe Videoanrufe, schwierige Gespräche und Spaß.",

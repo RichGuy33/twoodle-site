@@ -81,6 +81,8 @@ If worry is running your day, the same fight keeps repeating, or you can't tell 
 
 We make Twoodle, an app for couples, so take this with a pinch of salt: it won't fix trust, and it isn't a monitoring tool. What it does is make small contact easy. In the iPhone app, a doodle goes to your partner's Home Screen widget, and there are also Love Note widgets, moods and nudges. A silly drawing in the middle of a quiet afternoon is a small "I'm thinking of you" that doesn't need a reply. Twoodle is available for iPhone (iOS 18 or later) and Android.
 
+If trust has been shaky for months, see [signs a long distance relationship is not working](https://twoodle.app/guides/long-distance-relationship-not-working/) and have the calm talk.
+
 ## FAQ
 
 ### Is jealousy normal in a long-distance relationship?

@@ -73,6 +73,8 @@ Watching the cost of travel? See our [visit budget guide](https://twoodle.app/gu
 
 We make Twoodle, an app for couples. It doesn't handle moving logistics, money or paperwork. It's for the small daily connection in between. In the iPhone app, a doodle you send lands on your partner's Home Screen widget (not the Lock Screen), and you can set up important dates and countdowns. Twoodle is available for iPhone (iOS 18 or later) and Android.
 
+If you cannot agree on a plan at all, read [is your long distance relationship working?](https://twoodle.app/guides/long-distance-relationship-not-working/) before you push harder.
+
 ## FAQ
 
 ### How do you plan closing the distance in a long-distance relationship?

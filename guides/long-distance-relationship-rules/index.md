@@ -82,6 +82,8 @@ Put a recurring date in both calendars. Ask three questions: which rule do we ke
 
 More ideas for keeping things warm in between: [how to stay connected](https://twoodle.app/guides/how-to-stay-connected-in-a-long-distance-relationship/) and [things to doodle for your partner](https://twoodle.app/guides/things-to-doodle-for-your-partner/).
 
+Not sure the rules are the problem? Our check on [whether your long distance relationship is working](https://twoodle.app/guides/long-distance-relationship-not-working/) separates rough patches from warning signs.
+
 ## FAQ
 
 ### What are good rules for a long distance relationship?
