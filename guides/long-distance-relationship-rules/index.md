@@ -84,6 +84,8 @@ More ideas for keeping things warm in between: [how to stay connected](https://t
 
 Not sure the rules are the problem? Our check on [whether your long distance relationship is working](https://twoodle.app/guides/long-distance-relationship-not-working/) separates rough patches from warning signs.
 
+Just starting out? [Our 30-day plan for a new long distance relationship](https://twoodle.app/guides/starting-a-long-distance-relationship/) covers the first month.
+
 ## FAQ
 
 ### What are good rules for a long distance relationship?

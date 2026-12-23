@@ -989,6 +989,28 @@
    "title": "Bilhetinhos de amor curtos: 30 ideias para o seu amor"
   }
  },
+ "starting-a-long-distance-relationship": {
+  "de": {
+   "desc": "Du startest eine Fernbeziehung? Ein einfacher 30-Tage-Plan: drei Absprachen in Woche eins, ein leichter Rhythmus in Woche zwei und drei und ein Check-in an Tag 30.",
+   "slug": "fernbeziehung-anfangen-30-tage-plan",
+   "title": "Fernbeziehung anfangen: Ein 30-Tage-Plan für den ersten Monat"
+  },
+  "es": {
+   "desc": "¿Empiezas una relación a distancia? Un plan sencillo de 30 días: tres acuerdos en la primera semana, un ritmo ligero y una charla de balance el día 30.",
+   "slug": "como-empezar-una-relacion-a-distancia",
+   "title": "Cómo empezar una relación a distancia: plan de 30 días para el primer mes"
+  },
+  "fr": {
+   "desc": "Vous débutez une relation à distance ? Un plan simple sur 30 jours : trois accords la première semaine, un rythme léger, puis un point d'étape au jour 30.",
+   "slug": "comment-commencer-une-relation-a-distance",
+   "title": "Comment commencer une relation à distance : plan de 30 jours pour le premier mois"
+  },
+  "pt": {
+   "desc": "Começando um namoro à distância? Um plano simples de 30 dias: três combinados na primeira semana, um ritmo leve e uma conversa de balanço no dia 30.",
+   "slug": "como-comecar-um-relacionamento-a-distancia",
+   "title": "Como começar um relacionamento à distância: plano de 30 dias para o primeiro mês"
+  }
+ },
  "things-to-doodle-for-your-partner": {
   "de": {
    "desc": "25 einfache Ideen, was du für deinen Partner zeichnen kannst: vom Strichmännchen mit Insider-Witz bis zum kleinen Daily Check-in, plus Ideen für Liebesnotizen im Widget.",
