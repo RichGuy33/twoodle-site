@@ -131,6 +131,28 @@
    "title": "Apps fofos para casais: 4 tipos de fofura e quanto custa cada um"
   }
  },
+ "date-ideas-at-home": {
+  "de": {
+   "desc": "Date-Ideen für zuhause: 12 einfache Abende zu zweit nach Energielevel sortiert, mit 10-Minuten-Vorbereitung und simplen Regeln, damit es sich wie ein echtes Date anfühlt.",
+   "slug": "date-ideen-zuhause",
+   "title": "Date-Ideen für zuhause: 12 einfache Abende zu zweit, sortiert nach Energie"
+  },
+  "es": {
+   "desc": "Ideas de citas en casa para parejas: 12 planes fáciles ordenados por energía, más una preparación de 10 minutos y reglas sencillas para que parezca una cita de verdad.",
+   "slug": "ideas-de-citas-en-casa",
+   "title": "Ideas de citas en casa: 12 planes fáciles para dos, según tu nivel de energía"
+  },
+  "fr": {
+   "desc": "Idées de soirées en couple à la maison : 12 plans faciles classés selon votre énergie, avec une mise en place de 10 minutes et des règles simples pour que ça ressemble à un vrai rendez-vous.",
+   "slug": "idees-de-soirees-en-couple-a-la-maison",
+   "title": "Idées de soirées en couple à la maison : 12 plans faciles selon votre énergie"
+  },
+  "pt": {
+   "desc": "Ideias de encontros em casa para casais: 12 programas fáceis por nível de energia, mais uma preparação de 10 minutos e regras simples para parecer um encontro de verdade.",
+   "slug": "ideias-de-encontros-em-casa",
+   "title": "Ideias de encontros em casa: 12 programas fáceis a dois, por nível de energia"
+  }
+ },
  "days-together-lock-screen-counter": {
   "de": {
    "desc": "Wie du einen Zähler für gemeinsame Tage per Widget auf den iPhone-Sperrbildschirm bringst, worauf du bei einer Beziehungszähler-App achtest und wann Twoodle passt.",

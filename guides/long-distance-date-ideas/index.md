@@ -28,6 +28,8 @@ Here are 20 ideas, grouped by how much energy you've got. Pick one for this week
 
 > **Between dates, there's the small stuff** Twoodle sends doodles to your partner's iPhone Home Screen widget. Free to download. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881)
 
+Living in the same city for a while? Try [date ideas at home](https://twoodle.app/guides/date-ideas-at-home/), sorted by energy level.
+
 ## Low-effort dates (you have a tired evening)
 
 1. **Leave the call open.** Do chores, read, fold laundry, together but separately. This is underrated.

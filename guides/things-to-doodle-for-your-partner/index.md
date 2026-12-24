@@ -27,6 +27,8 @@ Below are 25 ideas, sorted by how much effort they take (almost none, to a littl
 6. **A countdown.** "5 sleeps" with five little moons.
 7. **A thumbs-up for their big day.** Interview, exam, hard meeting.
 
+Drawing each other also makes a good night in: see [date ideas at home](https://twoodle.app/guides/date-ideas-at-home/).
+
 ## Inside-joke doodles
 
 These are the ones that land hardest, because nobody else on earth would get them.

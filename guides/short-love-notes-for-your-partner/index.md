@@ -78,6 +78,8 @@ Specific beats poetic every time. "You make my life better" is nice. "You make T
 
 Fair warning: if you copy one word for word, add one real detail. "You're my favorite person" plus "even when you steal the blanket" is the difference between a card and a note.
 
+Want a reason to write one tonight? Read it aloud on a night in: [date ideas at home](https://twoodle.app/guides/date-ideas-at-home/).
+
 ## Where to put it so it gets seen
 
 A note in a busy chat thread gets buried under memes and logistics. The better trick is to put it somewhere that's visible without opening anything.
