@@ -21,6 +21,13 @@ Google Play (Android, launched 2026-11-24): https://play.google.com/store/apps/d
 8. Commit to `main` with a clear message and push. Cloudflare deploys automatically (about a minute).
 9. In Search Console (if reachable), use URL inspection -> Request indexing for the new URL.
 
+## Topic strategy (added 2026-12-23, Jason approved): long distance core + any-couple topics
+- Long distance stays the core cluster (do not delete or weaken it). From now on, ALTERNATE the daily keyword: one run an LDR gap, the next run an any-couple topic (not LDR-specific) that sits close to the product: date ideas at home, love notes, anniversary ideas for any couple, small daily rituals, conversation starters, shared widgets/doodles, comparisons and how-tos with other couples apps. Check the last backlog entries to see which kind came last.
+- Avoid generic advice that big sites own (therapy-style "fix your marriage", "signs he loves you"). Prefer practical, product-adjacent, honest angles with a clear next step. Keep the Accuracy rules; no medical/clinical claims, no invented stats; add the safety note when a topic touches harm or abuse.
+- Any-couple guides must NOT say "long distance" in the title/slug unless relevant; mention that Twoodle works for couples in the same city too (the widget is shared whether you live together or apart). Link to related LDR guides where useful.
+- Test: after ~10 any-couple guides, compare their Search Console impressions with the LDR guides (report in the notification) so Jason can decide whether to keep the mix.
+- Backlog ideas (any-couple): date-ideas-at-home, small-daily-rituals-for-couples, anniversary-ideas-any-couple, conversation-starters-for-couples, how-to-write-a-love-note-that-lands, couples-widget-ideas-for-lock-screen, things-to-do-together-on-a-rainy-day, apps-for-couples-who-live-together.
+
 ## Translations (added 2026-11-19, Jason's instruction; this OVERRIDES "ONE guide per run")
 Languages: es (Spanish, /es/guias/), pt (Portuguese-BR leaning, /pt/guias/), fr (French, /fr/guides/), de (German, /de/ratgeber/).
 Every daily run now does BOTH:
@@ -261,6 +268,7 @@ Self-check before pushing: read the intro aloud. If it could be pasted into any 
 - [x] long-distance-love-languages (published 2026-12-21 with es/pt/fr/de; keyword source: Search Console 28 days, 253 queries, exact topics covered, so chose an adjacent LDR gap (love languages); weak evidence, no direct query. SERP checked in English only: crowded with blog lists; angle is 5 languages x small/bigger move table, 10-minute find-yours questions, mismatch fix, honest caveat; no external product claims)
 - [x] long-distance-relationship-not-working (published 2026-12-22 with es/pt/fr/de; keyword source: Search Console 28 days, 260 queries, exact topics covered, so chose an adjacent LDR gap (is it working / warning signs); weak evidence, no direct query. SERP checked in English only: generic 7-15 sign lists; angle is normal-vs-warning table, 6 questions, calm-talk script, kind ending, safety note; no external product claims)
 - [x] starting-a-long-distance-relationship (published 2026-12-23 with es/pt/fr/de; keyword source: Search Console 28 days, 272 queries, exact topics covered, so chose an adjacent LDR gap (starting out / first 30 days); weak evidence, no direct query. SERP not checked; no external product claims)
+- [ ] NEXT (any-couple turn): pick from the any-couple backlog ideas in the Topic strategy section, then alternate with an LDR gap
 - [ ] (backlog empty: add ideas from Search Console queries; note Chrome is always signed in to Search Console, always use it)
 
 When the backlog runs low, add new keyword ideas from Search Console queries or from real People Also Ask results.
