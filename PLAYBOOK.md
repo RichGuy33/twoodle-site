@@ -79,6 +79,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-23: requested 5, all confirmed (starting-a-long-distance-relationship en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-24: requested 5, all confirmed (date-ideas-at-home en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-25: requested 5, all confirmed (long-distance-relationship-friends-and-family en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-26: requested 5, all confirmed (small-daily-rituals-for-couples en/es/pt/fr/de; first attempt on the English URL was rejected because the deploy was not live yet, retry worked); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -170,6 +171,8 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - date-ideas-at-home: scheduled 2026-12-24 5:30pm (confirmed on the Scheduled tab via search "date night in"; the spinner hung after Schedule but it saved. Composer default time was 2:28 PM; hour/minute fields at (427,214)/(453,214) after toggling Set date and time. 12-23 post not re-checked this run). 1 per day from here.
 
 - long-distance-relationship-friends-and-family: scheduled 2026-12-26 5:30pm (confirmed on the Scheduled tab via search "odd tax of long distance"; the spinner hung after Schedule but it saved. The UI clock showed 7:17 PM on Dec 25, so the day's slot had passed. Date picker: click date field, click the day; time: click hour (373,263) / minute (393,263) after scrolling down). 12-24 post not re-checked. 1 per day from here.
+
+- small-daily-rituals-for-couples: scheduled 2026-12-27 5:30pm (confirmed on the Scheduled tab via search "smallest one you will"; the spinner hung after Schedule but it saved. UI clock showed 2:34 PM Dec 26; the 12-26 5:30pm slot already held the friends-and-family post, so this went to 12-27. Typing: click the text box by ref_27, then type, and verify with a screenshot. Date field (215,548), hour (388,548), minute (409,548), Schedule (569,736). Scheduled tab list is virtualized: use the search box at about (1100,166)). 1 per day from here.
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
