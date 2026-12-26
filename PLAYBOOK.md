@@ -275,7 +275,8 @@ Self-check before pushing: read the intro aloud. If it could be pasted into any 
 - [x] starting-a-long-distance-relationship (published 2026-12-23 with es/pt/fr/de; keyword source: Search Console 28 days, 272 queries, exact topics covered, so chose an adjacent LDR gap (starting out / first 30 days); weak evidence, no direct query. SERP not checked; no external product claims)
 - [x] date-ideas-at-home (published 2026-12-24 with es/pt/fr/de; any-couple turn; keyword source: Search Console 28 days reachable in Chrome, 285 queries, nothing exact left, so took the any-couple backlog item; SERP checked in English only: long idea lists; angle is 12 ideas sorted by energy, 10-minute setup, mistakes table; no external product claims)
 - [x] long-distance-relationship-friends-and-family (published 2026-12-25 with es/pt/fr/de; LDR turn; keyword source: Search Console reachable in Chrome but no exact query left, so chose an adjacent LDR gap (meeting each other's friends and family); SERP not checked; no external product claims)
-- [ ] NEXT (any-couple turn): small-daily-rituals-for-couples (or another any-couple backlog idea), then alternate back to an LDR gap
+- [x] small-daily-rituals-for-couples (published 2026-12-26 with es/pt/fr/de; any-couple turn; keyword source: Search Console 28 days reachable in Chrome, 298 queries, no exact query left, so took the any-couple backlog item; SERP not checked; no external product claims)
+- [ ] NEXT (LDR turn): an adjacent LDR gap, then alternate to an any-couple idea (conversation-starters-for-couples, how-to-write-a-love-note-that-lands, couples-widget-ideas-for-lock-screen...)
 - [ ] (backlog empty: add ideas from Search Console queries; note Chrome is always signed in to Search Console, always use it)
 
 When the backlog runs low, add new keyword ideas from Search Console queries or from real People Also Ask results.

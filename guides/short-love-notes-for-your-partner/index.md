@@ -98,6 +98,8 @@ Want something they can save for later? Try [open when letters](https://twoodle.
 
 Not sure words are your partner's thing? See [love languages in a long distance relationship](https://twoodle.app/guides/long-distance-love-languages/).
 
+Notes work best as a habit; see [small daily rituals for couples](https://twoodle.app/guides/small-daily-rituals-for-couples/) for how to make one stick.
+
 ## FAQ
 
 ### What is a good short love note for your partner?
