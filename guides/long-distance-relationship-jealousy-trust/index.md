@@ -83,6 +83,8 @@ We make Twoodle, an app for couples, so take this with a pinch of salt: it won't
 
 If trust has been shaky for months, see [signs a long distance relationship is not working](https://twoodle.app/guides/long-distance-relationship-not-working/) and have the calm talk.
 
+Related: [meeting each other's friends and family long distance](https://twoodle.app/guides/long-distance-relationship-friends-and-family/).
+
 ## FAQ
 
 ### Is jealousy normal in a long-distance relationship?

@@ -82,6 +82,8 @@ Want the practical kit behind this? Here are 14 [tools for long-distance relatio
 
 Hit a rough patch? Here's [how to fight fair from far away](https://twoodle.app/guides/long-distance-relationship-arguments/).
 
+Related: [meeting each other's friends and family long distance](https://twoodle.app/guides/long-distance-relationship-friends-and-family/).
+
 ## FAQ
 
 ### How do you stay connected in a long-distance relationship?

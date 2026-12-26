@@ -78,6 +78,8 @@ Watching the cost of travel? See our [visit budget guide](https://twoodle.app/gu
 
 We make Twoodle, an app for couples. It doesn't book trips or plan itineraries. It's for the parts around them. In the iPhone app, a doodle you send lands on your partner's Home Screen widget (not the Lock Screen), so you can sketch a tiny suitcase on the morning you leave, or draw the first thing you want to eat when you land. Twoodle is available for iPhone (iOS 18 or later) and Android.
 
+Related: [meeting each other's friends and family long distance](https://twoodle.app/guides/long-distance-relationship-friends-and-family/).
+
 ## FAQ
 
 ### How do I plan the first visit to my long-distance partner?

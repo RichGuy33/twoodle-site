@@ -659,6 +659,28 @@
    "title": "Lista de coisas para fazer no namoro à distância: 30 ideias para a distância, as visitas e o futuro"
   }
  },
+ "long-distance-relationship-friends-and-family": {
+  "de": {
+   "desc": "So lernst du Freunde und Familie deines Partners kennen, wenn ihr weit auseinander wohnt: ein Fünf-Minuten-Auftritt, Gruppenanrufe, ein Format für Familienanrufe und ein Plan für das erste echte Treffen.",
+   "slug": "freunde-und-familie-fernbeziehung",
+   "title": "Freunde und Familie des Partners kennenlernen in der Fernbeziehung"
+  },
+  "es": {
+   "desc": "Cómo conocer a los amigos y la familia de tu pareja cuando viven lejos: un cameo de cinco minutos, llamadas en grupo, un formato para hablar con la familia y un plan para el primer encuentro en persona.",
+   "slug": "amigos-y-familia-relacion-a-distancia",
+   "title": "Conocer a los amigos y la familia de tu pareja en una relación a distancia"
+  },
+  "fr": {
+   "desc": "Comment rencontrer les amis et la famille de votre partenaire quand vous vivez loin : une apparition de cinq minutes, des appels de groupe, un format pour les appels en famille et un plan pour la première rencontre en vrai.",
+   "slug": "amis-et-famille-relation-a-distance",
+   "title": "Rencontrer les amis et la famille de son partenaire dans une relation à distance"
+  },
+  "pt": {
+   "desc": "Como conhecer os amigos e a família do seu par quando vocês moram longe: uma participação de cinco minutos, chamadas em grupo, um formato para falar com a família e um plano para o primeiro encontro pessoalmente.",
+   "slug": "amigos-e-familia-relacionamento-a-distancia",
+   "title": "Conhecer os amigos e a família do seu par em um relacionamento a distância"
+  }
+ },
  "long-distance-relationship-games": {
   "de": {
    "desc": "Zwölf Spiele für Paare in der Fernbeziehung per Videoanruf, Nachricht und Handy, sortiert nach Aufwand und Dauer, dazu Kritzel-Spiele, die keinen Live-Anruf brauchen.",
