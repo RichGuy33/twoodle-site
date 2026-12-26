@@ -78,7 +78,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-22: requested 5, all confirmed (long-distance-relationship-not-working en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-23: requested 5, all confirmed (starting-a-long-distance-relationship en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-24: requested 5, all confirmed (date-ideas-at-home en/es/pt/fr/de); quota not reached; older leftovers not attempted.
-2026-12-25: NOT requested (no browser/Search Console tools in this run). Request first next run: /guides/long-distance-relationship-friends-and-family/ and its es/pt/fr/de (/es/guias/amigos-y-familia-relacion-a-distancia/, /pt/guias/amigos-e-familia-relacionamento-a-distancia/, /fr/guides/amis-et-famille-relation-a-distance/, /de/ratgeber/freunde-und-familie-fernbeziehung/).
+2026-12-25: requested 5, all confirmed (long-distance-relationship-friends-and-family en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -169,7 +169,7 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - starting-a-long-distance-relationship: scheduled 2026-12-23 5:30pm (confirmed on the Scheduled tab via search "30-day plan"; 12-22 post not re-checked this run). 1 per day from here.
 - date-ideas-at-home: scheduled 2026-12-24 5:30pm (confirmed on the Scheduled tab via search "date night in"; the spinner hung after Schedule but it saved. Composer default time was 2:28 PM; hour/minute fields at (427,214)/(453,214) after toggling Set date and time. 12-23 post not re-checked this run). 1 per day from here.
 
-- long-distance-relationship-friends-and-family: NOT POSTED 2026-12-25 (no browser tools in this run). Queue for next run: this guide (1 per day).
+- long-distance-relationship-friends-and-family: scheduled 2026-12-26 5:30pm (confirmed on the Scheduled tab via search "odd tax of long distance"; the spinner hung after Schedule but it saved. The UI clock showed 7:17 PM on Dec 25, so the day's slot had passed. Date picker: click date field, click the day; time: click hour (373,263) / minute (393,263) after scrolling down). 12-24 post not re-checked. 1 per day from here.
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
@@ -274,7 +274,7 @@ Self-check before pushing: read the intro aloud. If it could be pasted into any 
 - [x] long-distance-relationship-not-working (published 2026-12-22 with es/pt/fr/de; keyword source: Search Console 28 days, 260 queries, exact topics covered, so chose an adjacent LDR gap (is it working / warning signs); weak evidence, no direct query. SERP checked in English only: generic 7-15 sign lists; angle is normal-vs-warning table, 6 questions, calm-talk script, kind ending, safety note; no external product claims)
 - [x] starting-a-long-distance-relationship (published 2026-12-23 with es/pt/fr/de; keyword source: Search Console 28 days, 272 queries, exact topics covered, so chose an adjacent LDR gap (starting out / first 30 days); weak evidence, no direct query. SERP not checked; no external product claims)
 - [x] date-ideas-at-home (published 2026-12-24 with es/pt/fr/de; any-couple turn; keyword source: Search Console 28 days reachable in Chrome, 285 queries, nothing exact left, so took the any-couple backlog item; SERP checked in English only: long idea lists; angle is 12 ideas sorted by energy, 10-minute setup, mistakes table; no external product claims)
-- [x] long-distance-relationship-friends-and-family (published 2026-12-25 with es/pt/fr/de; LDR turn; keyword source: no Search Console access this run (no browser tools), so chose an adjacent LDR gap (meeting each other's friends and family); SERP not checked; no external product claims)
+- [x] long-distance-relationship-friends-and-family (published 2026-12-25 with es/pt/fr/de; LDR turn; keyword source: Search Console reachable in Chrome but no exact query left, so chose an adjacent LDR gap (meeting each other's friends and family); SERP not checked; no external product claims)
 - [ ] NEXT (any-couple turn): small-daily-rituals-for-couples (or another any-couple backlog idea), then alternate back to an LDR gap
 - [ ] (backlog empty: add ideas from Search Console queries; note Chrome is always signed in to Search Console, always use it)
 
