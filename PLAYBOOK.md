@@ -81,6 +81,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-25: requested 5, all confirmed (long-distance-relationship-friends-and-family en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-26: requested 5, all confirmed (small-daily-rituals-for-couples en/es/pt/fr/de; first attempt on the English URL was rejected because the deploy was not live yet, retry worked); quota not reached; older leftovers not attempted.
 2026-12-27: requested 5, all confirmed (long-distance-relationship-own-life en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2026-12-28: requested 5, all confirmed (valentines-day-gift-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -176,6 +177,8 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - small-daily-rituals-for-couples: scheduled 2026-12-27 5:30pm (confirmed on the Scheduled tab via search "smallest one you will"; the spinner hung after Schedule but it saved. UI clock showed 2:34 PM Dec 26; the 12-26 5:30pm slot already held the friends-and-family post, so this went to 12-27. Typing: click the text box by ref_27, then type, and verify with a screenshot. Date field (215,548), hour (388,548), minute (409,548), Schedule (569,736). Scheduled tab list is virtualized: use the search box at about (1100,166)). 1 per day from here.
 
 - long-distance-relationship-own-life: scheduled 2026-12-28 5:30pm (confirmed on the Scheduled tab via search "Waiting by the phone"; UI clock showed 8:02 PM Dec 27 so today's slot had passed; date picker field (205,553) after the link preview loads, day Dec 28 at (137,750), hour (373,553) / minute (393,553)). 1 per day from here.
+
+- valentines-day-gift-ideas: scheduled 2026-12-29 5:30pm (confirmed on the Scheduled tab via search "heart-shaped chocolates"; the UI clock showed 3:20 PM Dec 28, and the own-life post holds today's 5:30pm slot; date field (200,253) after scrolling down, day Dec 29 at (177,459), hour (393,253) / minute (412,253)). 1 per day from here.
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
