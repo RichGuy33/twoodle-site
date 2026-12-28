@@ -75,6 +75,8 @@ If the problem is less "how often" and more "I miss them right now," see [what h
 
 Just starting out? [Our 30-day plan for a new long distance relationship](https://twoodle.app/guides/starting-a-long-distance-relationship/) covers the first month.
 
+If both of you have full weeks, see also [keeping your own life in a long distance relationship](https://twoodle.app/guides/long-distance-relationship-own-life/).
+
 ## Where Twoodle fits (and where it doesn't)
 
 We make Twoodle, an iPhone app that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It's built for the daily signal, not the long call. It does not replace talking, and you don't need it to do any of this: a text works fine. Twoodle is available for iPhone (iOS 18 or later) and Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. Check the App Store for current pricing.

@@ -71,6 +71,8 @@ Want something they can save for later? Try [open when letters](https://twoodle.
 
 When it's their turn to struggle, see [how to comfort your partner from far away](https://twoodle.app/guides/how-to-comfort-your-partner-long-distance/).
 
+For the quiet evenings, see also [keeping your own life in a long distance relationship](https://twoodle.app/guides/long-distance-relationship-own-life/).
+
 ## FAQ
 
 ### Is it normal to miss your partner this much in a long-distance relationship?

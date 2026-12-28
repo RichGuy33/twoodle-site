@@ -769,6 +769,28 @@
    "title": "Seu relacionamento à distância está funcionando? Sinais de alerta, fases ruins normais e o que fazer"
   }
  },
+ "long-distance-relationship-own-life": {
+  "de": {
+   "desc": "So behaltet ihr in der Fernbeziehung eigene Freunde, Hobbys und Routinen, ohne euch zu entfremden: die Falle der leeren Stunden, eine feste Wochenform und was ihr teilen könnt.",
+   "slug": "eigenes-leben-fernbeziehung",
+   "title": "Das eigene Leben behalten: So klappt es in der Fernbeziehung"
+  },
+  "es": {
+   "desc": "Cómo mantener tus amigos, aficiones y rutinas en una relación a distancia sin distanciarte: la trampa de las horas vacías, una semana con forma y qué compartir.",
+   "slug": "vida-propia-relacion-a-distancia",
+   "title": "Cómo mantener tu propia vida en una relación a distancia"
+  },
+  "fr": {
+   "desc": "Comment garder vos amis, loisirs et routines dans une relation à distance sans vous éloigner : le piège des heures vides, une semaine structurée et quoi partager.",
+   "slug": "garder-sa-propre-vie-relation-a-distance",
+   "title": "Comment garder sa propre vie dans une relation à distance"
+  },
+  "pt": {
+   "desc": "Como manter seus amigos, hobbies e rotinas em um relacionamento à distância sem se afastar: a armadilha das horas vazias, uma semana com forma e o que compartilhar.",
+   "slug": "vida-propria-relacionamento-a-distancia",
+   "title": "Como manter a sua própria vida em um relacionamento à distância"
+  }
+ },
  "long-distance-relationship-questions": {
   "de": {
    "desc": "30 Fragen an deinen Partner oder deine Partnerin in der Fernbeziehung, sortiert nach Situation: Alltag, tiefe Videoanrufe, schwierige Gespräche und Spaß.",

@@ -62,6 +62,8 @@ Twoodle is a couples widget app for iPhone and Android, and it works for couples
 
 Planning something bigger than a daily habit? [Date ideas at home](https://twoodle.app/guides/date-ideas-at-home/) sorts twelve by energy level, and [long distance relationship rules](https://twoodle.app/guides/long-distance-relationship-rules/) covers the agreements side.
 
+Living apart? Pair these with [keeping your own life in a long distance relationship](https://twoodle.app/guides/long-distance-relationship-own-life/).
+
 ## FAQ
 
 ### What are some small daily rituals for couples?
