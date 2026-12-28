@@ -64,6 +64,8 @@ Imagínate: para ti es el desayuno y para tu pareja casi medianoche. Tú traes t
 
 Si vais por las primeras semanas, una tarjeta y una llamada corta sobran. Contad lo que pensáis hacer para que nadie tenga que adivinar. Si lleváis años, cuidado con el piloto automático: cambiad una cosa respecto al año pasado. Más planes para cualquier mes en [citas a distancia](https://twoodle.app/es/guias/citas-a-distancia-ideas/).
 
+¿Buscas regalo para tu pareja en la misma ciudad? Mira nuestras [ideas de regalo de San Valentín](https://twoodle.app/es/guias/ideas-regalo-san-valentin/), con calendario de pedidos.
+
 ## Dónde encaja Twoodle
 
 Twoodle es nuestra, así que tenlo en cuenta. En la app de iPhone puedes dibujar para el widget de la pantalla de inicio de tu pareja, mandar notas de amor, compartir estados de ánimo y guardar fechas importantes, como la próxima visita. La descarga es gratis y emparejaros también; los dibujos, las notas y los widgets forman parte de Twoodle Pro (precios del App Store de EE. UU., pueden variar en tu país): lo explicamos en [qué es gratis y qué se paga](https://twoodle.app/es/guias/twoodle-es-gratis-precio/). También está en Android. Consulta en la tienda los idiomas disponibles. Una tarjeta de papel también cumple. Solo que no se actualiza.

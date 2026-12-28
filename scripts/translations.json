@@ -1143,6 +1143,28 @@
    "title": "O Twoodle é grátis? O que está incluído, quanto custa o Pro e a pegadinha"
   }
  },
+ "valentines-day-gift-ideas": {
+  "de": {
+   "desc": "Geschenkideen zum Valentinstag für jedes Paar, nach Budget und Art sortiert, mit einem Bestell-Fahrplan, damit Versandtes rechtzeitig ankommt, und Geschenken, die nichts kosten.",
+   "slug": "valentinstag-geschenke-partner",
+   "title": "Valentinstag-Geschenke für deinen Partner: nach Budget und Art"
+  },
+  "es": {
+   "desc": "Ideas de regalo de San Valentín para cualquier pareja, por presupuesto y por tipo, con un calendario de pedidos para que lo enviado llegue a tiempo y regalos que no cuestan nada.",
+   "slug": "ideas-regalo-san-valentin",
+   "title": "Ideas de regalo para San Valentín: por presupuesto y por tipo"
+  },
+  "fr": {
+   "desc": "Idées de cadeaux de Saint-Valentin pour tous les couples, par budget et par type, avec un calendrier de commande pour que les colis arrivent à temps, et des cadeaux qui ne coûtent rien.",
+   "slug": "idees-cadeaux-saint-valentin",
+   "title": "Idées de cadeaux pour la Saint-Valentin : par budget et par type"
+  },
+  "pt": {
+   "desc": "Ideias de presente para o Dia dos Namorados (ou Dia de São Valentim) para qualquer casal, por orçamento e por tipo, com um calendário de pedidos para o que for enviado chegar a tempo e presentes que não custam nada.",
+   "slug": "ideias-presente-dia-dos-namorados",
+   "title": "Ideias de presente para o Dia dos Namorados: por orçamento e por tipo"
+  }
+ },
  "what-to-talk-about-long-distance": {
   "de": {
    "desc": "Nichts mehr zu erzählen am Telefon? Warum das passiert, ein 2-Minuten-Trick für zähe Anrufe, 24 Themen nach Energielevel und wann Schweigen völlig okay ist.",

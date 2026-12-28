@@ -87,6 +87,8 @@ Need words for the tags? Borrow from these [short love notes](https://twoodle.ap
 - **Making it huge.** They have to store it, and possibly move it later.
 - **Expecting a matching box.** Send it because you want to, not to start a score sheet.
 
+Shopping for a partner in the same city? See our [Valentine's Day gift ideas](https://twoodle.app/guides/valentines-day-gift-ideas/), with an order-by timeline.
+
 ## Where Twoodle fits
 
 We make Twoodle, so weigh this accordingly. It can't ship socks. What it can do is fill the days between parcels: in the iPhone app, a doodle goes to your partner's Home Screen widget, and there are Love Note and Days Together widgets too. Twoodle is available for iPhone (iOS 18 or later) and Android. A [countdown to your next visit](https://twoodle.app/guides/long-distance-countdown-until-we-meet/) pairs nicely with the dated envelope.

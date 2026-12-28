@@ -64,6 +64,8 @@ Imaginez : petit-déjeuner pour vous, presque minuit en face. Vous arrivez avec 
 
 Après quelques semaines, une carte et un appel court suffisent. Dites ce que vous prévoyez pour que personne n'ait à deviner. Après des années, méfiez-vous du pilote automatique : changez une chose par rapport à l'an dernier. D'autres idées pour toute l'année dans nos [rendez-vous à distance](https://twoodle.app/fr/guides/idees-rendez-vous-a-distance/).
 
+Un cadeau pour votre partenaire dans la même ville ? Voyez nos [idées de cadeaux de Saint-Valentin](https://twoodle.app/fr/guides/idees-cadeaux-saint-valentin/), avec calendrier de commande.
+
 ## Et Twoodle là-dedans
 
 Twoodle est notre application, gardez-le en tête. Sur iPhone, vous pouvez dessiner sur le widget de l'écran d'accueil de votre partenaire, envoyer des mots doux, partager votre humeur et noter les dates importantes, comme la prochaine visite. Le téléchargement est gratuit, l'appairage aussi ; dessins, mots et widgets font partie de Twoodle Pro (prix de l'App Store américain, variables selon le pays), détaillé dans [ce qui est gratuit et ce qui est payant](https://twoodle.app/fr/guides/twoodle-gratuit-prix/). L'application existe aussi sur Android. Consultez la boutique pour les langues disponibles. Une carte en papier fait très bien l'affaire. Elle ne se met juste pas à jour.

@@ -64,6 +64,8 @@ Imagine: para você é café da manhã, para o seu amor é quase meia-noite. Voc
 
 Se são poucas semanas, um cartão e uma chamada curta bastam. Conte o que está planejando para ninguém ter que adivinhar. Se são anos, cuidado com o piloto automático: mudem uma coisa em relação ao ano passado. Mais programas para qualquer mês em [encontros à distância](https://twoodle.app/pt/guias/ideias-de-encontros-a-distancia/).
 
+Procurando presente para alguém na mesma cidade? Veja nossas [ideias de presente para o Dia dos Namorados](https://twoodle.app/pt/guias/ideias-presente-dia-dos-namorados/), com calendário de pedidos.
+
 ## Onde o Twoodle entra
 
 O Twoodle é nosso, então leve isso em conta. No app de iPhone dá para desenhar no widget da tela de início do seu amor, mandar recados, compartilhar o humor e guardar datas importantes, como a próxima visita. Baixar é grátis e parear também; desenhos, recados e widgets fazem parte do Twoodle Pro (preços da App Store dos EUA, podem variar no seu país), explicado em [o que é grátis e o que é pago](https://twoodle.app/pt/guias/twoodle-e-gratis-preco/). Também existe no Android. Confira na loja os idiomas disponíveis. Um cartão de papel também resolve. Só não atualiza.

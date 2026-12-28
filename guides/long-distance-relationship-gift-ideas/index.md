@@ -67,6 +67,8 @@ Match the gift to the moment. Anniversaries and birthdays deserve a parcel. Roug
 
 And one rule beats all the rest: add a note saying why you chose it. "I saw this and thought of the night we got lost in the rain" turns a mug into a memory.
 
+Shopping for a partner in the same city? See our [Valentine's Day gift ideas](https://twoodle.app/guides/valentines-day-gift-ideas/), with an order-by timeline.
+
 ## Where Twoodle fits (and where it doesn't)
 
 Twoodle is not a shipping service, a gift shop or a messaging app. It's an iPhone app (iOS 18 or later) that sends doodles to your partner's Home Screen widget, with Lock Screen widgets for love notes and days together. It handles the small daily gesture, not the parcel. Twoodle is also available on Android. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro at $39.99 a year (7-day free trial for eligible new subscribers; US App Store price, may vary by country). One subscription covers both of you. More tools are in our [best apps for long-distance relationships](https://twoodle.app/guides/best-long-distance-relationship-apps/).

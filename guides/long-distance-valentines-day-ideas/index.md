@@ -66,6 +66,8 @@ Parcels run late. Shifts move. Wi-Fi picks the 14th to have feelings.
 
 If you've been together a few weeks, a card and a short call is plenty. Say what you're planning so the other person isn't guessing. If you've been together for years, resist autopilot: change one thing from last year. For more options that aren't tied to February, see our [long-distance date ideas](https://twoodle.app/guides/long-distance-date-ideas/).
 
+Shopping for a partner in the same city? See our [Valentine's Day gift ideas](https://twoodle.app/guides/valentines-day-gift-ideas/), with an order-by timeline.
+
 ## Where Twoodle fits
 
 We make Twoodle, so weigh this accordingly. In the iPhone app you can doodle for your partner's Home Screen widget, send love notes, share moods and keep important dates, such as your next visit. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro, explained in [what's free and what costs money](https://twoodle.app/guides/twoodle-pricing-is-it-free/). It's available on Android too. A paper card does a lovely job as well. It just doesn't update.

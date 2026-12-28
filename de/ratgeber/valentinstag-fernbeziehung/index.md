@@ -64,6 +64,8 @@ Stell dir vor: Bei dir Frühstück, drüben kurz vor Mitternacht. Du kommst mit 
 
 Nach ein paar Wochen reichen eine Karte und ein kurzer Anruf. Sag, was du planst, damit niemand raten muss. Nach Jahren gilt: Vorsicht vor dem Autopiloten, ändert eine Sache gegenüber dem letzten Jahr. Mehr Ideen für jeden Monat bei den [Dates auf Distanz](https://twoodle.app/de/ratgeber/date-ideen-fernbeziehung/).
 
+Ein Geschenk für den Partner in derselben Stadt? Siehe unsere [Valentinstag-Geschenkideen](https://twoodle.app/de/ratgeber/valentinstag-geschenke-partner/) mit Bestell-Fahrplan.
+
 ## Wo Twoodle passt
 
 Twoodle ist unsere App, das solltest du mitdenken. In der iPhone-App kannst du auf das Homescreen-Widget deines Schatzes zeichnen, Liebesnotizen schicken, Stimmungen teilen und wichtige Daten speichern, etwa den nächsten Besuch. Der Download ist kostenlos, das Koppeln auch; Zeichnungen, Notizen und Widgets gehören zu Twoodle Pro (Preise aus dem US App Store, in deinem Land ggf. anders), erklärt unter [was kostenlos ist und was nicht](https://twoodle.app/de/ratgeber/twoodle-kostenlos-preis/). Es gibt die App auch für Android. Welche Sprachen verfügbar sind, steht im Store. Eine Karte aus Papier macht das auch gut. Sie aktualisiert sich nur nicht.
