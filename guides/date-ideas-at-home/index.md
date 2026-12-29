@@ -56,6 +56,8 @@ Most "date night in" advice fails for one boring reason: it was a Tuesday, you w
 | Making it too ambitious | Drop one energy level; a small date you actually do beats a big one you skip |
 | Letting it fade out into TV | End on purpose: a toast, a dessert, a goodnight line |
 
+Want to get out instead? Try [date ideas outside the house](https://twoodle.app/guides/valentines-day-date-ideas/) that need no reservation and have a rainy-day backup.
+
 ## Where Twoodle fits (we make it, so weigh accordingly)
 
 Twoodle is a couples widget app for iPhone and Android, and it works for couples in the same city as much as for couples apart. The widget is shared whether you live together or not. A date at home does not need an app, but a doodle on your partner's Home Screen widget in the iPhone app is a nice way to start one: send "Friday, 8pm, fort" at lunchtime and let them look forward to it all afternoon. For more ideas on small, regular touches, see [how to add a couples widget to your Home Screen](https://twoodle.app/guides/how-to-add-couples-widget-iphone-home-screen/). It is free to download and pair; doodles and widgets are part of Twoodle Pro.

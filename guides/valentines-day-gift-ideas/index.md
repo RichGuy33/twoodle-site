@@ -63,7 +63,7 @@ Missed the window? A late gift with a good note beats a rushed gift with none. S
 
 ## The note matters more than the gift
 
-A short, specific note will outlast most objects. Three sentences is plenty: one memory, one thing you like about them, one thing you are looking forward to. If you want wording help, [short love notes for your partner](https://twoodle.app/guides/short-love-notes-for-your-partner/) has examples to steal and adapt. Planning the whole day? Our [Valentine's Day ideas for long distance couples](https://twoodle.app/guides/long-distance-valentines-day-ideas/) work for couples in the same city too.
+A short, specific note will outlast most objects. Three sentences is plenty: one memory, one thing you like about them, one thing you are looking forward to. If you want wording help, [short love notes for your partner](https://twoodle.app/guides/short-love-notes-for-your-partner/) has examples to steal and adapt. Planning the whole evening out? See [Valentine's Day date ideas outside the house](https://twoodle.app/guides/valentines-day-date-ideas/). Planning the whole day? Our [Valentine's Day ideas for long distance couples](https://twoodle.app/guides/long-distance-valentines-day-ideas/) work for couples in the same city too.
 
 ## Where Twoodle fits (we make it, so weigh accordingly)
 

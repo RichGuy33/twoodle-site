@@ -55,6 +55,8 @@ Picture this: it's breakfast for you and nearly midnight for them. You bring pan
 
 ## The backup plan
 
+Seeing each other in person this year? [Valentine's Day date ideas outside the house](https://twoodle.app/guides/valentines-day-date-ideas/) work for a visit too.
+
 Parcels run late. Shifts move. Wi-Fi picks the 14th to have feelings.
 
 - **Late parcel?** Send a photo of the receipt with the words "part one". Now it's two celebrations.

@@ -1143,6 +1143,28 @@
    "title": "O Twoodle é grátis? O que está incluído, quanto custa o Pro e a pegadinha"
   }
  },
+ "valentines-day-date-ideas": {
+  "de": {
+   "desc": "Date-Ideen für den Valentinstag außer Haus, sortiert danach, was du brauchst: ohne Reservierung, günstig oder bei schlechtem Wetter. Dazu: Reservieren, wenn ihr wollt, und ein Plan B.",
+   "slug": "valentinstag-date-ideen-unterwegs",
+   "title": "Valentinstag-Date-Ideen draußen: günstig, ohne Reservierung, wetterfest"
+  },
+  "es": {
+   "desc": "Ideas de citas de San Valentín fuera de casa según lo que necesites: sin reserva, baratas o con mal tiempo. Y cómo reservar si quieres, más un plan B.",
+   "slug": "ideas-citas-san-valentin-fuera-de-casa",
+   "title": "Citas de San Valentín fuera de casa: baratas, sin reserva y a prueba de clima"
+  },
+  "fr": {
+   "desc": "Idées de sorties pour la Saint-Valentin selon ce qu'il vous faut : sans réservation, pas chères ou par mauvais temps. Comment réserver si vous voulez, et un plan B.",
+   "slug": "idees-sorties-saint-valentin",
+   "title": "Idées de sorties pour la Saint-Valentin : pas chères, sans réservation, à l'épreuve de la météo"
+  },
+  "pt": {
+   "desc": "Ideias de encontro fora de casa para o Dia dos Namorados (ou Dia de São Valentim), conforme o que você precisa: sem reserva, baratas ou com tempo ruim. Mais como reservar e um plano B.",
+   "slug": "ideias-encontro-dia-dos-namorados-fora-de-casa",
+   "title": "Encontros para o Dia dos Namorados fora de casa: baratos, sem reserva e à prova de clima"
+  }
+ },
  "valentines-day-gift-ideas": {
   "de": {
    "desc": "Geschenkideen zum Valentinstag für jedes Paar, nach Budget und Art sortiert, mit einem Bestell-Fahrplan, damit Versandtes rechtzeitig ankommt, und Geschenken, die nichts kosten.",
