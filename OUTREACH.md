@@ -4,6 +4,7 @@ Rules: disclose that we make Twoodle; no invented stats; link only live pages; s
 ## Sent
 - 2026-12-28: editorial@maketecheasier.com (address from maketecheasier.com/contact/). Page: https://maketecheasier.com/apps-long-distance-relationships/ (updated 2026-12-04; no widget apps listed). Asked them to consider adding Twoodle; linked the best-apps-for-couples-widgets guide. No reply yet.
 
+- 2026-12-28: WhistleOut contact form (Business Opportunity), sent after Jason ticked the reCAPTCHA himself; site confirmed "your request has been sent". Page: best-apps-for-long-distance-relationships (updated 2026-02-10; lists Couple Joy and Locket widgets). Same disclosed pitch. No reply yet.
+
 ## Not sent
-- WhistleOut best-apps-for-long-distance-relationships (updated 2026-02-10): contact form has a reCAPTCHA, skipped. Needs Jason, or find an email.
 - Paired roundup (2023, contact form only): skipped, page is old.
