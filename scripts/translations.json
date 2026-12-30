@@ -1187,6 +1187,28 @@
    "title": "Ideias de presente para o Dia dos Namorados: por orçamento e por tipo"
   }
  },
+ "valentines-day-ideas-at-home": {
+  "de": {
+   "desc": "Valentinstag-Ideen für zu Hause für jedes Paar: Budget wählen, in 10 Minuten vorbereiten, drei kleine Extras dazu. Passt in derselben Stadt oder auf Distanz.",
+   "slug": "valentinstag-ideen-zuhause",
+   "title": "Valentinstag-Ideen für zu Hause (nach Budget, in 10 Minuten vorbereitet, ohne Reservierung)"
+  },
+  "es": {
+   "desc": "Ideas para San Valentín en casa para cualquier pareja: elige presupuesto, prepáralo en 10 minutos y añade tres detalles. Sirve en la misma ciudad o a distancia.",
+   "slug": "ideas-san-valentin-en-casa",
+   "title": "Ideas para San Valentín en casa (por presupuesto, en 10 minutos y sin reserva)"
+  },
+  "fr": {
+   "desc": "Idées de Saint-Valentin à la maison pour tous les couples : choisissez un budget, préparez en 10 minutes et ajoutez trois petites attentions. Même ville ou à distance.",
+   "slug": "idees-saint-valentin-a-la-maison",
+   "title": "Idées de Saint-Valentin à la maison (par budget, prêtes en 10 minutes, sans réservation)"
+  },
+  "pt": {
+   "desc": "Ideias para o Dia dos Namorados em casa, para qualquer casal: escolha o orçamento, prepare em 10 minutos e some três detalhes. Vale na mesma cidade ou à distância.",
+   "slug": "ideias-dia-dos-namorados-em-casa",
+   "title": "Ideias para o Dia dos Namorados em casa (por orçamento, em 10 minutos, sem reserva)"
+  }
+ },
  "what-to-talk-about-long-distance": {
   "de": {
    "desc": "Nichts mehr zu erzählen am Telefon? Warum das passiert, ein 2-Minuten-Trick für zähe Anrufe, 24 Themen nach Energielevel und wann Schweigen völlig okay ist.",

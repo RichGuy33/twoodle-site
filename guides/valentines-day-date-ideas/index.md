@@ -55,7 +55,7 @@ Whatever you plan, have one outdoor option and one with a roof, both within a sh
 
 ## Do it on a different day
 
-February 14th is the most crowded night of the year for restaurants and venues in many places. Going out the weekend before or after often means shorter waits and a calmer room. Keep the 14th for something small: a note, a treat, a text first thing. If you need gift ideas, see [Valentine's Day gift ideas](https://twoodle.app/guides/valentines-day-gift-ideas/). Prefer to stay in? [12 date ideas at home](https://twoodle.app/guides/date-ideas-at-home/) covers it.
+February 14th is the most crowded night of the year for restaurants and venues in many places. Going out the weekend before or after often means shorter waits and a calmer room. Keep the 14th for something small: a note, a treat, a text first thing. If you need gift ideas, see [Valentine's Day gift ideas](https://twoodle.app/guides/valentines-day-gift-ideas/). Prefer to stay in? See [Valentine's Day ideas at home](https://twoodle.app/guides/valentines-day-ideas-at-home/) or [12 date ideas at home](https://twoodle.app/guides/date-ideas-at-home/).
 
 ## When the plan falls apart
 

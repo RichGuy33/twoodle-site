@@ -59,7 +59,7 @@ Missed the window? A late gift with a good note beats a rushed gift with none. S
 - **A voucher you will actually honor:** "one night of me doing every chore", "your pick of movie, no negotiating".
 - **A "why you" list:** five specific things you noticed this year. Not "you are kind". Rather, "you stayed up to help me practice that presentation".
 - **A morning surprise:** breakfast, a note on the mirror, a doodle waiting on their phone.
-- **A planned evening:** phones away, their favorite meal, the playlist you made. See our [12 date ideas at home](https://twoodle.app/guides/date-ideas-at-home/).
+- **A planned evening:** phones away, their favorite meal, the playlist you made. See our [12 date ideas at home](https://twoodle.app/guides/date-ideas-at-home/) or [Valentine's Day ideas at home](https://twoodle.app/guides/valentines-day-ideas-at-home/).
 
 ## The note matters more than the gift
 

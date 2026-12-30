@@ -55,6 +55,8 @@ Picture this: it's breakfast for you and nearly midnight for them. You bring pan
 
 ## The backup plan
 
+Same city this year? [Valentine's Day ideas at home](https://twoodle.app/guides/valentines-day-ideas-at-home/) work for any couple.
+
 Seeing each other in person this year? [Valentine's Day date ideas outside the house](https://twoodle.app/guides/valentines-day-date-ideas/) work for a visit too.
 
 Parcels run late. Shifts move. Wi-Fi picks the 14th to have feelings.

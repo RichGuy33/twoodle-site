@@ -56,6 +56,8 @@ Most "date night in" advice fails for one boring reason: it was a Tuesday, you w
 | Making it too ambitious | Drop one energy level; a small date you actually do beats a big one you skip |
 | Letting it fade out into TV | End on purpose: a toast, a dessert, a goodnight line |
 
+Planning for February 14th? See [Valentine's Day ideas at home](https://twoodle.app/guides/valentines-day-ideas-at-home/).
+
 Want to get out instead? Try [date ideas outside the house](https://twoodle.app/guides/valentines-day-date-ideas/) that need no reservation and have a rainy-day backup.
 
 ## Where Twoodle fits (we make it, so weigh accordingly)
