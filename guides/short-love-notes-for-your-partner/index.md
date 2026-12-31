@@ -125,3 +125,5 @@ It's free to download and pairing is free; doodles, notes and widgets are part o
 **P.S.** Pick number 12 and send it in the next ten minutes. [Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881) will keep it on their screen.
 
 [← All guides](https://twoodle.app/guides/)
+
+Writing a card for February 14th? See [Valentine's Day love notes and cards](https://twoodle.app/guides/valentines-day-love-notes-and-cards/).

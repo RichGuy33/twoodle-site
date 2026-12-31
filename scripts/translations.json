@@ -1209,6 +1209,28 @@
    "title": "Ideias para o Dia dos Namorados em casa (por orçamento, em 10 minutos, sem reserva)"
   }
  },
+ "valentines-day-love-notes-and-cards": {
+  "de": {
+   "desc": "Was in eine Valentinstagskarte oder Liebesnachricht schreiben: eine Formel in 3 Teilen, 20 kurze Beispiele für neue, lange und Fernbeziehungen und Tipps zur Übergabe.",
+   "slug": "valentinstag-liebesnachrichten-und-karten",
+   "title": "Valentinstag: Liebesnachrichten und Karten (20 kurze Beispiele zum Anpassen)"
+  },
+  "es": {
+   "desc": "Qué escribir en una tarjeta o nota de San Valentín: una fórmula de 3 partes, 20 ejemplos cortos para parejas nuevas, de años y a distancia, y cómo entregarla.",
+   "slug": "notas-y-tarjetas-san-valentin",
+   "title": "Notas y tarjetas de San Valentín (20 ejemplos cortos para copiar y adaptar)"
+  },
+  "fr": {
+   "desc": "Que écrire dans une carte ou un mot de Saint-Valentin : une formule en 3 parties, 20 exemples courts pour couples récents, anciens et à distance, et comment l'offrir.",
+   "slug": "mots-doux-et-cartes-saint-valentin",
+   "title": "Mots doux et cartes de Saint-Valentin (20 exemples courts à adapter)"
+  },
+  "pt": {
+   "desc": "O que escrever num cartão ou bilhete de Dia dos Namorados: fórmula em 3 partes, 20 exemplos curtos para casais novos, antigos e à distância, e como entregar.",
+   "slug": "bilhetes-e-cartoes-dia-dos-namorados",
+   "title": "Bilhetes e cartões de Dia dos Namorados (20 exemplos curtos para adaptar)"
+  }
+ },
  "what-to-talk-about-long-distance": {
   "de": {
    "desc": "Nichts mehr zu erzählen am Telefon? Warum das passiert, ein 2-Minuten-Trick für zähe Anrufe, 24 Themen nach Energielevel und wann Schweigen völlig okay ist.",

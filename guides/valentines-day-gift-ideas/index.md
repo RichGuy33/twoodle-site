@@ -96,3 +96,5 @@ Mostly the shipping timeline. See our long distance gift ideas for options that 
 **P.S.** A great gift lands once. A small doodle on their Home Screen can land every day: [get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881).
 
 [← All guides](https://twoodle.app/guides/)
+
+Need the words too? See [Valentine's Day love notes and cards](https://twoodle.app/guides/valentines-day-love-notes-and-cards/) (20 short examples).

@@ -99,3 +99,5 @@ It can help with the small moments. In the iPhone app you can doodle for your pa
 **P.S.** Draw the rose yourself. A lopsided one from you beats a perfect one from a stranger. [Get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881) and send it first thing.
 
 [← All guides](https://twoodle.app/guides/)
+
+Not sure what to write? [Valentine's Day love notes and cards](https://twoodle.app/guides/valentines-day-love-notes-and-cards/) has a formula and 20 examples.

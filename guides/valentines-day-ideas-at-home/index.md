@@ -86,3 +86,5 @@ Yes. Cook the same meal on a video call, watch a film in sync, or send a small p
 **P.S.** The best part of a night in is the morning after. A tiny doodle on their Home Screen can say "thank you for last night": [get Twoodle](https://apps.apple.com/us/app/twoodle-couples-widgets/id6789469881).
 
 [← All guides](https://twoodle.app/guides/)
+
+Want a note for the table or the pillow? See [Valentine's Day love notes and cards](https://twoodle.app/guides/valentines-day-love-notes-and-cards/).
