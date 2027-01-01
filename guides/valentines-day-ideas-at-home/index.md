@@ -63,6 +63,8 @@ Our guide to [Valentine's Day date ideas outside the house](https://twoodle.app/
 
 Twoodle is a couples widget app for iPhone and Android, for couples who live together or apart. It will not cook dinner. What it can do is add a small surprise around the evening: in the iPhone app, a doodle you draw while the pasta boils can show up on your partner's Home Screen widget. It is free to download and pair; doodles, notes and widgets are part of Twoodle Pro, with one subscription covering both of you (see [is Twoodle free?](https://twoodle.app/guides/twoodle-pricing-is-it-free/)).
 
+Not a Valentine's Day couple? See [anti-Valentine's Day ideas](https://twoodle.app/guides/anti-valentines-day-no-pressure-ideas/) for a low-key plan.
+
 ## FAQ
 
 ### What are good Valentine's Day ideas at home?

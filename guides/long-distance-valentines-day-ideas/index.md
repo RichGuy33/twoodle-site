@@ -76,6 +76,8 @@ Shopping for a partner in the same city? See our [Valentine's Day gift ideas](ht
 
 We make Twoodle, so weigh this accordingly. In the iPhone app you can doodle for your partner's Home Screen widget, send love notes, share moods and keep important dates, such as your next visit. It's free to download and pairing is free; doodles, notes and widgets are part of Twoodle Pro, explained in [what's free and what costs money](https://twoodle.app/guides/twoodle-pricing-is-it-free/). It's available on Android too. A paper card does a lovely job as well. It just doesn't update.
 
+Not a Valentine's Day couple? See [anti-Valentine's Day ideas](https://twoodle.app/guides/anti-valentines-day-no-pressure-ideas/) for a low-key plan.
+
 ## FAQ
 
 ### What can you do for Valentine's Day in a long-distance relationship?

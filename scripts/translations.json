@@ -1,4 +1,26 @@
 {
+ "anti-valentines-day-no-pressure-ideas": {
+  "de": {
+   "desc": "Kein Fan vom Valentinstag? 12 entspannte Ideen ohne Druck für Paare, die den Tag nicht feiern, wie ihr darüber sprecht und was tun, wenn einem von euch der Tag wichtig ist.",
+   "slug": "valentinstag-ohne-druck-ideen-fuer-paare",
+   "title": "Valentinstag ohne Druck: Ideen für Paare, die den Tag nicht mögen"
+  },
+  "es": {
+   "desc": "¿No te va San Valentín? 12 ideas tranquilas y sin presión para parejas que no celebran la fecha, cómo hablarlo y qué hacer si a uno de los dos sí le importa.",
+   "slug": "san-valentin-sin-presion-ideas-para-parejas",
+   "title": "San Valentín sin presión: ideas para parejas a las que no les gusta la fecha"
+  },
+  "fr": {
+   "desc": "Pas fan de la Saint-Valentin ? 12 idées tranquilles et sans pression pour les couples qui ne fêtent pas ça, comment en parler, et que faire si l'un des deux y tient.",
+   "slug": "saint-valentin-sans-pression-idees-couple",
+   "title": "Saint-Valentin sans pression : idées pour les couples qui n'aiment pas cette fête"
+  },
+  "pt": {
+   "desc": "Não curte o Dia dos Namorados? 12 ideias tranquilas e sem pressão para casais que não ligam para a data, como conversar sobre isso e o que fazer se um dos dois se importa.",
+   "slug": "dia-dos-namorados-sem-pressao-ideias",
+   "title": "Dia dos Namorados sem pressão: ideias para casais que não curtem a data"
+  }
+ },
  "best-apps-for-couples-widgets": {
   "de": {
    "desc": "Sechs Paar-Widget-Apps für das iPhone im Vergleich: was sie können, was sie kosten, für wen sie taugen. Eine davon machen wir selbst, und das sagen wir dazu.",
