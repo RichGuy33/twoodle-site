@@ -85,6 +85,7 @@ Tips: after pressing Enter wait ~10s then click Request indexing; "Something wen
 2026-12-29: requested 5, all confirmed (valentines-day-date-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-30: requested 5, all confirmed (valentines-day-ideas-at-home en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 2026-12-31: requested 5, all confirmed (valentines-day-love-notes-and-cards en/es/pt/fr/de); quota not reached; older leftovers not attempted.
+2027-01-01: requested 5, all confirmed (anti-valentines-day-no-pressure-ideas en/es/pt/fr/de); quota not reached; older leftovers not attempted.
 Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has es/pt/fr/de. No catch-up quota until a gap appears in scripts/translations.json.
 
 ## Facebook posting (added 2026-11-27; Jason approved auto-posting without per-post review)
@@ -188,6 +189,8 @@ Catch-up COMPLETE 2026-11-27: gift-ideas translated; every English guide now has
 - valentines-day-ideas-at-home: scheduled 2026-12-31 5:30pm (confirmed on the Planner calendar via caption text; the spinner hung after Schedule but it saved. UI clock showed 2:26 PM Dec 30 and today's 5:30pm slot holds the date-ideas post; date field (236,711) after the link preview loads, day Dec 31 at (252,663), hour (420,711) / minute (444,711)). 1 per day from here.
 
 - valentines-day-love-notes-and-cards: scheduled 2027-01-01 5:30pm (confirmed on the Scheduled tab via search "Skip the poetry"; the spinner hung after Schedule but it saved. UI clock showed 2:26 PM Dec 31 and today's 5:30pm slot holds the ideas-at-home post; date field (200,401) after scrolling down, next-month arrow, day Jan 1; hour (373,401) / minute (393,401)). 1 per day from here.
+
+- anti-valentines-day-no-pressure-ideas: scheduled 2027-01-02 5:30pm (confirmed on the Scheduled tab via search "terrible movie"; UI clock showed 2:26 PM Jan 1 and today's 5:30pm slot holds the love-notes post; date field (210,160) after scrolling down, day Jan 2 at (284,254), hour (383,160) / minute (408,160)). 1 per day from here.
 
 ## AI visibility (added 2026-11-21, Jason's plan; inspired by a Ramp/CrowdReply post, numbers unverified)
 - Every run, after `python3 scripts/i18n.py .`, also run `python3 scripts/make_md.py .` (needs beautifulsoup4; `pip install beautifulsoup4 --break-system-packages` if missing). It writes an open Markdown copy of every guide (`index.md` beside `index.html`, SAME content, never a different version for bots: no cloaking), adds `<link rel="alternate" type="text/markdown">`, and regenerates `/llms.txt`. Commit the generated files.
